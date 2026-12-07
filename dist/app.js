@@ -52,18 +52,11 @@
     document.documentElement.dir = meta.dir;
     document.querySelectorAll('[data-site-brand]').forEach(label => { label.textContent = meta.brand; });
     document.querySelectorAll('[data-site-subtitle]').forEach(label => { label.textContent = meta.subtitle; });
-    document.querySelector('[data-current-language]').textContent = meta.label;
-    const menu = document.querySelector('#site-languages nav');
-    for (const option of language.locales) {
-      const anchor = document.createElement('a');
-      anchor.textContent = option.label;
-      anchor.hreflang = option.lang;
-      anchor.lang = option.lang;
-      anchor.dir = option.dir;
-      anchor.dataset.locale = option.code;
-      anchor.dataset.i18nKeep = '';
-      if (option.code === meta.code) anchor.setAttribute('aria-current', 'page');
-      menu.append(anchor);
+    document.querySelector('.site-language-home').href = `https://liuhe.ng/${meta.code}`;
+    const activeLink = document.querySelector(`#site-language-bar a[data-locale="${meta.code}"]`);
+    if (activeLink && activeLink.getAttribute('aria-current') !== 'page') {
+      document.querySelector('#site-language-bar a[aria-current="page"]')?.removeAttribute('aria-current');
+      activeLink.setAttribute('aria-current', 'page');
     }
     updateLanguageLinks();
     localize(document.body);
@@ -80,9 +73,10 @@
 
   function updateLanguageLinks() {
     if (!language) return;
-    for (const anchor of document.querySelectorAll('#site-languages a[data-locale]')) {
+    const suffix = location.search + location.hash;
+    for (const anchor of document.querySelectorAll('#site-language-bar a[data-locale]')) {
       const option = language.locales.find(item => item.code === anchor.dataset.locale);
-      anchor.href = option.path + location.search + location.hash;
+      if (option) anchor.href = option.path + suffix;
     }
   }
 
@@ -345,6 +339,7 @@
     history.replaceState(null, '', location.pathname + location.search + explorerHash(filters));
     if (Object.keys(changes).length === 1 && Object.hasOwn(changes, 'query')) {
       main.querySelector('#explorer-output').innerHTML = explorerOutput(filters);
+      updateLanguageLinks();
     } else {
       render();
       if (focusId) document.getElementById(focusId)?.focus({ preventScroll: true });

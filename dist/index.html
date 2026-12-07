@@ -30,6 +30,19 @@
 </head>
 <body>
   <a href="#main" class="skip-link">跳到主要内容</a>
+  <header class="site-language-bar" id="site-language-bar">
+    <a class="site-language-home" href="https://liuhe.ng/zh">首页</a>
+    <nav class="site-language-links" aria-label="界面语言">
+      <a href="/ar/see" data-locale="ar" lang="ar" hreflang="ar" dir="rtl" data-i18n-keep>العربية</a>
+      <a href="/zh/see" data-locale="zh" lang="zh-CN" hreflang="zh-CN" dir="ltr" data-i18n-keep>中文</a>
+      <a href="/en/see" data-locale="en" lang="en" hreflang="en" dir="ltr" data-i18n-keep>English</a>
+      <a href="/fr/see" data-locale="fr" lang="fr" hreflang="fr" dir="ltr" data-i18n-keep>Français</a>
+      <a href="/ru/see" data-locale="ru" lang="ru" hreflang="ru" dir="ltr" data-i18n-keep>Русский</a>
+      <a href="/es/see" data-locale="es" lang="es" hreflang="es" dir="ltr" data-i18n-keep>Español</a>
+      <a href="/eo/see" data-locale="eo" lang="eo" hreflang="eo" dir="ltr" data-i18n-keep>Esperanto</a>
+    </nav>
+  </header>
+  <div class="app-layout">
   <aside class="sidebar" id="sidebar" aria-label="主导航">
     <a class="brand" href="#/artist" aria-label="声势，歌手研究">
       <span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></span>
@@ -62,16 +75,13 @@
         <div class="breadcrumb" aria-label="当前位置"><span>工作台</span><i class="ti ti-chevron-right" aria-hidden="true"></i><strong id="crumb-current">歌手看板</strong></div>
       </div>
       <div class="top-actions">
-        <details class="language-switch" id="site-languages">
-          <summary aria-label="切换界面语言"><span data-current-language data-i18n-keep>简体中文</span></summary>
-          <nav aria-label="界面语言"></nav>
-        </details>
         <button class="search-trigger" type="button" data-action="search" aria-label="搜索歌手或歌曲" aria-haspopup="dialog">
           <i class="ti ti-search" aria-hidden="true"></i><span>搜索歌手或歌曲</span><kbd id="search-shortcut">Ctrl K</kbd>
         </button>
       </div>
     </header>
     <main id="main" class="page" tabindex="-1" aria-busy="true"><h1>歌手看板</h1><p role="status">正在载入歌手看板…</p></main>
+  </div>
   </div>
   <dialog id="overlay-dialog" class="dialog" aria-labelledby="dialog-title"></dialog>
   <div id="toast" role="status" aria-live="polite" hidden></div>

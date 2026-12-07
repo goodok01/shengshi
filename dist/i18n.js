@@ -3,7 +3,7 @@
 
   const translatedCodes = ['en', 'es', 'fr', 'ru', 'ar', 'eo'];
   const locales = [
-    ['zh', 'zh-CN', '简体中文', '声势', '歌手研究'],
+    ['zh', 'zh-CN', '中文', '声势', '歌手研究'],
     ['en', 'en', 'English', 'Shengshi', 'Singer Research'],
     ['es', 'es', 'Español', 'Shengshi', 'Investigación de cantantes'],
     ['fr', 'fr', 'Français', 'Shengshi', 'Recherche sur les chanteurs'],
@@ -118,6 +118,7 @@
 艺人库|Artist directory|Directorio de artistas|Répertoire des artistes|Каталог артистов|دليل الفنانين|Artistaro
 歌手看板|Singer dashboard|Panel del cantante|Tableau de bord des chanteurs|Панель певца|لوحة بيانات المغنين|Kantista panelo
 歌手库|Singer directory|Directorio de cantantes|Répertoire des chanteurs|Каталог певцов|دليل المغنين|Kantistaro
+首页|Home|Inicio|Accueil|Главная|الرئيسية|Hejmo
 歌手看板分区|Singer dashboard sections|Secciones del panel del cantante|Sections du tableau de bord des chanteurs|Разделы панели певца|أقسام لوحة بيانات المغنين|Sekcioj de la kantista panelo
 正在载入歌手看板…|Loading singer dashboard…|Cargando el panel del cantante…|Chargement du tableau de bord des chanteurs…|Загрузка панели певца…|جارٍ تحميل لوحة بيانات المغنين…|Ŝargado de la kantista panelo…
 多维榜单|Chart explorer|Explorador de listas|Explorateur de classements|Обзор чартов|مستكشف التصنيفات|Esplorilo de furorlistoj

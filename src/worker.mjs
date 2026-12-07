@@ -210,6 +210,8 @@ export default {
       : type.startsWith('text/html') ? data.replace('<!-- SITE_BASE -->', base)
         .replace('<title>歌手研究 · 声势</title>', `<title>${heading}</title>`)
         .replace('<html lang="zh-CN">', `<html lang="${locale === 'zh' ? 'zh-CN' : locale}" dir="${locale === 'ar' ? 'rtl' : 'ltr'}" data-locale="${locale}">`)
+        .replace(`data-locale="${locale}" lang=`, `data-locale="${locale}" aria-current="page" lang=`)
+        .replace('class="site-language-home" href="https://liuhe.ng/zh"', `class="site-language-home" href="https://liuhe.ng/${locale}"`)
       : data;
     return new Response(request.method === 'HEAD' ? null : body, { headers });
   },
