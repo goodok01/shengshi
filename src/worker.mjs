@@ -1,5 +1,6 @@
 import { appleSource, parseApple } from './apple.mjs';
-import { artistDetails, searchArtists } from './catalog.mjs';
+import { artistDetails } from './catalog.mjs';
+import { isGlobalArtistKey, readGlobalArtist, searchGlobalArtists } from './global-artists.mjs';
 import { libraryCoverage, readArtistLibrary } from './artist-library.mjs';
 import { saveChartObservations } from './chart-history.mjs';
 import { waitForQQSlot } from './qq-requests.mjs';
@@ -115,11 +116,23 @@ async function checkChartSources(request, context) {
   }));
 }
 
+const pageTitles = {
+  zh: '歌手研究 · 声势',
+  en: 'Singer research · Shengshi',
+  es: 'Investigación de cantantes · Shengshi',
+  fr: 'Recherche sur les chanteurs · Shengshi',
+  ru: 'Исследование исполнителей · Shengshi',
+  ar: 'أبحاث المغنين · Shengshi',
+  eo: 'Esploro pri kantistoj · Shengshi',
+};
+
 export default {
   async fetch(request, env, context) {
     const url = new URL(request.url);
-    const underSee = url.pathname === '/see' || url.pathname.startsWith('/see/');
-    if (underSee) url.pathname = url.pathname.slice('/see'.length) || '/';
+    const routePrefix = url.pathname.match(/^\/(?:(zh|en|es|fr|ru|ar|eo)\/)?see(?=\/|$)/);
+    const basePath = routePrefix?.[0] ?? '';
+    const locale = routePrefix?.[1] ?? 'en';
+    if (basePath) url.pathname = url.pathname.slice(basePath.length) || '/';
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       return new Response('Method Not Allowed', { status: 405, headers: { allow: 'GET, HEAD' } });
     }
@@ -158,9 +171,9 @@ export default {
 
     if (pathname.startsWith('/api/artist-data/')) {
       const key = pathname.slice('/api/artist-data/'.length);
-      const payload = await readArtistLibrary(key, {
-        db: env?.DB, refresh: url.searchParams.get('refresh') === '1', context, origin: url.origin,
-      });
+      const refresh = url.searchParams.get('refresh') === '1';
+      const payload = isGlobalArtistKey(key) ? await readGlobalArtist(key, { refresh })
+        : await readArtistLibrary(key, { db: env?.DB, refresh, context, origin: url.origin });
       const response = json(payload ?? { error: 'artist_not_found' }, { 'cache-control': 'no-store' }, payload ? 200 : 404);
       return request.method === 'HEAD' ? new Response(null, response) : response;
     }
@@ -173,7 +186,7 @@ export default {
           context.waitUntil(response.clone().json().then(value => saveChartObservations(env.DB, value)).catch(() => {}));
         }
       } else if (pathname === '/api/artists') {
-        response = json(await searchArtists(url.searchParams.get('q')), { 'cache-control': 'no-store' });
+        response = json(await searchGlobalArtists(url.searchParams.get('q')), { 'cache-control': 'no-store' });
       } else {
         const result = await artistDetails(pathname.slice('/api/artists/'.length));
         const status = result.artist ? 200 : result.status === 'unavailable' ? 503 : 404;
@@ -190,8 +203,14 @@ export default {
       'cache-control': pathname.startsWith('/assets/') ? 'public, max-age=86400' : 'no-cache',
       'x-content-type-options': 'nosniff',
     };
+    const canonical = 'https://liuhe.ng/' + locale + '/see';
+    const base = (basePath ? `<base href="${basePath}/">` : '') + `<link rel="canonical" href="${canonical}">`;
+    const heading = pageTitles[locale];
     const body = binary ? Uint8Array.from(atob(data), character => character.charCodeAt(0))
-      : underSee && type.startsWith('text/html') ? data.replace('<!-- SITE_BASE -->', '<base href="/see/">') : data;
+      : type.startsWith('text/html') ? data.replace('<!-- SITE_BASE -->', base)
+        .replace('<title>歌手研究 · 声势</title>', `<title>${heading}</title>`)
+        .replace('<html lang="zh-CN">', `<html lang="${locale === 'zh' ? 'zh-CN' : locale}" dir="${locale === 'ar' ? 'rtl' : 'ltr'}" data-locale="${locale}">`)
+      : data;
     return new Response(request.method === 'HEAD' ? null : body, { headers });
   },
 };

@@ -1,19 +1,22 @@
 (() => {
   'use strict';
 
+  const language = window.SHENGSHI_I18N;
+  const t = value => language?.t(value) ?? value;
+  const localize = node => language?.translate(node);
   const main = document.querySelector('#main');
   const dialog = document.querySelector('#overlay-dialog');
   const sidebar = document.querySelector('#sidebar');
   const mobileOverlay = document.querySelector('.mobile-overlay');
   const watchCount = document.querySelector('#watch-count');
   const toast = document.querySelector('#toast');
-  const titles = { overview: '市场总览', charts: '多维榜单', artists: '艺人库', watch: '我的关注', artist: '艺人看板', activity: '节目与商业动态', sources: '数据来源' };
-  const dateTime = new Intl.DateTimeFormat('zh-CN', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Shanghai' });
+  const titles = { overview: '市场总览', charts: '多维榜单', artists: '歌手库', watch: '我的关注', artist: '歌手看板', activity: '节目与商业动态', sources: '数据来源' };
+  const dateTime = new Intl.DateTimeFormat(language?.lang ?? 'zh-CN', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Shanghai' });
   const storageKey = 'shengshi-public-watchlist-v1';
   const lastArtistKey = 'shengshi-public-last-artist-v1';
   const sourceHosts = { apple: 'music.apple.com', qq: 'y.qq.com' };
-  const sourceNames = { apple: 'Apple Music', qq: 'QQ 音乐' };
-  const platformKeyPattern = /^(?:apple-[1-9]\d*|qq-[A-Za-z0-9]{14})$/;
+  const sourceNames = { apple: 'Apple Music', qq: 'QQ 音乐', musicbrainz: 'MusicBrainz' };
+  const platformKeyPattern = /^(?:apple-[1-9]\d*|qq-[A-Za-z0-9]{14}|musicbrainz-[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}|apple-global-[a-z]{2}-[1-9]\d{0,15})$/;
   const roster = window.SHENGSHI_ROSTER;
   const rosterByKey = new Map(roster.map(artist => [artist.key, artist]));
   const initialArtist = roster.find(artist => artist.name === '周深')?.key ?? roster[0]?.key;
@@ -24,7 +27,7 @@
   const state = {
     sources: [], boards: [], evidence: [], evidenceLoaded: false, metrics: [], evidenceStatus: 'idle', artists: new Map(), tracks: new Map(), watch: readWatchlist(),
     overviewSource: 'qq', directorySource: 'all', directoryQuery: '',
-    directoryScope: 'roster', directoryCoverage: 'all', rosterPage: 1,
+    directoryScope: 'catalog', directoryCoverage: 'all', rosterPage: 1,
     coverage: { summary: null, checkedAt: 0, loading: false, note: '' },
     catalog: new Map(), artistData: new Map(), artistView: new Map(), refreshing: false, chartFailure: false,
   };
@@ -39,6 +42,47 @@
 
   function icon(name) {
     return `<i class="ti ti-${name}" aria-hidden="true"></i>`;
+  }
+
+  function initializeLanguages() {
+    if (!language) return;
+    const { meta } = language;
+    document.documentElement.lang = meta.lang;
+    document.documentElement.dir = meta.dir;
+    document.querySelectorAll('[data-site-brand]').forEach(label => { label.textContent = meta.brand; });
+    document.querySelectorAll('[data-site-subtitle]').forEach(label => { label.textContent = meta.subtitle; });
+    document.querySelector('[data-current-language]').textContent = meta.label;
+    const menu = document.querySelector('#site-languages nav');
+    for (const option of language.locales) {
+      const anchor = document.createElement('a');
+      anchor.textContent = option.label;
+      anchor.hreflang = option.lang;
+      anchor.lang = option.lang;
+      anchor.dir = option.dir;
+      anchor.dataset.locale = option.code;
+      anchor.dataset.i18nKeep = '';
+      if (option.code === meta.code) anchor.setAttribute('aria-current', 'page');
+      menu.append(anchor);
+    }
+    updateLanguageLinks();
+    localize(document.body);
+    if (meta.code !== 'zh') {
+      const rendering = new MutationObserver(records => {
+        const additions = new Set(records.flatMap(record => [...record.addedNodes]));
+        for (const node of additions) {
+          if (node.isConnected && node.nodeType === Node.ELEMENT_NODE && node.closest('[data-sources-root], [data-activity-root]')) localize(node);
+        }
+      });
+      rendering.observe(main, { childList: true, subtree: true });
+    }
+  }
+
+  function updateLanguageLinks() {
+    if (!language) return;
+    for (const anchor of document.querySelectorAll('#site-languages a[data-locale]')) {
+      const option = language.locales.find(item => item.code === anchor.dataset.locale);
+      anchor.href = option.path + location.search + location.hash;
+    }
   }
 
   function readWatchlist() {
@@ -332,7 +376,7 @@
     const active = ['platform', 'board', 'genre', 'release', 'query'].filter(key => filters[key] !== filterDefaults[key]).length;
     const status = `<div class="explorer-results"><p aria-live="polite"><span class="explorer-count">${rows.length}</span> 个${isArtist ? '艺人' : '歌曲'}平台条目 · 覆盖 ${filteredBoards.length} 张可选原榜</p>
       ${active ? `<button class="text-button" id="explorer-reset" type="button" data-action="explorer-reset">清除 ${active} 个筛选</button>` : ''}</div>`;
-    if (!rows.length) return status + empty('search', '当前条件下没有上榜记录', '可调整筛选，或通过艺人库查询平台曲库档案。', '<a class="button" href="#/artists">前往艺人库</a>');
+    if (!rows.length) return status + empty('search', '当前条件下没有上榜记录', '可调整筛选，或通过艺人库查询平台曲库档案。', '<a class="button" href="#/artists">前往歌手库</a>');
     return `${status}<div class="explorer-table-wrap" tabindex="0" role="region" aria-label="查询结果表格">
       <table class="rank-table chart-table explorer-table" aria-label="自定义${isArtist ? '艺人' : '歌曲'}榜">
       <thead><tr><th scope="col">序位</th>${sortColumn(isArtist ? '艺人' : '歌曲', 'name', filters)}
@@ -431,7 +475,7 @@
   }
 
   function avatar(artist) {
-    const color = { apple: '#8e4539', qq: '#677c68', roster: '#715043' }[artist.sourceId] ?? '#715043';
+    const color = { apple: '#8e4539', qq: '#677c68', musicbrainz: '#67578c', roster: '#715043' }[artist.sourceId] ?? '#715043';
     return `<span class="avatar" aria-hidden="true" style="--avatar-color:${color}">${escape(Array.from(artist.name.trim())[0] || '♪')}</span>`;
   }
 
@@ -440,13 +484,14 @@
       const found = artist.tracks ? new Set(artist.tracks.map(track => entryKey(track.source.id, track.id))).size : 0;
       const profiles = artist.profiles;
       const sources = profiles?.map(profile => sourceNames[profile.sourceId]).join(' · ');
-      const origin = profiles ? (sources || '指定名单') : sourceNames[artist.sourceId];
+      const origin = profiles ? (sources || '已收录歌手') : sourceNames[artist.sourceId];
+      const storefront = artist.storefront ? ' · ' + artist.storefront : '';
       const coverage = profiles ? `<span class="roster-status ${profiles.length ? 'is-linked' : ''}">${profiles.length ? '已关联平台' : '平台资料待核实'}</span>` : '';
       const note = found ? `<span>上榜 ${found} 首</span><span>最佳排名<b>#${artist.tracks[0].rank}</b></span>`
         : profiles ? coverage : '<span>当前收录榜单暂无上榜歌曲</span>';
       return `<article class="panel artist-card">
         <div class="artist-card-top"><a href="#/artist/${artist.key}" aria-label="查看${escape(artist.name)}">${avatar(artist)}</a>${followButton(artist, true)}</div>
-        <div><h2><a href="#/artist/${artist.key}">${escape(artist.name)}</a></h2><p>${escape(origin)}${artist.genre ? ' · ' + escape(artist.genre) : ''}</p></div>
+        <div><h2><a data-i18n-keep href="#/artist/${artist.key}">${escape(artist.name)}</a></h2><p>${escape(origin + storefront)}${artist.genre ? ' · ' + escape(artist.genre) : ''}</p></div>
         <div class="artist-card-foot">${note}</div>
       </article>`;
     }).join('')}</div>`;
@@ -492,8 +537,9 @@
     const lookup = lookups[scope];
     if (!lookup) return '';
     const messages = {
-      loading: '正在检索 Apple Music 中国区曲库…',
-      unavailable: lookup.artists.length ? 'Apple Music 曲库暂时无法检索，已显示可用的艺人资料。' : 'Apple Music 曲库暂时无法检索。',
+      loading: '正在搜索全球歌手…',
+      unavailable: lookup.artists.length ? '全球检索暂时无法读取，当前显示可用的公开档案。' : '全球检索暂时无法读取。',
+      snapshot: '正在显示带日期的公开档案快照。',
     };
     return messages[lookup.status] ? `<p class="lookup-message" role="status">${messages[lookup.status]}</p>` : '';
   }
@@ -510,9 +556,9 @@
       <span>第 ${page} / ${pages} 页</span>
       <button id="roster-next" class="button" type="button" data-action="roster-page" data-id="next" ${page >= pages ? 'disabled' : ''}>下一页</button>
     </nav>`;
-    const next = '<button type="button" class="button" data-action="directory-scope" data-id="catalog">搜索平台记录</button>';
+    const next = '<button type="button" class="button" data-action="directory-scope" data-id="catalog">搜索全球歌手</button>';
     return `<p class="roster-meta" aria-live="polite">名单共 ${roster.length} 位 · 符合条件 ${matches.length} 位${matches.length ? ` · 显示 ${start + 1}–${start + visible.length} 位` : ''}</p>
-      ${visible.length ? artistCards(visible) + pagination : empty('search', '名单中没有匹配档案', '调整关键词，或到平台记录查找其他艺人。', next)}`;
+      ${visible.length ? artistCards(visible) + pagination : empty('search', '名单中没有匹配档案', '调整关键词，或到全球查询搜索更多歌手。', next)}`;
   }
 
   function directoryResults() {
@@ -523,7 +569,7 @@
     return `<p class="result-count" aria-live="polite">${matches.length} 个艺人平台档案</p>${status}
       ${matches.length ? artistCards(matches) : status ? '' : empty('search', '没有匹配的平台档案', state.directorySource === 'qq'
         ? 'QQ 音乐结果来自已关联档案和收录榜单。可切换至全部平台继续查询。'
-        : '试试艺人使用的其他名称，或返回指定名单。')}`;
+        : '试试歌手的其他名称，或查看已收录歌手。')}`;
   }
 
   function rosterDashboard() {
@@ -557,12 +603,12 @@
     const choices = fixed ? [['all', '全部资料状态'], ['linked', '已关联平台'], ['pending', '平台资料待核实']]
       : [['all', '全部平台'], ...Object.entries(sourceNames)];
     const selected = fixed ? state.directoryCoverage : state.directorySource;
-    return `${pageHeading('艺人库', '浏览指定名单，查看数据覆盖和已关联的平台资料。')}
+    return `${pageHeading('歌手库', '搜索全球歌手，查看公开档案、作品与榜单覆盖。')}
       ${fixed ? rosterDashboard() : ''}
       <div class="panel roster-toolbar">
-        <div class="roster-scope segment" role="group" aria-label="艺人检索范围">
+        <div class="roster-scope segment" role="group" aria-label="歌手查询范围">
           <button type="button" id="directory-roster" data-action="directory-scope" data-id="roster" aria-pressed="${fixed}">指定名单</button>
-          <button type="button" id="directory-catalog" data-action="directory-scope" data-id="catalog" aria-pressed="${!fixed}">平台记录</button>
+          <button type="button" id="directory-catalog" data-action="directory-scope" data-id="catalog" aria-pressed="${!fixed}">全球查询</button>
         </div>
         <div class="roster-actions">
           <label class="field">${icon('search')}<input id="artist-query" type="search" placeholder="搜索姓名或别名" aria-label="搜索艺人姓名或别名" value="${escape(state.directoryQuery)}"></label>
@@ -577,7 +623,7 @@
     const watched = [...watchKeys()].map(currentArtist).filter(Boolean);
     return `${pageHeading('我的关注', '查看已关注的艺人。清单保存在当前浏览器。')}
       ${watched.length ? artistCards(watched) :
-        empty('star', '还没有关注的艺人', '在艺人库点击星标，将艺人加入关注清单。', '<a class="button primary" href="#/artists">浏览艺人库</a>')}
+        empty('star', '还没有关注的艺人', '在艺人库点击星标，将艺人加入关注清单。', '<a class="button primary" href="#/artists">浏览歌手库</a>')}
       ${dataFooter()}`;
   }
 
@@ -589,7 +635,7 @@
 
   function profile({ artist, key, period }) {
     const workspace = state.artistData.get(key);
-    const directoryLink = '<a class="button" href="#/artists">前往艺人库</a>';
+    const directoryLink = '<a class="button" href="#/artists">前往歌手库</a>';
     if (!artist) {
       if (platformKeyPattern.test(key) && (!workspace || workspace.loading)) {
         return '<p role="status">正在获取艺人资料…</p>';
@@ -607,7 +653,6 @@
         key: artist.key, status: workspace?.loading ? 'loading' : workspace?.discovery?.status ?? 'pending',
         candidates: workspace?.discovery?.candidates ?? [], fetchedAt: workspace?.discovery?.fetchedAt,
       }) : '';
-    const names = registered ? [registered.name, ...registered.aliases].filter(alias => rosterMatches(alias, true).length === 1) : [];
     const evidence = window.SHENGSHI_ACTIVITY.recordsFor(state.evidence, scope);
     const model = window.SHENGSHI_ARTIST_OVERVIEW.build({
       artist, workspace, boards: state.boards, period,
@@ -661,7 +706,7 @@
     } catch {
       const listed = rosterByKey.get(key);
       const targets = listed?.profiles ?? [{
-        key, sourceId: key.startsWith('apple-') ? 'apple' : 'qq', url: currentArtist(key)?.url,
+        key, sourceId: key.startsWith('musicbrainz-') ? 'musicbrainz' : key.startsWith('apple-') ? 'apple' : 'qq', url: currentArtist(key)?.url,
       }];
       workspace.discovery = previous?.discovery?.candidates?.length ? { ...previous.discovery, status: 'snapshot' }
         : { status: 'unavailable', candidates: [] };
@@ -693,7 +738,8 @@
     const current = route();
     const title = current.artist?.name ?? titles[current.view];
     const focusedId = main.contains(document.activeElement) ? document.activeElement.id : '';
-    document.title = `${title} · 声势`;
+    document.title = `${current.artist ? title : t(title)} · ${language?.meta?.brand ?? '声势'}`;
+    updateLanguageLinks();
     if (current.artist) {
       try {
         localStorage.setItem(lastArtistKey, current.key);
@@ -701,7 +747,7 @@
         // Navigation still works when browser storage is disabled.
       }
     }
-    document.querySelector('#crumb-current').textContent = title;
+    document.querySelector('#crumb-current').textContent = current.artist ? title : t(title);
     document.querySelectorAll('[data-nav]').forEach(link => {
       const active = link.dataset.nav === current.view;
       if (active) link.setAttribute('aria-current', 'page');
@@ -715,12 +761,14 @@
       main.innerHTML = `<h1>${escape(title)}</h1>${state.chartFailure
         ? empty('activity', '榜单暂时无法载入', '稍后可重新获取数据。', refreshButton(false))
         : '<p role="status">正在载入公开榜单…</p>'}`;
+      localize(main);
       if (focus) main.focus({ preventScroll: true });
       return;
     }
     const content = { overview, charts, artists: directory, watch: watchlist, artist: profile, activity, sources };
     if (current.view === 'artist') void loadArtistData(current.key);
     main.innerHTML = content[current.view](current);
+    localize(main);
     main.setAttribute('aria-busy', 'false');
     if (current.view === 'artists') void loadLibraryCoverage();
     if (current.view === 'activity') window.SHENGSHI_ACTIVITY.bind(main.querySelector('[data-activity-root]'));
@@ -739,6 +787,7 @@
     dialog.innerHTML = `<div class="dialog-head"><h2 id="dialog-title">${escape(title)}</h2>
       <button type="button" class="icon-button" data-action="close-dialog" aria-label="关闭">${icon('x')}</button></div>
       <div class="dialog-body">${body}</div>`;
+    localize(dialog);
     if (!dialog.open) dialog.showModal();
     (dialog.querySelector('input') ?? dialog.querySelector('[data-action="close-dialog"]')).focus();
   }
@@ -779,20 +828,22 @@
       [track.title, track.artist].some(value => value.toLocaleLowerCase('zh-CN').includes(query))) : [];
     results.innerHTML = artists.slice(0, query ? 5 : 4).map(artist =>
       `<a href="#/artist/${artist.key}" class="search-result" data-action="dialog-route">${avatar(artist)}
-        <span><strong>${escape(artist.name)}</strong><small>${escape(artist.profiles ? '指定名单' : (sourceNames[artist.sourceId] || '平台档案'))}${artist.profiles ? '' : artist.tracks?.length ? '' : ' · 曲库档案'}</small></span><span class="search-type">艺人</span></a>`).join('')
+        <span><strong data-i18n-keep>${escape(artist.name)}</strong><small>${escape(artist.profiles ? '已收录歌手' : (sourceNames[artist.sourceId] || '平台档案'))}
+        ${artist.storefront ? ' · ' + escape(artist.storefront) : ''}${artist.disambiguation ? ' · <span data-i18n-keep>' + escape(artist.disambiguation) + '</span>' : ''}</small></span><span class="search-type">歌手</span></a>`).join('')
       + tracks.slice(0, 8).map(track =>
         `<button type="button" class="search-result" data-action="track" data-id="${entryKey(track.source.id, track.id)}">
           <span class="avatar track" aria-hidden="true">${icon('music')}</span>
-          <span><strong>${escape(track.title)}</strong><small>${escape(track.artist)} · ${escape(track.source.name)}</small></span><span class="search-type">歌曲</span></button>`).join('');
+          <span><strong data-i18n-keep>${escape(track.title)}</strong><small><span data-i18n-keep>${escape(track.artist)}</span> · ${escape(track.source.name)}</small></span><span class="search-type">歌曲</span></button>`).join('');
     const status = lookupMessage('global');
     if (status) results.insertAdjacentHTML('beforeend', status);
-    else if (!artists.length && !tracks.length) results.innerHTML = '<div class="empty">没有找到匹配的艺人或歌曲。</div>';
+    else if (!artists.length && !tracks.length) results.innerHTML = '<div class="empty">没有找到匹配的歌手或歌曲。</div>';
+    localize(results);
   }
 
   function openSearch(trigger) {
     cancelLookup('global');
-    showDialog('搜索艺人或歌曲', `<label class="field search-field">${icon('search')}<input type="search" id="global-query" placeholder="输入艺人或歌曲名称" aria-label="艺人或歌曲关键词" autocomplete="off"></label>
-      <p class="search-scope">优先查询指定名单，也可搜索平台艺人和榜单歌曲。</p>
+    showDialog('搜索歌手或歌曲', `<label class="field search-field">${icon('search')}<input type="search" id="global-query" placeholder="输入歌手或歌曲名称" aria-label="歌手或歌曲关键词" autocomplete="off"></label>
+      <p class="search-scope">全球歌手来自公开音乐目录，歌曲搜索覆盖已收录榜单。</p>
       <div class="search-results" id="global-results" aria-live="polite"></div>`, 'search', trigger);
     searchResults();
   }
@@ -807,7 +858,10 @@
       if (dialogMode === 'search') searchResults();
     } else {
       const results = main.querySelector('#artist-results');
-      if (results) results.innerHTML = directoryResults();
+      if (results) {
+        results.innerHTML = directoryResults();
+        localize(results);
+      }
     }
   }
 
@@ -819,9 +873,8 @@
 
   function searchCatalog(scope, raw) {
     const query = normalizedText(raw);
-    const shouldQuery = Array.from(query).length >= 2 && (scope === 'directory'
-      ? state.directoryScope === 'catalog' && state.directorySource !== 'qq'
-      : !rosterMatches(query, true).length);
+    const shouldQuery = Array.from(query).length >= 2 && (scope !== 'directory' ||
+      (state.directoryScope === 'catalog' && state.directorySource !== 'qq'));
     if (shouldQuery && lookups[scope]?.query === query) {
       updateSearchResults(scope);
       return;
@@ -843,7 +896,7 @@
         if (controller.signal.aborted) return;
         lookup.artists = data.artists.filter(validCatalogArtist);
         lookup.artists.forEach(artist => state.catalog.set(artist.key, artist));
-        lookup.status = data.available ? 'ready' : 'unavailable';
+        lookup.status = data.status === 'snapshot' ? 'snapshot' : data.available ? 'ready' : 'unavailable';
       } catch {
         if (!controller.signal.aborted) lookup.status = 'unavailable';
       }
@@ -853,7 +906,7 @@
 
   function flash(message) {
     toast.hidden = false;
-    toast.textContent = message;
+    toast.textContent = t(message);
     window.clearTimeout(toastTimer);
     toastTimer = window.setTimeout(() => { toast.hidden = true; }, 3000);
   }
@@ -1023,6 +1076,7 @@
   }
 
   async function start() {
+    initializeLanguages();
     render();
     void loadEvidence();
     try {

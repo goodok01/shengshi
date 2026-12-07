@@ -10,7 +10,7 @@ const dist = join(root, 'dist');
 const entry = join(dist, 'server/index.js');
 const publicFiles = [
   'index.html', 'icons.css', 'styles.css', 'activity.css', 'sources.css', 'artist-onepage.css', 'artist-trend.css', 'library-coverage.css',
-  'app.js', 'explorer.js', 'activity.js', 'sources.js', 'artist-overview.js', 'artist-trend.js', 'artist-onepage.js', 'library-coverage.js',
+  'app.js', 'i18n.js', 'i18n-extended.js', 'explorer.js', 'activity.js', 'sources.js', 'artist-overview.js', 'artist-trend.js', 'artist-onepage.js', 'library-coverage.js',
 ];
 const types = new Map([
   ['.html', 'text/html; charset=utf-8'],

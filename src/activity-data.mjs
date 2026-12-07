@@ -25,6 +25,22 @@ const nativeSources = [
     description: '中国区热门歌曲榜及曲库艺人检索。',
   },
   {
+    id: 'musicbrainz',
+    name: 'MusicBrainz',
+    officialUrl: 'https://musicbrainz.org/',
+    documentationUrl: 'https://musicbrainz.org/doc/MusicBrainz_API',
+    access: '全球公开音乐目录',
+    description: '按姓名或别名查询全球公开歌手档案，录音通过署名关联。',
+  },
+  {
+    id: 'apple-global-catalog',
+    name: 'Apple Music',
+    officialUrl: 'https://music.apple.com/',
+    documentationUrl: 'https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/',
+    access: '公开曲库检索',
+    description: '按 Apple 商店地区读取作品和艺人标识，每条保留商店范围。',
+  },
+  {
     id: 'tvmaze',
     name: 'TVmaze 影视资料',
     officialUrl: 'https://www.tvmaze.com/',

@@ -5,8 +5,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#24201e">
-  <meta name="description" content="声势是面向中国内地市场的中文音乐数据工作台。查询官方榜单、艺人资料、节目、演出及商业动态。">
-  <title>艺人看板 · 声势</title>
+  <meta name="description" content="声势是面向全球歌手的公开研究看板。查询歌手资料、音乐作品、中国内地原榜和可核验的曝光记录。">
+  <title>歌手研究 · 声势</title>
   <link rel="stylesheet" href="./icons.css">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./activity.css">
@@ -14,6 +14,8 @@
   <link rel="stylesheet" href="./artist-onepage.css">
   <link rel="stylesheet" href="./artist-trend.css">
   <link rel="stylesheet" href="./library-coverage.css">
+  <script defer src="./i18n.js"></script>
+  <script defer src="./i18n-extended.js"></script>
   <script defer src="./explorer.js"></script>
   <script defer src="./activity.js"></script>
   <script defer src="./sources.js"></script>
@@ -28,15 +30,15 @@
 <body>
   <a href="#main" class="skip-link">跳到主要内容</a>
   <aside class="sidebar" id="sidebar" aria-label="主导航">
-    <a class="brand" href="#/artist" aria-label="声势，艺人看板">
+    <a class="brand" href="#/artist" aria-label="声势，歌手研究">
       <span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></span>
-      <span class="brand-name"><strong>声势</strong><small>音乐数据工作台</small></span>
+      <span class="brand-name"><strong data-site-brand data-i18n-keep>声势</strong><small data-site-subtitle data-i18n-keep>歌手研究</small></span>
     </a>
     <div class="side-main">
       <p class="nav-label">工作台</p>
       <nav class="nav-list">
-        <a href="#/artist" data-nav="artist"><i class="ti ti-layout-dashboard" aria-hidden="true"></i>艺人看板</a>
-        <a href="#/artists" data-nav="artists"><i class="ti ti-users" aria-hidden="true"></i>艺人库</a>
+        <a href="#/artist" data-nav="artist"><i class="ti ti-layout-dashboard" aria-hidden="true"></i>歌手看板</a>
+        <a href="#/artists" data-nav="artists"><i class="ti ti-users" aria-hidden="true"></i>歌手库</a>
         <a href="#/charts" data-nav="charts"><i class="ti ti-list-numbers" aria-hidden="true"></i>多维榜单</a>
         <a href="#/activity" data-nav="activity"><i class="ti ti-calendar" aria-hidden="true"></i>节目与活动</a>
         <a href="#/sources" data-nav="sources"><i class="ti ti-database" aria-hidden="true"></i>数据来源</a>
@@ -47,7 +49,7 @@
       <button class="side-link" type="button" data-action="method"><i class="ti ti-info-circle" aria-hidden="true"></i>数据口径</button>
       <div class="workspace">
         <span class="workspace-icon"><i class="ti ti-disc" aria-hidden="true"></i></span>
-        <span><strong>中国内地</strong><small>艺人研究</small></span>
+        <span><strong>全球歌手</strong><small data-site-subtitle data-i18n-keep>歌手研究</small></span>
       </div>
     </div>
   </aside>
@@ -56,15 +58,19 @@
     <header class="topbar">
       <div class="crumb-wrap">
         <button class="icon-button hamburger" type="button" data-action="menu" aria-label="打开导航" aria-controls="sidebar" aria-expanded="false"><i class="ti ti-menu-2" aria-hidden="true"></i></button>
-        <div class="breadcrumb" aria-label="当前位置"><span>工作台</span><i class="ti ti-chevron-right" aria-hidden="true"></i><strong id="crumb-current">艺人看板</strong></div>
+        <div class="breadcrumb" aria-label="当前位置"><span>工作台</span><i class="ti ti-chevron-right" aria-hidden="true"></i><strong id="crumb-current">歌手看板</strong></div>
       </div>
       <div class="top-actions">
-        <button class="search-trigger" type="button" data-action="search" aria-label="搜索艺人或歌曲" aria-haspopup="dialog">
-          <i class="ti ti-search" aria-hidden="true"></i><span>搜索艺人或歌曲</span><kbd id="search-shortcut">Ctrl K</kbd>
+        <details class="language-switch" id="site-languages">
+          <summary aria-label="切换界面语言"><span data-current-language data-i18n-keep>简体中文</span></summary>
+          <nav aria-label="界面语言"></nav>
+        </details>
+        <button class="search-trigger" type="button" data-action="search" aria-label="搜索歌手或歌曲" aria-haspopup="dialog">
+          <i class="ti ti-search" aria-hidden="true"></i><span>搜索歌手或歌曲</span><kbd id="search-shortcut">Ctrl K</kbd>
         </button>
       </div>
     </header>
-    <main id="main" class="page" tabindex="-1" aria-busy="true"><h1>艺人看板</h1><p role="status">正在载入艺人看板…</p></main>
+    <main id="main" class="page" tabindex="-1" aria-busy="true"><h1>歌手看板</h1><p role="status">正在载入歌手看板…</p></main>
   </div>
   <dialog id="overlay-dialog" class="dialog" aria-labelledby="dialog-title"></dialog>
   <div id="toast" role="status" aria-live="polite" hidden></div>

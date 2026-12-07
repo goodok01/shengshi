@@ -18,6 +18,7 @@
     disclosed: '已披露',
   };
   const artistKeyPattern = /^[A-Za-z0-9][A-Za-z0-9_-]{0,79}$/;
+  const artistRouteKeyPattern = /^(?:apple-[1-9]\d{0,15}|qq-[A-Za-z0-9]{14}|roster-[a-f0-9]{16}|musicbrainz-[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}|apple-global-[a-z]{2}-[1-9]\d{0,15})$/;
   const defaultFilters = { query: '', type: 'all', start: '', end: '', order: 'desc' };
   let filters = { ...defaultFilters };
   let view = 'details';
@@ -125,7 +126,7 @@
   }
 
   function artistLabel({ artistKey, artistName }) {
-    return /^(apple-\d+|qq-[A-Za-z0-9]{14}|roster-[a-f0-9]{16})$/.test(artistKey)
+    return artistRouteKeyPattern.test(artistKey)
       ? `<a class="text-button" href="#/artist/${text(artistKey)}">${text(artistName)}</a>`
       : text(artistName);
   }

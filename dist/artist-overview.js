@@ -251,7 +251,7 @@
     const archiveCutoff = new Date(Date.parse(range.end) - 89 * dayMs).toISOString().slice(0, 10);
     for (const record of list(source)) {
       if (!record || !eventTypes.has(record.type) || !text(record.title) ||
-          (record.artistKey && !keys.has(record.artistKey))) continue;
+          !keys.has(text(record.artistKey)) || !evidenceLink(record.sourceUrl)) continue;
       const { date, dateBasis } = eventDate(record);
       const dateEnd = day(record.dateEnd) ?? date;
       if (!date || date > upcomingEnd || dateEnd < date) continue;
@@ -260,7 +260,8 @@
       const occurrence = eventOccurrence(record, date, range.end, dateBasis);
       const previous = unique.get(identity);
       if (!previous || (previous.occurrence === 'unverified' && occurrence !== 'unverified')) {
-        unique.set(identity, { ...record, date, dateBasis, dateEnd: dateEnd !== date ? dateEnd : null, occurrence });
+        const market = markets.has(record.market) ? record.market : null;
+        unique.set(identity, { ...record, date, dateBasis, dateEnd: dateEnd !== date ? dateEnd : null, occurrence, market });
       }
     }
     const mostRecentFirst = (a, b) => b.date.localeCompare(a.date) || byName.compare(a.title, b.title);
@@ -272,7 +273,15 @@
     const counts = Object.fromEntries([...eventTypes].map(type => [type, known ? 0 : null]));
     counts.total = known ? rows.length : null;
     for (const row of rows) counts[row.type]++;
-    return { rows, upcoming, archive, counts, last: rows[0] ?? null, exposure: exposureTimeline(all, range.end, known) };
+    const timeline = rows => exposureTimeline(rows, range.end, known);
+    const exposureByMarket = {
+      world: timeline(all.filter(row => row.market !== null)),
+      mainland: timeline(all.filter(row => row.market === 'mainland')),
+      overseas: timeline(all.filter(row => row.market === 'overseas')),
+      global: timeline(all.filter(row => row.market === 'global')),
+      unclassified: timeline(all.filter(row => row.market === null)),
+    };
+    return { rows, upcoming, archive, counts, last: rows[0] ?? null, exposure: timeline(all), exposureByMarket };
   }
 
   function metricSummary(metrics, workspace, keys, range) {
@@ -410,7 +419,8 @@
       unclassifiedMetrics: authorised.filter(row => !row.market),
     };
     return {
-      asOfDate, periodDays, dateRange, charts, catalogues, events, exposureTimeline: events.exposure, coreMusic,
+      asOfDate, periodDays, dateRange, charts, catalogues, events, coreMusic,
+      exposureTimeline: events.exposure, exposureByMarket: events.exposureByMarket,
       domesticMetrics, attention, overseasMetrics, publicPageviews, coverage,
     };
   }
