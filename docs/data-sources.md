@@ -12,5 +12,7 @@
 
 ## 全球歌手与录音
 
+站点服务暂时无法读取国际目录时，浏览器可直接向相同公开目录发起无凭据查询。查询词和作品标识会发给对应的公开目录。
+
 - MusicBrainz 提供公开音乐目录。搜索按名称或别名返回档案，作品读取核对录音的艺人署名。MusicBrainz 核心资料采用 CC0；来源条款适用于各自数据。[API](https://musicbrainz.org/doc/MusicBrainz_API) · [数据许可](https://musicbrainz.org/doc/MusicBrainz_Database/License)
 - Apple 的公开搜索与查询按商店地区返回档案及作品。地区代码表示该商店；同一平台编号在界面保持相应的商店标识。[iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/)

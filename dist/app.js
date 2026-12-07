@@ -17,6 +17,7 @@
   const sourceHosts = { apple: 'music.apple.com', qq: 'y.qq.com' };
   const sourceNames = { apple: 'Apple Music', qq: 'QQ 音乐', musicbrainz: 'MusicBrainz' };
   const platformKeyPattern = /^(?:apple-[1-9]\d*|qq-[A-Za-z0-9]{14}|musicbrainz-[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}|apple-global-[a-z]{2}-[1-9]\d{0,15})$/;
+  const globalKeyPattern = /^(?:musicbrainz-|apple-global-)/;
   const roster = window.SHENGSHI_ROSTER;
   const rosterByKey = new Map(roster.map(artist => [artist.key, artist]));
   const initialArtist = roster.find(artist => artist.name === '周深')?.key ?? roster[0]?.key;
@@ -683,10 +684,15 @@
     state.artistData.set(key, workspace);
     try {
       const suffix = refresh ? '?refresh=1' : '';
-      const response = await fetch('./api/artist-data/' + key + suffix, { cache: 'no-store' });
-      if (!response.ok) throw new Error('Artist data unavailable');
-      const data = await response.json();
-      if (data.key !== key || !Array.isArray(data.catalogs)) throw new Error('Invalid artist data');
+      const response = await fetch('./api/artist-data/' + key + suffix, { cache: 'no-store' }).catch(() => null);
+      let data = response?.ok ? await response.json().catch(() => null) : null;
+      const hasCurrentCatalogue = data?.catalogs?.some(row =>
+        ['live', 'cache', 'empty'].includes(row.status) && row.artist);
+      if (globalKeyPattern.test(key) && !hasCurrentCatalogue && window.SHENGSHI_GLOBAL_DIRECTORY) {
+        const publicRead = await window.SHENGSHI_GLOBAL_DIRECTORY.details(key, { refresh }).catch(() => null);
+        if (publicRead?.catalogs?.some(row => row.artist)) data = publicRead;
+      }
+      if (data?.key !== key || !Array.isArray(data.catalogs)) throw new Error('Artist data unavailable');
       workspace.catalogs = data.catalogs.map(catalog => {
         const old = previous?.catalogs.find(item => item.key === catalog.key);
         if (old?.songs?.length && ['snapshot', 'unavailable'].includes(catalog.status) &&
@@ -890,10 +896,16 @@
     updateSearchResults(scope);
     lookup.timer = window.setTimeout(async () => {
       try {
-        const response = await fetch('./api/artists?' + new URLSearchParams({ q: query }), { signal: controller.signal });
-        if (!response.ok) throw new Error('Catalog unavailable');
-        const data = await response.json();
+        const options = { signal: controller.signal };
+        const response = await fetch('./api/artists?' + new URLSearchParams({ q: query }), options).catch(() => null);
+        let data = response?.ok ? await response.json().catch(() => null) : null;
         if (controller.signal.aborted) return;
+        if ((!data?.available || data.status === 'snapshot') && window.SHENGSHI_GLOBAL_DIRECTORY) {
+          const publicSearch = await window.SHENGSHI_GLOBAL_DIRECTORY.search(query, options).catch(() => null);
+          if (publicSearch?.artists?.length || (!data?.artists?.length && publicSearch?.available)) data = publicSearch;
+        }
+        if (controller.signal.aborted) return;
+        if (!Array.isArray(data?.artists)) throw new Error('Catalog unavailable');
         lookup.artists = data.artists.filter(validCatalogArtist);
         lookup.artists.forEach(artist => state.catalog.set(artist.key, artist));
         lookup.status = data.status === 'snapshot' ? 'snapshot' : data.available ? 'ready' : 'unavailable';
