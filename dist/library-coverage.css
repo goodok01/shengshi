@@ -1,0 +1,128 @@
+.library-coverage,
+.library-candidates {
+  margin-block: 12px 14px;
+}
+
+.library-coverage-head {
+  align-items: center;
+  flex-wrap: wrap;
+  padding-bottom: 10px;
+}
+
+.library-coverage-times {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 12px;
+  row-gap: 4px;
+  color: var(--muted);
+  font-size: .8125rem;
+}
+
+.library-coverage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 153px), 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0 16px 12px;
+  list-style: none;
+}
+
+.library-coverage-card {
+  min-width: 0;
+  padding: 9px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fbf8f5;
+}
+
+.library-coverage-card h3,
+.library-candidate h3 {
+  margin: 0;
+  font-size: .875rem;
+  font-weight: 680;
+}
+
+.library-coverage-value {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin-block: 5px;
+  color: var(--muted);
+  font-size: .8125rem;
+}
+
+.library-coverage-count {
+  color: var(--text);
+  font: 740 1.42rem/1.15 var(--number);
+  font-variant-numeric: tabular-nums;
+}
+
+.library-coverage-unknown {
+  min-height: 1.58rem;
+  align-content: center;
+}
+
+.library-coverage-notice,
+.library-coverage-card p,
+.library-candidate p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .8125rem;
+  line-height: 1.45;
+}
+
+.library-coverage-notice {
+  padding: 0 16px 11px;
+}
+
+.library-candidate-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.library-candidate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 11px;
+  padding: 9px 16px;
+  border-top: 1px solid var(--border);
+}
+
+.library-candidate p {
+  margin-top: 3px;
+}
+
+.library-candidate a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  font-size: .8125rem;
+}
+
+@media (max-width: 600px) {
+  .library-coverage-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .library-coverage-grid,
+  .library-coverage-notice,
+  .library-candidate {
+    padding-inline: 12px;
+  }
+
+  .library-coverage-head button,
+  .library-candidate a {
+    min-height: 42px;
+  }
+}
+.library-candidate-links { display: inline-flex; gap: .8rem; flex-wrap: wrap; }
+.library-roster-dashboard { margin-bottom: 1.25rem; }
+.library-refresh-actions { margin: .75rem 0; display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; }
+.library-refresh-actions p { margin: 0; color: var(--muted); font-size: .85rem; }
+.library-observed { margin: 1rem 0; }
+.library-observed .rank-table th, .library-observed .rank-table td { text-align: left; }
+.library-observed .rank-table th.numeric, .library-observed .rank-table td.numeric { text-align: right; }
+.library-observed .note { padding: 0 1rem; color: var(--muted); font-size: .85rem; }

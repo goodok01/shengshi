@@ -1,0 +1,27 @@
+/*! Tabler Icons 3.31.0 · MIT License · https://github.com/tabler/tabler-icons */
+@font-face { font-family: "Tabler Icons"; src: url("./assets/icons.woff") format("woff"); font-display: block; }
+.ti { font-family: "Tabler Icons"; font-style: normal; font-weight: normal; line-height: 1; display: inline-block; -webkit-font-smoothing: antialiased; }
+.ti-activity::before { content: "\ed23"; }
+.ti-calendar-event::before { content: "\ea52"; }
+.ti-caret-down-filled::before { content: "\fb2a"; }
+.ti-caret-up-filled::before { content: "\fb2d"; }
+.ti-chart-bar::before { content: "\ea59"; }
+.ti-chevron-down::before { content: "\ea5f"; }
+.ti-chevron-left::before { content: "\ea60"; }
+.ti-chevron-right::before { content: "\ea61"; }
+.ti-disc::before { content: "\ea90"; }
+.ti-download::before { content: "\ea96"; }
+.ti-flame::before { content: "\ec2c"; }
+.ti-flask::before { content: "\ebd2"; }
+.ti-headphones::before { content: "\eabd"; }
+.ti-info-circle::before { content: "\eac5"; }
+.ti-layers-linked::before { content: "\eea1"; }
+.ti-layout-dashboard::before { content: "\f02c"; }
+.ti-menu-2::before { content: "\ec42"; }
+.ti-minus::before { content: "\eaf2"; }
+.ti-music::before { content: "\eafc"; }
+.ti-search::before { content: "\eb1c"; }
+.ti-star::before { content: "\eb2e"; }
+.ti-star-filled::before { content: "\f6a6"; }
+.ti-users::before { content: "\ebf2"; }
+.ti-x::before { content: "\eb55"; }

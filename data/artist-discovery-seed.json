@@ -1,0 +1,834 @@
+{
+  "roster-61ecfb7d58a25748": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:08:43.186Z",
+    "candidates": [
+      {
+        "key": "apple-425208570",
+        "name": "鄧紫棋",
+        "url": "https://music.apple.com/cn/artist/%E9%82%93%E7%B4%AB%E6%A3%8B/425208570",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1884822487",
+        "name": "G.E.M. 邓紫棋",
+        "url": "https://music.apple.com/cn/artist/g-e-m-%E9%82%93%E7%B4%AB%E6%A3%8B/1884822487",
+        "genre": null
+      }
+    ]
+  },
+  "roster-5f22d7f0ddeebbf3": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:08:46.233Z",
+    "candidates": [
+      {
+        "key": "apple-1525196540",
+        "name": "郑浩",
+        "url": "https://music.apple.com/cn/artist/%E9%83%91%E6%B5%A9/1525196540",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1712625172",
+        "name": "郑浩",
+        "url": "https://music.apple.com/cn/artist/%E9%83%91%E6%B5%A9/1712625172",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1702841771",
+        "name": "郑浩",
+        "url": "https://music.apple.com/cn/artist/%E9%83%91%E6%B5%A9/1702841771",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-6840285290",
+        "name": "郑浩",
+        "url": "https://music.apple.com/cn/artist/%E9%83%91%E6%B5%A9/6840285290",
+        "genre": null
+      }
+    ]
+  },
+  "roster-784acbfe61aa5844": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:08:49.874Z",
+    "candidates": [
+      {
+        "key": "apple-211566950",
+        "name": "李佳薇",
+        "url": "https://music.apple.com/cn/artist/%E6%9D%8E%E4%BD%B3%E8%96%87/211566950",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-6ea294551795c394": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:08:53.453Z",
+    "candidates": [
+      {
+        "key": "apple-1494265263",
+        "name": "泽国同学",
+        "url": "https://music.apple.com/cn/artist/%E6%B3%BD%E5%9B%BD%E5%90%8C%E5%AD%A6/1494265263",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1632056139",
+        "name": "泽国同学",
+        "url": "https://music.apple.com/cn/artist/%E6%B3%BD%E5%9B%BD%E5%90%8C%E5%AD%A6/1632056139",
+        "genre": "中国音乐"
+      }
+    ]
+  },
+  "roster-f61ed558f93e4dc1": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:08:57.064Z",
+    "candidates": [
+      {
+        "key": "apple-1574162938",
+        "name": "浅影阿",
+        "url": "https://music.apple.com/cn/artist/%E6%B5%85%E5%BD%B1%E9%98%BF/1574162938",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-8c0bb573ce5e9b54": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:00.642Z",
+    "candidates": [
+      {
+        "key": "apple-1445757996",
+        "name": "蒋雪儿Snow.J",
+        "url": "https://music.apple.com/cn/artist/%E8%92%8B%E9%9B%AA%E5%84%BFsnow-j/1445757996",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-eaf2be4cfb6b137c": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:04.301Z",
+    "candidates": [
+      {
+        "key": "apple-1642739161",
+        "name": "郭静",
+        "url": "https://music.apple.com/cn/artist/%E9%83%AD%E9%9D%99/1642739161",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-9454d6b0ac24f898": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:07.916Z",
+    "candidates": [
+      {
+        "key": "apple-869293938",
+        "name": "梁博",
+        "url": "https://music.apple.com/cn/artist/%E6%A2%81%E5%8D%9A/869293938",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-ba091325fe967466": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:12:32.176Z",
+    "candidates": [
+      {
+        "key": "apple-1510756129",
+        "name": "顏人中",
+        "url": "https://music.apple.com/cn/artist/%E9%A2%9C%E4%BA%BA%E4%B8%AD/1510756129",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-6fa465eab5209945": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:15.171Z",
+    "candidates": [
+      {
+        "key": "apple-201549024",
+        "name": "方大同",
+        "url": "https://music.apple.com/cn/artist/%E6%96%B9%E5%A4%A7%E5%90%8C/201549024",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-3cfe25312199090b": {
+    "sourceId": "apple",
+    "status": "empty",
+    "fetchedAt": "2026-12-02T08:09:18.680Z",
+    "candidates": []
+  },
+  "roster-06e37ce790f2c7f3": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:22.302Z",
+    "candidates": [
+      {
+        "key": "apple-1787330918",
+        "name": "烟嗓船长",
+        "url": "https://music.apple.com/cn/artist/%E7%83%9F%E5%97%93%E8%88%B9%E9%95%BF/1787330918",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1805723678",
+        "name": "烟嗓船长",
+        "url": "https://music.apple.com/cn/artist/%E7%83%9F%E5%97%93%E8%88%B9%E9%95%BF/1805723678",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-a343a09bce5f07d1": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:25.945Z",
+    "candidates": [
+      {
+        "key": "apple-369187486",
+        "name": "刘欢",
+        "url": "https://music.apple.com/cn/artist/%E5%88%98%E6%AC%A2/369187486",
+        "genre": "国际流行"
+      },
+      {
+        "key": "apple-1789308873",
+        "name": "刘欢",
+        "url": "https://music.apple.com/cn/artist/%E5%88%98%E6%AC%A2/1789308873",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1681470423",
+        "name": "刘欢",
+        "url": "https://music.apple.com/cn/artist/%E5%88%98%E6%AC%A2/1681470423",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-587fb88f504d1574": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:29.642Z",
+    "candidates": [
+      {
+        "key": "apple-1537593705",
+        "name": "徐良",
+        "url": "https://music.apple.com/cn/artist/%E5%BE%90%E8%89%AF/1537593705",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-657692607",
+        "name": "徐良",
+        "url": "https://music.apple.com/cn/artist/%E5%BE%90%E8%89%AF/657692607",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-fd1dbfd605419c48": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:33.281Z",
+    "candidates": [
+      {
+        "key": "apple-1449956074",
+        "name": "江辰",
+        "url": "https://music.apple.com/cn/artist/%E6%B1%9F%E8%BE%B0/1449956074",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-9e1339c8fa6453a8": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:36.675Z",
+    "candidates": [
+      {
+        "key": "apple-1577167439",
+        "name": "小蓝背心",
+        "url": "https://music.apple.com/cn/artist/%E5%B0%8F%E8%93%9D%E8%83%8C%E5%BF%83/1577167439",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-0aeae354f6749941": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:12:39.289Z",
+    "candidates": [
+      {
+        "key": "apple-477669285",
+        "name": "盧廣仲",
+        "url": "https://music.apple.com/cn/artist/%E5%8D%A2%E5%B9%BF%E4%BB%B2/477669285",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-cd289a6f039bded2": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:44.065Z",
+    "candidates": [
+      {
+        "key": "apple-1480192431",
+        "name": "宝石Gem",
+        "url": "https://music.apple.com/cn/artist/%E5%AE%9D%E7%9F%B3gem/1480192431",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-a845c5cdaf81e271": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:47.471Z",
+    "candidates": [
+      {
+        "key": "apple-29431462",
+        "name": "胡彦斌",
+        "url": "https://music.apple.com/cn/artist/%E8%83%A1%E5%BD%A6%E6%96%8C/29431462",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-80945207d929b281": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:51.115Z",
+    "candidates": [
+      {
+        "key": "apple-1456482041",
+        "name": "邵帅",
+        "url": "https://music.apple.com/cn/artist/%E9%82%B5%E5%B8%85/1456482041",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-65c564fbd7eb6af7": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:54.709Z",
+    "candidates": [
+      {
+        "key": "apple-1476492545",
+        "name": "沈谧仁",
+        "url": "https://music.apple.com/cn/artist/%E6%B2%88%E8%B0%A7%E4%BB%81/1476492545",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1657393549",
+        "name": "沈谧仁",
+        "url": "https://music.apple.com/cn/artist/%E6%B2%88%E8%B0%A7%E4%BB%81/1657393549",
+        "genre": null
+      }
+    ]
+  },
+  "roster-75acb477f0db2bd3": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:09:58.290Z",
+    "candidates": [
+      {
+        "key": "apple-1500734558",
+        "name": "王睿卓",
+        "url": "https://music.apple.com/cn/artist/%E7%8E%8B%E7%9D%BF%E5%8D%93/1500734558",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-1cc698753db14b0c": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:10:02.015Z",
+    "candidates": [
+      {
+        "key": "apple-1588558012",
+        "name": "杜宣达",
+        "url": "https://music.apple.com/cn/artist/%E6%9D%9C%E5%AE%A3%E8%BE%BE/1588558012",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-1cb60862c9b788fe": {
+    "sourceId": "apple",
+    "status": "empty",
+    "fetchedAt": "2026-12-02T08:10:05.588Z",
+    "candidates": []
+  },
+  "roster-3cd4509a6500a5e0": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:10:09.184Z",
+    "candidates": [
+      {
+        "key": "apple-1222601282",
+        "name": "付豪",
+        "url": "https://music.apple.com/cn/artist/%E4%BB%98%E8%B1%AA/1222601282",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1655641540",
+        "name": "付豪",
+        "url": "https://music.apple.com/cn/artist/%E4%BB%98%E8%B1%AA/1655641540",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-d6010bf4ba3a7d68": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:10:12.830Z",
+    "candidates": [
+      {
+        "key": "apple-6802449515",
+        "name": "顿珠拉姆",
+        "url": "https://music.apple.com/cn/artist/%E9%A1%BF%E7%8F%A0%E6%8B%89%E5%A7%86/6802449515",
+        "genre": null
+      }
+    ]
+  },
+  "roster-16f5b74511b2b9c0": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:10:16.315Z",
+    "candidates": [
+      {
+        "key": "apple-1053286324",
+        "name": "花粥",
+        "url": "https://music.apple.com/cn/artist/%E8%8A%B1%E7%B2%A5/1053286324",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-9953dfc8767c1dd1": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:12:35.738Z",
+    "candidates": [
+      {
+        "key": "apple-41867774",
+        "name": "周傳雄",
+        "url": "https://music.apple.com/cn/artist/%E5%91%A8%E4%BC%A0%E9%9B%84/41867774",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-c103c249c6f1f296": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:10:23.653Z",
+    "candidates": [
+      {
+        "key": "apple-1558857601",
+        "name": "王赫野",
+        "url": "https://music.apple.com/cn/artist/%E7%8E%8B%E8%B5%AB%E9%87%8E/1558857601",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-65665454e011ee2c": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:10:27.297Z",
+    "candidates": [
+      {
+        "key": "apple-1537453558",
+        "name": "队长",
+        "url": "https://music.apple.com/cn/artist/%E9%98%9F%E9%95%BF/1537453558",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-e3f6cfad8748609c": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:10:30.777Z",
+    "candidates": [
+      {
+        "key": "apple-1781222331",
+        "name": "田园",
+        "url": "https://music.apple.com/cn/artist/%E7%94%B0%E5%9B%AD/1781222331",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-3eda8732228004f5": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:10:34.497Z",
+    "candidates": [
+      {
+        "key": "apple-1481257062",
+        "name": "李晓杰",
+        "url": "https://music.apple.com/cn/artist/%E6%9D%8E%E6%99%93%E6%9D%B0/1481257062",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-96306abeaeacf1e7": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:12:43.007Z",
+    "candidates": [
+      {
+        "key": "apple-369289818",
+        "name": "張震嶽",
+        "url": "https://music.apple.com/cn/artist/%E5%BC%A0%E9%9C%87%E5%B2%B3/369289818",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-02bb81b2e36cf910": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:10:41.657Z",
+    "candidates": [
+      {
+        "key": "apple-690432144",
+        "name": "彭佳慧",
+        "url": "https://music.apple.com/cn/artist/%E5%BD%AD%E4%BD%B3%E6%85%A7/690432144",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-a30ffd4d6c4a3cd1": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:12:46.549Z",
+    "candidates": [
+      {
+        "key": "apple-367991488",
+        "name": "黃小琥",
+        "url": "https://music.apple.com/cn/artist/%E9%BB%84%E5%B0%8F%E7%90%A5/367991488",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-9ef97ca012ec72a1": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:10:48.811Z",
+    "candidates": [
+      {
+        "key": "apple-1631338238",
+        "name": "叶倩文",
+        "url": "https://music.apple.com/cn/artist/%E5%8F%B6%E5%80%A9%E6%96%87/1631338238",
+        "genre": null
+      }
+    ]
+  },
+  "roster-334a30543d5fb3d4": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:10:52.652Z",
+    "candidates": [
+      {
+        "key": "apple-599515753",
+        "name": "阿杜",
+        "url": "https://music.apple.com/cn/artist/%E9%98%BF%E6%9D%9C/599515753",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-ffba5bf30e3c0732": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:10:57.215Z",
+    "candidates": [
+      {
+        "key": "apple-715506351",
+        "name": "王强",
+        "url": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%BC%BA/715506351",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1468542624",
+        "name": "王强",
+        "url": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%BC%BA/1468542624",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-b59a346afc8ddbdf": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:10:59.594Z",
+    "candidates": [
+      {
+        "key": "apple-295060477",
+        "name": "家家",
+        "url": "https://music.apple.com/cn/artist/%E5%AE%B6%E5%AE%B6/295060477",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-c1e68de0fb019654": {
+    "sourceId": "apple",
+    "status": "empty",
+    "fetchedAt": "2026-12-02T08:11:03.264Z",
+    "candidates": []
+  },
+  "roster-08b3432cf0bf8d04": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:11:06.804Z",
+    "candidates": [
+      {
+        "key": "apple-545207892",
+        "name": "Shila Amzah",
+        "url": "https://music.apple.com/cn/artist/%E8%8C%9C%E6%8B%89/545207892",
+        "genre": "国际流行"
+      }
+    ]
+  },
+  "roster-0228dafb85f5f52d": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:11:10.473Z",
+    "candidates": [
+      {
+        "key": "apple-929494111",
+        "name": "马天宇",
+        "url": "https://music.apple.com/cn/artist/%E9%A9%AC%E5%A4%A9%E5%AE%87/929494111",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-9ec3c4b728b645bb": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:11:14.000Z",
+    "candidates": [
+      {
+        "key": "apple-681639010",
+        "name": "弦子",
+        "url": "https://music.apple.com/cn/artist/%E5%BC%A6%E5%AD%90/681639010",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1788822444",
+        "name": "弦子",
+        "url": "https://music.apple.com/cn/artist/%E5%BC%A6%E5%AD%90/1788822444",
+        "genre": "国际流行"
+      }
+    ]
+  },
+  "roster-2de4ea7dd8d7a243": {
+    "sourceId": "apple",
+    "status": "empty",
+    "fetchedAt": "2026-12-02T08:11:17.746Z",
+    "candidates": []
+  },
+  "roster-30af13e8f5875578": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:11:21.172Z",
+    "candidates": [
+      {
+        "key": "apple-1435562780",
+        "name": "KnowKnow",
+        "url": "https://music.apple.com/cn/artist/knowknow/1435562780",
+        "genre": "嘻哈/说唱"
+      }
+    ]
+  },
+  "roster-c9649c1082c406d2": {
+    "sourceId": "apple",
+    "status": "empty",
+    "fetchedAt": "2026-12-02T08:11:24.826Z",
+    "candidates": []
+  },
+  "roster-9cdb5d007182bb11": {
+    "sourceId": "apple",
+    "status": "empty",
+    "fetchedAt": "2026-12-02T08:11:28.559Z",
+    "candidates": []
+  },
+  "roster-dfc59791793b8e70": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:11:32.132Z",
+    "candidates": [
+      {
+        "key": "apple-639542802",
+        "name": "龙梅子",
+        "url": "https://music.apple.com/cn/artist/%E9%BE%99%E6%A2%85%E5%AD%90/639542802",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-367d462d55be4dda": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:11:35.737Z",
+    "candidates": [
+      {
+        "key": "apple-1523858119",
+        "name": "杨钰莹",
+        "url": "https://music.apple.com/cn/artist/%E6%9D%A8%E9%92%B0%E8%8E%B9/1523858119",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1783391644",
+        "name": "杨钰莹",
+        "url": "https://music.apple.com/cn/artist/%E6%9D%A8%E9%92%B0%E8%8E%B9/1783391644",
+        "genre": null
+      },
+      {
+        "key": "apple-1645526403",
+        "name": "杨钰莹",
+        "url": "https://music.apple.com/cn/artist/%E6%9D%A8%E9%92%B0%E8%8E%B9/1645526403",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-c57554c5a9609276": {
+    "sourceId": "apple",
+    "status": "empty",
+    "fetchedAt": "2026-12-02T08:11:39.418Z",
+    "candidates": []
+  },
+  "roster-e80f0017746890b0": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:11:42.826Z",
+    "candidates": [
+      {
+        "key": "apple-651936015",
+        "name": "冷漠",
+        "url": "https://music.apple.com/cn/artist/%E5%86%B7%E6%BC%A0/651936015",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1455133700",
+        "name": "冷漠",
+        "url": "https://music.apple.com/cn/artist/%E5%86%B7%E6%BC%A0/1455133700",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-436ce6959d7b0686": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:11:46.413Z",
+    "candidates": [
+      {
+        "key": "apple-638036029",
+        "name": "吉克隽逸",
+        "url": "https://music.apple.com/cn/artist/%E5%90%89%E5%85%8B%E9%9A%BD%E9%80%B8/638036029",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-909e04ef1edd9707": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:11:50.027Z",
+    "candidates": [
+      {
+        "key": "apple-1236057411",
+        "name": "金南玲",
+        "url": "https://music.apple.com/cn/artist/%E9%87%91%E5%8D%97%E7%8E%B2/1236057411",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-75119a22f3f76f5d": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:11:53.740Z",
+    "candidates": [
+      {
+        "key": "apple-1483448018",
+        "name": "邓典",
+        "url": "https://music.apple.com/cn/artist/%E9%82%93%E5%85%B8/1483448018",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-023989863d198e68": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:11:57.263Z",
+    "candidates": [
+      {
+        "key": "apple-1618449662",
+        "name": "刘宇",
+        "url": "https://music.apple.com/cn/artist/%E5%88%98%E5%AE%87/1618449662",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-5c421e0d7044cdbe": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:12:00.954Z",
+    "candidates": [
+      {
+        "key": "apple-1219157172",
+        "name": "Jackson Wang",
+        "url": "https://music.apple.com/cn/artist/jackson-wang/1219157172",
+        "genre": "国际流行"
+      }
+    ]
+  },
+  "roster-95ff87ed0eb22ba0": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:12:04.455Z",
+    "candidates": [
+      {
+        "key": "apple-1278206715",
+        "name": "白鹿",
+        "url": "https://music.apple.com/cn/artist/%E7%99%BD%E9%B9%BF/1278206715",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1826939207",
+        "name": "白鹿",
+        "url": "https://music.apple.com/cn/artist/%E7%99%BD%E9%B9%BF/1826939207",
+        "genre": "故事"
+      }
+    ]
+  },
+  "roster-84a992d581c0aed3": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:12:08.070Z",
+    "candidates": [
+      {
+        "key": "apple-324948448",
+        "name": "蔡淳佳",
+        "url": "https://music.apple.com/cn/artist/%E8%94%A1%E6%B7%B3%E4%BD%B3/324948448",
+        "genre": "国语流行"
+      }
+    ]
+  },
+  "roster-41ed4babeb443101": {
+    "sourceId": "apple",
+    "status": "empty",
+    "fetchedAt": "2026-12-02T08:12:11.823Z",
+    "candidates": []
+  },
+  "roster-b027f4efb3511c57": {
+    "sourceId": "apple",
+    "status": "available",
+    "fetchedAt": "2026-12-02T08:12:15.522Z",
+    "candidates": [
+      {
+        "key": "apple-371327182",
+        "name": "苏醒",
+        "url": "https://music.apple.com/cn/artist/%E8%8B%8F%E9%86%92/371327182",
+        "genre": "国语流行"
+      },
+      {
+        "key": "apple-1634158156",
+        "name": "苏醒",
+        "url": "https://music.apple.com/cn/artist/%E8%8B%8F%E9%86%92/1634158156",
+        "genre": "国语流行"
+      }
+    ]
+  }
+}

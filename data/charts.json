@@ -1,0 +1,1107 @@
+[
+  {
+    "id": "qq",
+    "name": "QQ 音乐",
+    "title": "内地榜",
+    "sourceUrl": "https://y.qq.com/n/ryqq_v2/toplist/5",
+    "sourceDate": "2026-11-26",
+    "updatedAt": "2026-11-25T16:00:00.000Z",
+    "fetchedAt": "2026-12-01T04:43:48.509Z",
+    "tracks": [
+      {
+        "id": "002lzYCa14usQ5",
+        "rank": 1,
+        "title": "慌啥子嘛 (赵本山版)",
+        "artist": "赵本山",
+        "artistId": "003BQ5tR20tHEG",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003BQ5tR20tHEG",
+        "artists": [
+          {
+            "id": "003BQ5tR20tHEG",
+            "name": "赵本山",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003BQ5tR20tHEG"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002lzYCa14usQ5",
+        "genre": null
+      },
+      {
+        "id": "004OkWaK0fbwj9",
+        "rank": 2,
+        "title": "宿命之外",
+        "artist": "时代少年团",
+        "artistId": "0039JTTG0s4SCv",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0039JTTG0s4SCv",
+        "artists": [
+          {
+            "id": "0039JTTG0s4SCv",
+            "name": "时代少年团",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0039JTTG0s4SCv"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004OkWaK0fbwj9",
+        "genre": null
+      },
+      {
+        "id": "002Baj3M1OGSmN",
+        "rank": 3,
+        "title": "Namuuhan",
+        "artist": "易烊千玺",
+        "artistId": "001IoTZp19YMDG",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001IoTZp19YMDG",
+        "artists": [
+          {
+            "id": "001IoTZp19YMDG",
+            "name": "易烊千玺",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001IoTZp19YMDG"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002Baj3M1OGSmN",
+        "genre": null
+      },
+      {
+        "id": "002RsKKv2Rd7Ih",
+        "rank": 4,
+        "title": "慌啥子嘛 (合唱版)",
+        "artist": "赵本山 / 赵大牛 / 球球",
+        "artistId": "003BQ5tR20tHEG",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003BQ5tR20tHEG",
+        "artists": [
+          {
+            "id": "003BQ5tR20tHEG",
+            "name": "赵本山",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003BQ5tR20tHEG"
+          },
+          {
+            "id": "003bzu6f3BELLA",
+            "name": "赵大牛",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003bzu6f3BELLA"
+          },
+          {
+            "id": "0003UO5L1a9p63",
+            "name": "球球",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0003UO5L1a9p63"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002RsKKv2Rd7Ih",
+        "genre": null
+      },
+      {
+        "id": "002uoh7A3NVn3P",
+        "rank": 5,
+        "title": "晚风",
+        "artist": "鹿晗",
+        "artistId": "001SqkF53OEhdO",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001SqkF53OEhdO",
+        "artists": [
+          {
+            "id": "001SqkF53OEhdO",
+            "name": "鹿晗",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001SqkF53OEhdO"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002uoh7A3NVn3P",
+        "genre": null
+      },
+      {
+        "id": "000d6yV90SauhZ",
+        "rank": 6,
+        "title": "亲密有间",
+        "artist": "张靓颖",
+        "artistId": "000aw4WC2EQYTv",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000aw4WC2EQYTv",
+        "artists": [
+          {
+            "id": "000aw4WC2EQYTv",
+            "name": "张靓颖",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000aw4WC2EQYTv"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000d6yV90SauhZ",
+        "genre": null
+      },
+      {
+        "id": "001o06q51R6oRV",
+        "rank": 7,
+        "title": "阴天也会有烦恼吗",
+        "artist": "TF_ING穆祉丞",
+        "artistId": "002azOKT1Ru3LK",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002azOKT1Ru3LK",
+        "artists": [
+          {
+            "id": "002azOKT1Ru3LK",
+            "name": "TF_ING穆祉丞",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002azOKT1Ru3LK"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001o06q51R6oRV",
+        "genre": null
+      },
+      {
+        "id": "001fSRme3DRTAD",
+        "rank": 8,
+        "title": "我们有那么多时间",
+        "artist": "半吨兄弟",
+        "artistId": "000KBVw62Xyb2H",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000KBVw62Xyb2H",
+        "artists": [
+          {
+            "id": "000KBVw62Xyb2H",
+            "name": "半吨兄弟",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000KBVw62Xyb2H"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001fSRme3DRTAD",
+        "genre": null
+      },
+      {
+        "id": "002swe0E0c9wLY",
+        "rank": 9,
+        "title": "冬天又来临",
+        "artist": "罗言RollFlash",
+        "artistId": "002UCgsA0F2VHh",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002UCgsA0F2VHh",
+        "artists": [
+          {
+            "id": "002UCgsA0F2VHh",
+            "name": "罗言RollFlash",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002UCgsA0F2VHh"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002swe0E0c9wLY",
+        "genre": null
+      },
+      {
+        "id": "004Cs95x0rzCVn",
+        "rank": 10,
+        "title": "慌啥子嘛",
+        "artist": "GooGoo",
+        "artistId": "000og2aj0WMb2v",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000og2aj0WMb2v",
+        "artists": [
+          {
+            "id": "000og2aj0WMb2v",
+            "name": "GooGoo",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000og2aj0WMb2v"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004Cs95x0rzCVn",
+        "genre": null
+      },
+      {
+        "id": "002TTnfc13TkgO",
+        "rank": 11,
+        "title": "时过境迁",
+        "artist": "苏艺馨Chency",
+        "artistId": "001ZbBj53vuU6J",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001ZbBj53vuU6J",
+        "artists": [
+          {
+            "id": "001ZbBj53vuU6J",
+            "name": "苏艺馨Chency",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001ZbBj53vuU6J"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002TTnfc13TkgO",
+        "genre": null
+      },
+      {
+        "id": "000J1jGJ0e4og7",
+        "rank": 12,
+        "title": "你猜",
+        "artist": "刘回",
+        "artistId": "001l6dXg494B90",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001l6dXg494B90",
+        "artists": [
+          {
+            "id": "001l6dXg494B90",
+            "name": "刘回",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001l6dXg494B90"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000J1jGJ0e4og7",
+        "genre": null
+      },
+      {
+        "id": "001g1SPQ2Fet9Z",
+        "rank": 13,
+        "title": "那是一瞬间的喜欢",
+        "artist": "厉娜",
+        "artistId": "004TyZNx4EGSnO",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/004TyZNx4EGSnO",
+        "artists": [
+          {
+            "id": "004TyZNx4EGSnO",
+            "name": "厉娜",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004TyZNx4EGSnO"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001g1SPQ2Fet9Z",
+        "genre": null
+      },
+      {
+        "id": "001h5iPq3GgO1Q",
+        "rank": 14,
+        "title": "世间",
+        "artist": "陈卓璇",
+        "artistId": "003Y4MC631LORe",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003Y4MC631LORe",
+        "artists": [
+          {
+            "id": "003Y4MC631LORe",
+            "name": "陈卓璇",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003Y4MC631LORe"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001h5iPq3GgO1Q",
+        "genre": null
+      },
+      {
+        "id": "003RyKu33eY4Pl",
+        "rank": 15,
+        "title": "Hot Shot",
+        "artist": "喻言",
+        "artistId": "004HQr9k3Qr6aB",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/004HQr9k3Qr6aB",
+        "artists": [
+          {
+            "id": "004HQr9k3Qr6aB",
+            "name": "喻言",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004HQr9k3Qr6aB"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003RyKu33eY4Pl",
+        "genre": null
+      },
+      {
+        "id": "002uaCOF3Euu5V",
+        "rank": 16,
+        "title": "最佳对手",
+        "artist": "云旗 / 郝熠然",
+        "artistId": "001QDC5W1SgNTY",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001QDC5W1SgNTY",
+        "artists": [
+          {
+            "id": "001QDC5W1SgNTY",
+            "name": "云旗",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001QDC5W1SgNTY"
+          },
+          {
+            "id": "000w8KZZ3Cu79r",
+            "name": "郝熠然",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000w8KZZ3Cu79r"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002uaCOF3Euu5V",
+        "genre": null
+      },
+      {
+        "id": "000T8lpF4KViUS",
+        "rank": 17,
+        "title": "愿与缘",
+        "artist": "王赫野 / 茜拉 (Shila Amzah)",
+        "artistId": "001frvj430X7HW",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001frvj430X7HW",
+        "artists": [
+          {
+            "id": "001frvj430X7HW",
+            "name": "王赫野",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001frvj430X7HW"
+          },
+          {
+            "id": "000VqtNp29puEZ",
+            "name": "茜拉 (Shila Amzah)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000VqtNp29puEZ"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000T8lpF4KViUS",
+        "genre": null
+      },
+      {
+        "id": "001CzuFN26t8RA",
+        "rank": 18,
+        "title": "慌啥子嘛",
+        "artist": "黄文文",
+        "artistId": "0028xmvF177q6v",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0028xmvF177q6v",
+        "artists": [
+          {
+            "id": "0028xmvF177q6v",
+            "name": "黄文文",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0028xmvF177q6v"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001CzuFN26t8RA",
+        "genre": null
+      },
+      {
+        "id": "000JYr243uruXC",
+        "rank": 19,
+        "title": "无一不是你",
+        "artist": "张远",
+        "artistId": "004PjYVG2cjyBK",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/004PjYVG2cjyBK",
+        "artists": [
+          {
+            "id": "004PjYVG2cjyBK",
+            "name": "张远",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004PjYVG2cjyBK"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000JYr243uruXC",
+        "genre": null
+      },
+      {
+        "id": "004YWdfH1Ur3cu",
+        "rank": 20,
+        "title": "只怪弄丢了你",
+        "artist": "烟嗓船长",
+        "artistId": "003Ruf1l1ygYFm",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003Ruf1l1ygYFm",
+        "artists": [
+          {
+            "id": "003Ruf1l1ygYFm",
+            "name": "烟嗓船长",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003Ruf1l1ygYFm"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004YWdfH1Ur3cu",
+        "genre": null
+      }
+    ]
+  },
+  {
+    "id": "apple",
+    "name": "Apple Music",
+    "title": "中国内地热门歌曲",
+    "sourceUrl": "https://music.apple.com/cn/new/top-charts/songs",
+    "updatedAt": "2026-12-01T05:45:00.000Z",
+    "fetchedAt": "2026-12-01T05:45:00.433Z",
+    "tracks": [
+      {
+        "id": "255921025",
+        "rank": 1,
+        "title": "我不难过",
+        "artist": "孙燕姿",
+        "artistId": "83405200",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%AD%99%E7%87%95%E5%A7%BF/83405200",
+        "releaseDate": "2003-01-10",
+        "url": "https://music.apple.com/cn/album/%E6%88%91%E4%B8%8D%E9%9A%BE%E8%BF%87/255920420?i=255921025",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "6829122414",
+        "rank": 2,
+        "title": "Hong Kong (feat. 王菲季候風)",
+        "artist": "The Weeknd",
+        "artistId": "479756766",
+        "artistUrl": "https://music.apple.com/cn/artist/the-weeknd/479756766",
+        "releaseDate": "2026-10-31",
+        "url": "https://music.apple.com/cn/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414",
+        "genre": "R&B/灵魂乐",
+        "genres": [
+          "R&B/灵魂乐"
+        ]
+      },
+      {
+        "id": "536009644",
+        "rank": 3,
+        "title": "发如雪",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2005-11-01",
+        "url": "https://music.apple.com/cn/album/%E5%8F%91%E5%A6%82%E9%9B%AA/536009641?i=536009644",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "535824738",
+        "rank": 4,
+        "title": "晴天",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2003-07-31",
+        "url": "https://music.apple.com/cn/album/%E6%99%B4%E5%A4%A9/535824731?i=535824738",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "536115195",
+        "rank": 5,
+        "title": "七里香",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2004-08-03",
+        "url": "https://music.apple.com/cn/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "905226305",
+        "rank": 6,
+        "title": "我怀念的",
+        "artist": "孙燕姿",
+        "artistId": "83405200",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%AD%99%E7%87%95%E5%A7%BF/83405200",
+        "releaseDate": "2007-03-22",
+        "url": "https://music.apple.com/cn/album/%E6%88%91%E6%80%80%E5%BF%B5%E7%9A%84/905226289?i=905226305",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "536115199",
+        "rank": 7,
+        "title": "搁浅",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2004-08-03",
+        "url": "https://music.apple.com/cn/album/%E6%90%81%E6%B5%85/536114662?i=536115199",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "6820428730",
+        "rank": 8,
+        "title": "NEON",
+        "artist": "A2O & A2O LITE",
+        "artistId": "1794043761",
+        "artistUrl": "https://music.apple.com/cn/artist/a2o/1794043761",
+        "releaseDate": "2026-10-13",
+        "url": "https://music.apple.com/cn/album/neon/6820428726?i=6820428730",
+        "genre": "K-Pop",
+        "genres": [
+          "K-Pop",
+          "国际流行"
+        ]
+      },
+      {
+        "id": "587743637",
+        "rank": 9,
+        "title": "明明就",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2012-12-11",
+        "url": "https://music.apple.com/cn/album/%E6%98%8E%E6%98%8E%E5%B0%B1/587743633?i=587743637",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "913803072",
+        "rank": 10,
+        "title": "Love Options",
+        "artist": "BESTie",
+        "artistId": "830073965",
+        "artistUrl": "https://music.apple.com/cn/artist/bestie/830073965",
+        "releaseDate": "2013-10-17",
+        "url": "https://music.apple.com/cn/album/love-options/913802950?i=913803072",
+        "genre": "K-Pop",
+        "genres": [
+          "K-Pop",
+          "国际流行",
+          "舞曲"
+        ]
+      },
+      {
+        "id": "1624001317",
+        "rank": 11,
+        "title": "花海",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2008-10-14",
+        "url": "https://music.apple.com/cn/album/%E8%8A%B1%E6%B5%B7/1624000713?i=1624001317",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "298837675",
+        "rank": 12,
+        "title": "开始懂了",
+        "artist": "孙燕姿",
+        "artistId": "83405200",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%AD%99%E7%87%95%E5%A7%BF/83405200",
+        "releaseDate": "2000-12-07",
+        "url": "https://music.apple.com/cn/album/%E5%BC%80%E5%A7%8B%E6%87%82%E4%BA%86/298837646?i=298837675",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "536009753",
+        "rank": 13,
+        "title": "一路向北 (Bonus Track)",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2005-11-01",
+        "url": "https://music.apple.com/cn/album/%E4%B8%80%E8%B7%AF%E5%90%91%E5%8C%97-bonus-track/536009641?i=536009753",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "535739349",
+        "rank": 14,
+        "title": "爱在西元前",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2001-09-14",
+        "url": "https://music.apple.com/cn/album/%E7%88%B1%E5%9C%A8%E8%A5%BF%E5%85%83%E5%89%8D/535739206?i=535739349",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1336404847",
+        "rank": 15,
+        "title": "等你下课 (with 杨瑞代)",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2018-01-18",
+        "url": "https://music.apple.com/cn/album/%E7%AD%89%E4%BD%A0%E4%B8%8B%E8%AF%BE-with-%E6%9D%A8%E7%91%9E%E4%BB%A3/1336404440?i=1336404847",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1134344911",
+        "rank": 16,
+        "title": "爱错",
+        "artist": "王力宏",
+        "artistId": "117741179",
+        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
+        "releaseDate": "2004-12-31",
+        "url": "https://music.apple.com/cn/album/%E7%88%B1%E9%94%99/1134344345?i=1134344911",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "6771326799",
+        "rank": 17,
+        "title": "那天下雨了",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2026-03-25",
+        "url": "https://music.apple.com/cn/album/%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86/6771326786?i=6771326799",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1624001324",
+        "rank": 18,
+        "title": "稻香",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2008-10-14",
+        "url": "https://music.apple.com/cn/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1095630246",
+        "rank": 19,
+        "title": "情歌",
+        "artist": "梁静茹",
+        "artistId": "531134701",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%A2%81%E9%9D%99%E8%8C%B9/531134701",
+        "releaseDate": "2009-01-16",
+        "url": "https://music.apple.com/cn/album/%E6%83%85%E6%AD%8C/1095630068?i=1095630246",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "536162079",
+        "rank": 20,
+        "title": "半岛铁盒",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2002-07-18",
+        "url": "https://music.apple.com/cn/album/%E5%8D%8A%E5%B2%9B%E9%93%81%E7%9B%92/536161722?i=536162079",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1579903651",
+        "rank": 21,
+        "title": "特别的人",
+        "artist": "方大同",
+        "artistId": "201549024",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%96%B9%E5%A4%A7%E5%90%8C/201549024",
+        "releaseDate": "2014-01-01",
+        "url": "https://music.apple.com/cn/album/%E7%89%B9%E5%88%AB%E7%9A%84%E4%BA%BA/1579903639?i=1579903651",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "6819551082",
+        "rank": 22,
+        "title": "DEPENDS",
+        "artist": "XG",
+        "artistId": "1609409493",
+        "artistUrl": "https://music.apple.com/cn/artist/xg/1609409493",
+        "releaseDate": "2026-11-06",
+        "url": "https://music.apple.com/cn/album/depends/6819551081?i=6819551082",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行",
+          "舞曲"
+        ]
+      },
+      {
+        "id": "6769327013",
+        "rank": 23,
+        "title": "玻璃",
+        "artist": "Gareth.T",
+        "artistId": "1330022393",
+        "artistUrl": "https://music.apple.com/cn/artist/gareth-t/1330022393",
+        "releaseDate": "2026-05-20",
+        "url": "https://music.apple.com/cn/album/%E7%8E%BB%E7%92%83/6769327003?i=6769327013",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "536009642",
+        "rank": 24,
+        "title": "夜曲",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2005-11-01",
+        "url": "https://music.apple.com/cn/album/%E5%A4%9C%E6%9B%B2/536009641?i=536009642",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1443352465",
+        "rank": 25,
+        "title": "爱情转移",
+        "artist": "陈奕迅",
+        "artistId": "137938148",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
+        "releaseDate": "2007-04-24",
+        "url": "https://music.apple.com/cn/album/%E7%88%B1%E6%83%85%E8%BD%AC%E7%A7%BB/1443352354?i=1443352465",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "905206660",
+        "rank": 26,
+        "title": "爱我还是他",
+        "artist": "陶喆",
+        "artistId": "16789930",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%B6%E5%96%86/16789930",
+        "releaseDate": "2005-01-07",
+        "url": "https://music.apple.com/cn/album/%E7%88%B1%E6%88%91%E8%BF%98%E6%98%AF%E4%BB%96/905206649?i=905206660",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1118757877",
+        "rank": 27,
+        "title": "告白气球",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2016-06-24",
+        "url": "https://music.apple.com/cn/album/%E5%91%8A%E7%99%BD%E6%B0%94%E7%90%83/1118757859?i=1118757877",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1053567928",
+        "rank": 28,
+        "title": "多远都要在一起",
+        "artist": "邓紫棋",
+        "artistId": "425208570",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%82%93%E7%B4%AB%E6%A3%8B/425208570",
+        "releaseDate": "2015-02-19",
+        "url": "https://music.apple.com/cn/album/%E5%A4%9A%E8%BF%9C%E9%83%BD%E8%A6%81%E5%9C%A8%E4%B8%80%E8%B5%B7/1053567923?i=1053567928",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "6836248225",
+        "rank": 29,
+        "title": "心动一半",
+        "artist": "Gareth.T",
+        "artistId": "1330022393",
+        "artistUrl": "https://music.apple.com/cn/artist/gareth-t/1330022393",
+        "releaseDate": "2026-11-27",
+        "url": "https://music.apple.com/cn/album/%E5%BF%83%E5%8A%A8%E4%B8%80%E5%8D%8A/6836248204?i=6836248225",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "536009647",
+        "rank": 30,
+        "title": "枫",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2005-11-01",
+        "url": "https://music.apple.com/cn/album/%E6%9E%AB/536009641?i=536009647",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1871400641",
+        "rank": 31,
+        "title": "关键词",
+        "artist": "林俊杰",
+        "artistId": "216635866",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%9E%97%E4%BF%8A%E6%9D%B0/216635866",
+        "releaseDate": "2015-12-25",
+        "url": "https://music.apple.com/cn/album/%E5%85%B3%E9%94%AE%E8%AF%8D/1871400633?i=1871400641",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "535739351",
+        "rank": 32,
+        "title": "简单爱",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2001-09-14",
+        "url": "https://music.apple.com/cn/album/%E7%AE%80%E5%8D%95%E7%88%B1/535739206?i=535739351",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "547173705",
+        "rank": 33,
+        "title": "说谎",
+        "artist": "林宥嘉",
+        "artistId": "436847316",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%9E%97%E5%AE%A5%E5%98%89/436847316",
+        "releaseDate": "2009-04-09",
+        "url": "https://music.apple.com/cn/album/%E8%AF%B4%E8%B0%8E/547158777?i=547173705",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "280911996",
+        "rank": 34,
+        "title": "遇见",
+        "artist": "孙燕姿",
+        "artistId": "83405200",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%AD%99%E7%87%95%E5%A7%BF/83405200",
+        "releaseDate": "2003-08-22",
+        "url": "https://music.apple.com/cn/album/%E9%81%87%E8%A7%81/280911988?i=280911996",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1528146380",
+        "rank": 35,
+        "title": "你不知道的事",
+        "artist": "王力宏",
+        "artistId": "117741179",
+        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
+        "releaseDate": "2010-08-12",
+        "url": "https://music.apple.com/cn/album/%E4%BD%A0%E4%B8%8D%E7%9F%A5%E9%81%93%E7%9A%84%E4%BA%8B/1528146376?i=1528146380",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "587743642",
+        "rank": 36,
+        "title": "红尘客栈",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2012-12-11",
+        "url": "https://music.apple.com/cn/album/%E7%BA%A2%E5%B0%98%E5%AE%A2%E6%A0%88/587743633?i=587743642",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "542922095",
+        "rank": 37,
+        "title": "十年",
+        "artist": "陈奕迅",
+        "artistId": "137938148",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
+        "releaseDate": "2003-04-15",
+        "url": "https://music.apple.com/cn/album/%E5%8D%81%E5%B9%B4/542922079?i=542922095",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1717030438",
+        "rank": 38,
+        "title": "唯一",
+        "artist": "邓紫棋",
+        "artistId": "425208570",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%82%93%E7%B4%AB%E6%A3%8B/425208570",
+        "releaseDate": "2023-09-24",
+        "url": "https://music.apple.com/cn/album/%E5%94%AF%E4%B8%80/1717030435?i=1717030438",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "536248196",
+        "rank": 39,
+        "title": "烟花易冷",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2010-05-18",
+        "url": "https://music.apple.com/cn/album/%E7%83%9F%E8%8A%B1%E6%98%93%E5%86%B7/536247746?i=536248196",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "541857036",
+        "rank": 40,
+        "title": "天黑黑",
+        "artist": "孙燕姿",
+        "artistId": "83405200",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%AD%99%E7%87%95%E5%A7%BF/83405200",
+        "releaseDate": "2000-06-08",
+        "url": "https://music.apple.com/cn/album/%E5%A4%A9%E9%BB%91%E9%BB%91/541856819?i=541857036",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1443783507",
+        "rank": 41,
+        "title": "孤独患者",
+        "artist": "陈奕迅",
+        "artistId": "137938148",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
+        "releaseDate": "2011-11-09",
+        "url": "https://music.apple.com/cn/album/%E5%AD%A4%E7%8B%AC%E6%82%A3%E8%80%85/1443783500?i=1443783507",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "744963040",
+        "rank": 42,
+        "title": "你就不要想起我",
+        "artist": "田馥甄",
+        "artistId": "417691809",
+        "artistUrl": "https://music.apple.com/cn/artist/%E7%94%B0%E9%A6%A5%E7%94%84/417691809",
+        "releaseDate": "2013-11-29",
+        "url": "https://music.apple.com/cn/album/%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91/744962939?i=744963040",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "933803606",
+        "rank": 43,
+        "title": "天龙八部之宿敌",
+        "artist": "许嵩",
+        "artistId": "601736777",
+        "artistUrl": "https://music.apple.com/cn/artist/%E8%AE%B8%E5%B5%A9/601736777",
+        "releaseDate": "2011-09-20",
+        "url": "https://music.apple.com/cn/album/%E5%A4%A9%E9%BE%99%E5%85%AB%E9%83%A8%E4%B9%8B%E5%AE%BF%E6%95%8C/933803600?i=933803606",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "347295290",
+        "rank": 44,
+        "title": "雨爱",
+        "artist": "杨丞琳",
+        "artistId": "299846702",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%9D%A8%E4%B8%9E%E7%90%B3/299846702",
+        "releaseDate": "2009-12-21",
+        "url": "https://music.apple.com/cn/album/%E9%9B%A8%E7%88%B1/347295255?i=347295290",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1118757873",
+        "rank": 45,
+        "title": "不该 (with 张惠妹)",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2016-06-24",
+        "url": "https://music.apple.com/cn/album/%E4%B8%8D%E8%AF%A5-with-%E5%BC%A0%E6%83%A0%E5%A6%B9/1118757859?i=1118757873",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1788007696",
+        "rank": 46,
+        "title": "可惜没如果",
+        "artist": "林俊杰",
+        "artistId": "216635866",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%9E%97%E4%BF%8A%E6%9D%B0/216635866",
+        "releaseDate": "2014-12-19",
+        "url": "https://music.apple.com/cn/album/%E5%8F%AF%E6%83%9C%E6%B2%A1%E5%A6%82%E6%9E%9C/1788007687?i=1788007696",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1071753628",
+        "rank": 47,
+        "title": "江南",
+        "artist": "林俊杰",
+        "artistId": "216635866",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%9E%97%E4%BF%8A%E6%9D%B0/216635866",
+        "releaseDate": "2004-06-04",
+        "url": "https://music.apple.com/cn/album/%E6%B1%9F%E5%8D%97/1071753622?i=1071753628",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "6763656876",
+        "rank": 48,
+        "title": "hate that i made you love me",
+        "artist": "Ariana Grande",
+        "artistId": "412778295",
+        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
+        "releaseDate": "2026-05-28",
+        "url": "https://music.apple.com/cn/album/hate-that-i-made-you-love-me/1895420989?i=6763656876",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1624001320",
+        "rank": 49,
+        "title": "兰亭序",
+        "artist": "周杰伦",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "releaseDate": "2008-10-14",
+        "url": "https://music.apple.com/cn/album/%E5%85%B0%E4%BA%AD%E5%BA%8F/1624000713?i=1624001320",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      },
+      {
+        "id": "1752810526",
+        "rank": 50,
+        "title": "恋人",
+        "artist": "李荣浩",
+        "artistId": "307674970",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%9D%8E%E8%8D%A3%E6%B5%A9/307674970",
+        "releaseDate": "2024-06-28",
+        "url": "https://music.apple.com/cn/album/%E6%81%8B%E4%BA%BA/1752810525?i=1752810526",
+        "genre": "国际流行",
+        "genres": [
+          "国际流行"
+        ]
+      }
+    ]
+  }
+]

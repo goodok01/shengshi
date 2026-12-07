@@ -1,0 +1,493 @@
+{
+  "status": "snapshot",
+  "sourceUrl": "https://www.tvmaze.com/api#person-guest-cast-credits",
+  "checkedAt": "2026-12-02T09:45:13.624Z",
+  "records": [
+    {
+      "artistKey": "roster-9d1d6104afc35dd8",
+      "artistName": "周笔畅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2023-08-16",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 5 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3173123/great-escape-5x10-episode-10",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/449848"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-9d1d6104afc35dd8",
+      "artistName": "周笔畅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2023-08-09",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 5 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3173122/great-escape-5x09-episode-9",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/449848"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-968011ebd65e0df6",
+      "artistName": "白敬亭",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2021-06-03",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 3 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3173083/great-escape-3x04-episode-4",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/141953"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-968011ebd65e0df6",
+      "artistName": "白敬亭",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2021-05-27",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 3 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3173082/great-escape-3x03-episode-3",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/141953"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-b5cf68b341c4963b",
+      "artistName": "何炅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2026-08-12",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 8 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3694168/great-escape-8x07-episode-7",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/167867"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-b5cf68b341c4963b",
+      "artistName": "何炅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2026-08-06",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 8 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3694167/great-escape-8x06-episode-6",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/167867"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-b5cf68b341c4963b",
+      "artistName": "何炅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2026-08-05",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 8 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3694166/great-escape-8x05-episode-5",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/167867"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-b5cf68b341c4963b",
+      "artistName": "何炅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2025-08-27",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 7 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3343259/great-escape-7x08-episode-8",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/167867"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-b5cf68b341c4963b",
+      "artistName": "何炅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2025-08-20",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 7 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3333265/great-escape-7x07-episode-7",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/167867"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-b5cf68b341c4963b",
+      "artistName": "何炅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2025-07-30",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 7 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3314556/great-escape-7x04-episode-4",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/167867"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-b5cf68b341c4963b",
+      "artistName": "何炅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2025-07-23",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 7 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3306375/great-escape-7x03-episode-3",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/167867"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-b5cf68b341c4963b",
+      "artistName": "何炅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2024-10-25",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 6 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3173140/great-escape-6x13-episode-13",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/167867"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-b5cf68b341c4963b",
+      "artistName": "何炅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2024-10-18",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 6 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3173139/great-escape-6x12-episode-12",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/167867"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-b5cf68b341c4963b",
+      "artistName": "何炅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2024-10-11",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 6 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3173138/great-escape-6x11-episode-11",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/167867"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-b5cf68b341c4963b",
+      "artistName": "何炅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2024-09-20",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 6 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3173135/great-escape-6x08-episode-8",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/167867"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-b5cf68b341c4963b",
+      "artistName": "何炅",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2024-09-13",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 6 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3173134/great-escape-6x07-episode-7",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/167867"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-5c421e0d7044cdbe",
+      "artistName": "王嘉尔",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2021-05-20",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 3 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3173072/great-escape-3x02-episode-2",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/86086"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "artistKey": "roster-5c421e0d7044cdbe",
+      "artistName": "王嘉尔",
+      "type": "appearance",
+      "market": "mainland",
+      "date": "2021-05-13",
+      "title": "《密室大逃脱》",
+      "context": "芒果TV · 第 3 季 · 单集客串署名",
+      "status": "aired",
+      "sourceFetchedAt": "2026-12-02T09:45:13.624Z",
+      "sourceName": "TVmaze（CC BY-SA）",
+      "sourceUrl": "https://www.tvmaze.com/episodes/3173062/great-escape-3x01-episode-1",
+      "references": [
+        {
+          "name": "TVmaze 单集参演署名",
+          "url": "https://www.tvmaze.com/people/86086"
+        },
+        {
+          "name": "芒果TV 节目页",
+          "url": "https://www.mgtv.com/h/328606.html"
+        },
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    }
+  ]
+}

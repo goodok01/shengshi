@@ -1,0 +1,76 @@
+{
+  "郁可唯": [
+    {
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/75CM5fojYdKYD0xYSFh22Z",
+      "evidenceUrl": "https://www.him.com.tw/albumcon.php?cid=391",
+      "checkedAt": "2026-12-02T09:16:45.052Z"
+    },
+    {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UCuPJcUz5jjbFSXyz5h0eJsA",
+      "evidenceUrl": "https://www.him.com.tw/artistscon1.php?mid=77",
+      "checkedAt": "2026-12-02T09:16:45.052Z"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/yisayu1023/",
+      "evidenceUrl": "https://www.him.com.tw/artistscon1.php?mid=77",
+      "checkedAt": "2026-12-02T09:16:45.052Z"
+    }
+  ],
+  "张杰": [
+    {
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/75udD9hen8NeHTe92rUNLa",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Q493196#P1902",
+      "checkedAt": "2026-12-02T09:16:45.052Z"
+    },
+    {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UC9Ml4bRhS1v0xnkabLA7MtQ",
+      "evidenceUrl": "https://amwgroup.pr.co/168178-jason-zhang-s-hit-ep-future-live-2-captures-the-hearts-of-fans-worldwide/",
+      "checkedAt": "2026-12-02T09:16:45.052Z"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/justforstar/",
+      "evidenceUrl": "https://amwgroup.pr.co/168178-jason-zhang-s-hit-ep-future-live-2-captures-the-hearts-of-fans-worldwide/",
+      "checkedAt": "2026-12-02T09:16:45.052Z"
+    }
+  ],
+  "薛之谦": [
+    {
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1cg0bYpP5e2DNG0RgK2CMN",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Q6118123#P1902",
+      "checkedAt": "2026-12-02T09:16:45.052Z"
+    },
+    {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UCrLF3ndpdxlHgtrjoDkK6lw",
+      "evidenceUrl": "https://www.youtube.com/watch?v=FKp-PkGs61g",
+      "checkedAt": "2026-12-02T09:16:45.052Z"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/xuezhiqian/",
+      "evidenceUrl": "https://www.dailymotion.com/video/x7ppfrr",
+      "checkedAt": "2026-12-02T09:16:45.052Z"
+    }
+  ],
+  "周深": [
+    {
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0BezPR1Hn38i8qShQKunSD",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Q48935983#P1902",
+      "checkedAt": "2026-12-02T09:16:45.052Z"
+    },
+    {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UCciv4gN3Jm1M8bUsaBs-a_w",
+      "evidenceUrl": "https://www.youtube.com/@ZhouShenOfficial",
+      "checkedAt": "2026-12-02T09:16:45.052Z"
+    }
+  ]
+}

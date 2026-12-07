@@ -1,0 +1,11 @@
+{
+  "name": "shengshi-market-cn",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-worker.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.11"
+  }
+}

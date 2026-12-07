@@ -1,0 +1,148 @@
+.artist-live-panel {
+  margin-block: 14px;
+}
+
+.artist-live-head {
+  align-items: center;
+  flex-wrap: wrap;
+  padding-bottom: 10px;
+}
+
+.artist-live-scope {
+  display: grid;
+  gap: 5px;
+  padding: 0 16px 11px;
+  color: var(--muted);
+  font-size: .8125rem;
+}
+
+.artist-live-scope p,
+.artist-live-source-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin: 0;
+}
+
+.artist-live-catalogs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: 9px;
+  padding: 0 16px 14px;
+}
+
+.artist-live-catalog {
+  min-width: 0;
+  padding: 10px 11px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fbf8f5;
+}
+
+.artist-live-catalog header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.artist-live-catalog h3,
+.artist-live-metrics h3 {
+  margin: 0;
+  font-size: .9375rem;
+  font-weight: 700;
+}
+
+.artist-live-status {
+  padding: 3px 6px;
+  border-radius: 5px;
+  background: #f1ece7;
+  color: #69574e;
+  font-size: .75rem;
+  font-weight: 675;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.artist-live-status[data-status="live"],
+.artist-live-status[data-status="empty"] {
+  background: #e4f0e9;
+  color: #285b45;
+}
+
+.artist-live-status[data-status="unavailable"],
+.artist-live-status[data-status="missing"] {
+  background: #f7e9e3;
+  color: #8b4333;
+}
+
+.artist-live-source-meta,
+.artist-live-note,
+.artist-live-song-meta {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: .8125rem;
+  line-height: 1.4;
+}
+
+.artist-live-loading {
+  margin: 0;
+  padding: 0 16px 11px;
+}
+
+.artist-live-songs {
+  margin: 7px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.artist-live-songs li {
+  display: grid;
+  gap: 3px;
+  padding-block: 7px;
+  border-top: 1px solid var(--border);
+}
+
+.artist-live-song-title {
+  overflow-wrap: anywhere;
+  font-size: .875rem;
+}
+
+.artist-live-song-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 9px;
+  margin: 0;
+}
+
+.artist-live-metrics h3 {
+  padding: 4px 16px 8px;
+}
+
+.artist-live-scroll {
+  overflow-x: auto;
+}
+
+.artist-live-scroll .rank-table {
+  min-width: 500px;
+}
+
+.artist-live-scroll tbody th {
+  background: var(--paper);
+  color: var(--text);
+  text-align: left;
+}
+
+@media (max-width: 600px) {
+  .artist-live-head button {
+    min-height: 42px;
+  }
+
+  .artist-live-scope,
+  .artist-live-catalogs,
+  .artist-live-metrics h3,
+  .artist-live-loading {
+    padding-inline: 12px;
+  }
+}

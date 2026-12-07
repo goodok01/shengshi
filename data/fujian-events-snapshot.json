@@ -1,0 +1,74 @@
+{
+  "status": "snapshot",
+  "checkedAt": "2026-12-02T09:41:02.747Z",
+  "latestPublishedDate": "2026-08-12",
+  "noticesChecked": 4,
+  "sourceUrl": "https://wlt.fujian.gov.cn/zwgk/sjfb/jyxyyh/",
+  "records": [
+    {
+      "artistKey": "roster-91b53e4f7022029f",
+      "artistName": "Tizzy T",
+      "type": "performance",
+      "market": "mainland",
+      "title": "2026 TizzyT 「流行」巡回演唱会-厦门站",
+      "date": "2026-08-29",
+      "dateEnd": "",
+      "status": "announced",
+      "context": "主管部门公开排期 · 厦门 · 厦门奥林匹克体育中心-凤凰体育馆",
+      "sourceName": "福建省文化和旅游厅",
+      "sourceUrl": "https://wlt.fujian.gov.cn/zwgk/sjfb/jyxyyh/202608/t20260812_7199054.htm"
+    },
+    {
+      "artistKey": "roster-2eff0bb9e58c8d59",
+      "artistName": "周华健",
+      "type": "performance",
+      "market": "mainland",
+      "title": "周华健2026“少年的奇幻之旅3.0”巡回演唱会-厦门站",
+      "date": "2026-08-22",
+      "dateEnd": "",
+      "status": "announced",
+      "context": "主管部门公开排期 · 厦门 · 厦门奥林匹克体育中心-凤凰体育馆",
+      "sourceName": "福建省文化和旅游厅",
+      "sourceUrl": "https://wlt.fujian.gov.cn/zwgk/sjfb/jyxyyh/202608/t20260812_7199054.htm"
+    },
+    {
+      "artistKey": "roster-a845c5cdaf81e271",
+      "artistName": "胡彦斌",
+      "type": "performance",
+      "market": "mainland",
+      "title": "胡彦斌2026「是一场烟火·刹那」巡回演唱会-福州站",
+      "date": "2026-07-18",
+      "dateEnd": "",
+      "status": "announced",
+      "context": "主管部门公开排期 · 福州 · 福州海峡奥林匹克体育中心体育馆",
+      "sourceName": "福建省文化和旅游厅",
+      "sourceUrl": "https://wlt.fujian.gov.cn/zwgk/sjfb/jyxyyh/202608/t20260812_7199051.htm"
+    },
+    {
+      "artistKey": "roster-65490aec5ba78fc3",
+      "artistName": "杨千嬅",
+      "type": "performance",
+      "market": "mainland",
+      "title": "杨千嬅 Live MY LIVE 2026巡回演唱会-厦门站",
+      "date": "2026-06-27",
+      "dateEnd": "",
+      "status": "announced",
+      "context": "主管部门公开排期 · 厦门 · 厦门市体育中心体育场",
+      "sourceName": "福建省文化和旅游厅",
+      "sourceUrl": "https://wlt.fujian.gov.cn/zwgk/sjfb/jyxyyh/202608/t20260812_7199048.htm"
+    },
+    {
+      "artistKey": "roster-659bfcfa450e0453",
+      "artistName": "单依纯",
+      "type": "performance",
+      "market": "mainland",
+      "title": "单依纯「纯妹妹2.0」2026巡回演唱会-厦门站",
+      "date": "2026-06-13",
+      "dateEnd": "",
+      "status": "announced",
+      "context": "主管部门公开排期 · 厦门 · 厦门奥林匹克体育中心体育馆（厦门奥林匹克体育中心凤凰体育馆）",
+      "sourceName": "福建省文化和旅游厅",
+      "sourceUrl": "https://wlt.fujian.gov.cn/zwgk/sjfb/jyxyyh/202608/t20260812_7199048.htm"
+    }
+  ]
+}

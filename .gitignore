@@ -1,0 +1,10 @@
+node_modules/
+dist/server/
+dist/.openai/
+.openai/
+.vercel/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+work/

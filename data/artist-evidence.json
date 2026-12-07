@@ -1,0 +1,449 @@
+[
+  {
+    "artistKey": "roster-96306abeaeacf1e7",
+    "artistName": "张震岳",
+    "type": "performance",
+    "date": "2026-12-31",
+    "title": "《跟着感觉走》演唱会北京站",
+    "context": "北京首都体育馆 · 12 月 31 日",
+    "status": "announced",
+    "sourceName": "北京旅游网演出指南",
+    "sourceUrl": "https://www.visitbeijing.com.cn/article/4UFY03TSei6",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "roster-9016d317f42ef1a1",
+    "artistName": "张杰",
+    "type": "performance",
+    "date": "2026-12-29",
+    "title": "「未·你好吗」2027 跨年演唱会",
+    "context": "华熙生物·润百颜 ECM 中心 · 北京旅游网列出 12 月 29 日至 31 日",
+    "status": "announced",
+    "sourceName": "北京旅游网演出指南",
+    "sourceUrl": "https://www.visitbeijing.com.cn/article/4UFY03TSei6",
+    "market": "mainland",
+    "dateEnd": "2026-12-31",
+    "references": [
+      {
+        "name": "北京市文化和旅游局许可公示",
+        "url": "https://banshi.whlyj.beijing.gov.cn/publish/7991474599227130.pdf"
+      }
+    ]
+  },
+  {
+    "artistKey": "roster-659bfcfa450e0453",
+    "artistName": "单依纯",
+    "type": "performance",
+    "date": "2026-12-18",
+    "title": "「纯妹妹 2.0」2026 演唱会北京站",
+    "context": "北京国家体育馆 · 12 月 18 日至 20 日",
+    "status": "announced",
+    "sourceName": "北京旅游网演出指南",
+    "sourceUrl": "https://www.visitbeijing.com.cn/article/4UFY03TSei6",
+    "market": "mainland",
+    "dateEnd": "2026-12-20"
+  },
+  {
+    "artistKey": "roster-952d3de5858ff62b",
+    "artistName": "黄霄雲",
+    "type": "performance",
+    "date": "2026-12-12",
+    "title": "「宇宙无敌号 2.0」2026 演唱会北京站",
+    "context": "北京国家体育馆 · 12 月 12 日 19:00",
+    "status": "announced",
+    "sourceName": "北京旅游网演出指南",
+    "sourceUrl": "https://www.visitbeijing.com.cn/article/4UFY03TSei6",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "roster-0d437cb3907d8f9c",
+    "artistName": "马思唯",
+    "type": "performance",
+    "date": "2026-12-05",
+    "title": "「乐透人生」巡回演唱会北京站",
+    "context": "北京国家体育馆 · 12 月 5 日 19:30",
+    "status": "announced",
+    "sourceName": "北京旅游网演出指南",
+    "sourceUrl": "https://www.visitbeijing.com.cn/article/4UFY03TSei6",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "roster-2eff0bb9e58c8d59",
+    "artistName": "周华健",
+    "type": "performance",
+    "date": "2026-12-05",
+    "title": "「少年的奇幻之旅 3.0」巡回演唱会常州站",
+    "context": "常州市文旅部门公开答复列出拟举办日，现场安排以主办方为准。",
+    "status": "announced",
+    "sourceName": "常州市文广旅局公开答复",
+    "sourceUrl": "https://wglj.changzhou.gov.cn/index.php?a=show&c=index&id=2459&m=letter",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "roster-35971e37ad4efe55",
+    "artistName": "谭维维",
+    "type": "appearance",
+    "date": "2026-12-01",
+    "title": "央视《精彩音乐汇》收录《如愿》",
+    "context": "CCTV-15 节目播出收录 · 原节目单列出演唱署名",
+    "status": "aired",
+    "sourceName": "央视网节目单",
+    "sourceUrl": "https://tv.cctv.com/2026/12/01/VIDEiWndu2TtSlFkTA4In2tW261201.shtml",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "roster-72a3bda8d92da836",
+    "artistName": "李玉刚",
+    "type": "appearance",
+    "date": "2026-12-01",
+    "title": "央视《精彩音乐汇》收录《万疆》",
+    "context": "CCTV-15 节目播出收录 · 原节目单列出演唱署名",
+    "status": "aired",
+    "sourceName": "央视网节目单",
+    "sourceUrl": "https://tv.cctv.com/2026/12/01/VIDEiWndu2TtSlFkTA4In2tW261201.shtml",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "roster-30f33aad3b70fbbf",
+    "artistName": "郁可唯",
+    "type": "appearance",
+    "date": "2026-12-01",
+    "title": "央视《精彩音乐汇》收录《我们的生活充满阳光》",
+    "context": "CCTV-15 节目播出收录 · 原节目单列出演唱署名",
+    "status": "aired",
+    "sourceName": "央视网节目单",
+    "sourceUrl": "https://tv.cctv.com/2026/12/01/VIDEiWndu2TtSlFkTA4In2tW261201.shtml",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "roster-dc0bbf2ec6581542",
+    "artistName": "周深",
+    "type": "appearance",
+    "date": "2026-12-01",
+    "title": "央视《精彩音乐汇》收录《太湖美》",
+    "context": "CCTV-15 节目播出收录 · 原节目单列出演唱署名",
+    "status": "aired",
+    "sourceName": "央视网节目单",
+    "sourceUrl": "https://tv.cctv.com/2026/12/01/VIDEiWndu2TtSlFkTA4In2tW261201.shtml",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "roster-7e95ef56a528fb6f",
+    "artistName": "黄龄",
+    "type": "appearance",
+    "date": "2026-12-01",
+    "title": "央视《精彩音乐汇》收录《万水千山总是情》",
+    "context": "CCTV-15 节目播出收录 · 原节目单列出演唱署名",
+    "status": "aired",
+    "sourceName": "央视网节目单",
+    "sourceUrl": "https://tv.cctv.com/2026/12/01/VIDEiWndu2TtSlFkTA4In2tW261201.shtml",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "roster-c90570dffd535509",
+    "artistName": "罗大佑",
+    "type": "appearance",
+    "date": "2026-12-01",
+    "title": "央视《精彩音乐汇》收录《东方之珠》",
+    "context": "CCTV-15 节目播出收录 · 原节目单列出演唱署名",
+    "status": "aired",
+    "sourceName": "央视网节目单",
+    "sourceUrl": "https://tv.cctv.com/2026/12/01/VIDEiWndu2TtSlFkTA4In2tW261201.shtml",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "roster-436ce6959d7b0686",
+    "artistName": "吉克隽逸",
+    "type": "appearance",
+    "date": "2026-12-01",
+    "title": "央视《精彩音乐汇》收录《灯火里的中国》",
+    "context": "CCTV-15 节目播出收录 · 原节目单列出演唱署名",
+    "status": "aired",
+    "sourceName": "央视网节目单",
+    "sourceUrl": "https://tv.cctv.com/2026/12/01/VIDEiWndu2TtSlFkTA4In2tW261201.shtml",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "apple-160809474",
+    "artistName": "薛之谦",
+    "type": "appearance",
+    "date": "2026-11-27",
+    "title": "《音乐缘计划》第三季第 4 期（上）",
+    "context": "爱奇艺 · 原创音乐综艺嘉宾 · 播出日期",
+    "status": "aired",
+    "sourceName": "爱奇艺官方节目页",
+    "sourceUrl": "https://www.iqiyi.com/v_v814li8if8.html",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "apple-1154054707",
+    "artistName": "周深",
+    "type": "performance",
+    "date": "2026-11-21",
+    "title": "《深深的》巡回演唱会厦门站",
+    "context": "厦门奥林匹克体育中心白鹭体育场 · 11 月 21 日至 22 日",
+    "status": "held",
+    "sourceName": "周深工作室官方微博（新浪转载）",
+    "sourceUrl": "https://www.sina.cn/news/detail/5370975257889491.html",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "apple-1154054707",
+    "artistName": "周深",
+    "type": "appearance",
+    "date": "2026-11-20",
+    "title": "《音乐缘计划》第三季第 3 期（上）",
+    "context": "爱奇艺 · 原创音乐综艺嘉宾 · 播出日期",
+    "status": "aired",
+    "sourceName": "爱奇艺官方节目页",
+    "sourceUrl": "https://www.iqiyi.com/v_1v2lrll68uk.html",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "apple-1154054707",
+    "artistName": "周深",
+    "type": "endorsement",
+    "date": "2026-11-20",
+    "title": "康师傅老母鸡汤面全球品牌代言人官宣",
+    "context": "康师傅老母鸡汤面 · 全球品牌代言 · 品牌官宣日期",
+    "status": "announced",
+    "sourceName": "康师傅老母鸡汤面官方微博（新浪转载）",
+    "sourceUrl": "https://www.sina.cn/news/detail/5367306277880020.html",
+    "market": "global"
+  },
+  {
+    "artistKey": "qq-003BQ5tR20tHEG",
+    "artistName": "赵本山",
+    "type": "appearance",
+    "date": "2026-11-02",
+    "title": "《走马上任》",
+    "context": "腾讯视频 · 赵本山参演 · 40 集网剧 · 首播日期",
+    "status": "aired",
+    "sourceName": "腾讯视频官方剧集页",
+    "sourceUrl": "https://v.qq.com/x/cover/mzc00200zsqz54y.html",
+    "references": [
+      {
+        "name": "WeTV 官方演员与首集资料",
+        "url": "https://wetv.vip/zh-cn/play/0i6i641av46a61o"
+      },
+      {
+        "name": "TVmaze 首播资料",
+        "url": "https://www.tvmaze.com/shows/78021/lets-go"
+      },
+      {
+        "name": "澎湃新闻上线报道",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34459005"
+      }
+    ],
+    "market": "mainland"
+  },
+  {
+    "artistKey": "apple-160809474",
+    "artistName": "薛之谦",
+    "type": "performance",
+    "date": "2026-03-20",
+    "title": "《万兽之王》巡回演唱会广州站",
+    "context": "广州天河体育中心体育场 · 3 月 20 日首演，至 4 月 5 日共九场",
+    "status": "held",
+    "sourceName": "广州天河体育中心 / 广州市体育局",
+    "sourceUrl": "https://tyj.gz.gov.cn/bmzc/jckx/content/post_10763525.html",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "apple-160809474",
+    "artistName": "薛之谦",
+    "type": "appearance",
+    "date": "2025-12-31",
+    "title": "更好 2026 江苏卫视跨年演唱会",
+    "context": "江苏卫视 · 澳门银河综艺馆 · 跨年晚会演出嘉宾",
+    "status": "aired",
+    "sourceName": "江苏省广播电视总台",
+    "sourceUrl": "https://www.jsbc.com/news/1767494971603.shtml"
+  },
+  {
+    "artistKey": "apple-160809474",
+    "artistName": "薛之谦",
+    "type": "appearance",
+    "date": "2025-01-29",
+    "title": "2025 央视春晚《方的言》回放",
+    "context": "中央广播电视总台 · 演唱《方的言》 · 回放发布日期",
+    "status": "aired",
+    "sourceName": "央视网节目官网",
+    "sourceUrl": "https://tv.cctv.com/2025/01/29/VIDEbuOB3ZaVKIZafpAUR3DV250129.shtml",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "qq-003BQ5tR20tHEG",
+    "artistName": "赵本山",
+    "type": "appearance",
+    "date": "2025-01-22",
+    "title": "《鹊刀门传奇2》",
+    "context": "腾讯视频 · 赵本山主演 · 首播日期",
+    "status": "aired",
+    "sourceName": "新华网首播报道",
+    "sourceUrl": "https://www.news.cn/ent/20250122/e3dfcd68a38b4e36b94d36c1c1e2ca62/c.html",
+    "references": [
+      {
+        "name": "WeTV 官方剧集页",
+        "url": "https://wetv.vip/zh-cn/play/iyzzjg2g6x0kx7x"
+      }
+    ],
+    "market": "mainland"
+  },
+  {
+    "artistKey": "apple-160809474",
+    "artistName": "薛之谦",
+    "type": "performance",
+    "date": "2024-05-18",
+    "title": "《天外来物》巡回演唱会乌鲁木齐站",
+    "context": "乌鲁木齐奥体中心体育场 · 5 月 18 日至 19 日",
+    "status": "held",
+    "sourceName": "新疆维吾尔自治区公安厅",
+    "sourceUrl": "https://gat.xinjiang.gov.cn/gat/xjgawjw/202405/1bf9124103d34cf5a1d6f2ba2599561a.shtml",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "apple-160809474",
+    "artistName": "薛之谦",
+    "type": "endorsement",
+    "date": "2023-08-06",
+    "title": "京都念慈菴品牌代言活动",
+    "context": "京都念慈菴 · 教师主题广告宣传 · 品牌帖发布日期",
+    "status": "disclosed",
+    "sourceName": "京都念慈菴中国官方微博（新浪转载）",
+    "sourceUrl": "https://sina.cn/news/detail/4931738716871528.html",
+    "market": "mainland"
+  },
+  {
+    "artistKey": "apple-369227516",
+    "artistName": "郁可唯",
+    "type": "music-release",
+    "date": "2026-10-08",
+    "title": "《以我为名的宇宙》单曲发行",
+    "context": "电视剧《此处通往繁星》主题曲 · Apple Music 中国区发行日期",
+    "market": "mainland",
+    "sourceName": "Apple Music 中国区",
+    "sourceUrl": "https://music.apple.com/cn/album/%E4%BB%A5%E6%88%91%E4%B8%BA%E5%90%8D%E7%9A%84%E5%AE%87%E5%AE%99-%E6%AD%A4%E5%A4%84%E9%80%9A%E5%BE%80%E7%B9%81%E6%98%9F-%E7%94%B5%E8%A7%86%E5%89%A7%E4%B8%BB%E9%A2%98%E6%9B%B2-single/6818147007"
+  },
+  {
+    "artistKey": "apple-1154054707",
+    "artistName": "周深",
+    "type": "music-release",
+    "date": "2026-09-22",
+    "title": "《自己就是自己的光》单曲发行",
+    "context": "演唱署名为周深 · Apple Music 中国区发行日期",
+    "market": "mainland",
+    "sourceName": "Apple Music 中国区",
+    "sourceUrl": "https://music.apple.com/cn/album/%E8%87%AA%E5%B7%B1%E5%B0%B1%E6%98%AF%E8%87%AA%E5%B7%B1%E7%9A%84%E5%85%89-single/6815164489"
+  },
+  {
+    "artistKey": "apple-368669716",
+    "artistName": "张杰",
+    "type": "music-release",
+    "date": "2026-01-15",
+    "title": "《暴风少年》单曲发行",
+    "context": "平台署名为张杰与逆战:未来 · Apple Music 中国区发行日期",
+    "market": "mainland",
+    "sourceName": "Apple Music 中国区",
+    "sourceUrl": "https://music.apple.com/cn/album/%E6%9A%B4%E9%A3%8E%E5%B0%91%E5%B9%B4-single/1870531183"
+  },
+  {
+    "artistKey": "apple-160809474",
+    "artistName": "薛之谦",
+    "type": "music-release",
+    "date": "2026-07-17",
+    "title": "《媚人》单曲发行",
+    "context": "演唱署名为薛之谦 · Apple Music 中国区发行日期",
+    "market": "mainland",
+    "sourceName": "Apple Music 中国区",
+    "sourceUrl": "https://music.apple.com/cn/album/%E5%AA%9A%E4%BA%BA-single/6791538975"
+  },
+  {
+    "artistKey": "apple-369227516",
+    "artistName": "郁可唯",
+    "type": "press",
+    "date": "2026-10-21",
+    "title": "人民网采访郁可唯，谈领唱《我的祖国》",
+    "context": "《何以中国·当惊世界殊》现场采访 · 报道发布日期",
+    "market": "mainland",
+    "sourceName": "人民网湖北频道",
+    "sourceUrl": "https://hb.people.com.cn/n2/2026/1021/c192237-41728768.html"
+  },
+  {
+    "artistKey": "apple-1154054707",
+    "artistName": "周深",
+    "type": "press",
+    "date": "2026-10-01",
+    "title": "《人民日报》刊发周深口述《总有美好在路上》",
+    "context": "谈巡演与音乐创作 · 人民日报记者杨丽娟采访整理 · 刊发日期",
+    "market": "mainland",
+    "sourceName": "人民日报",
+    "sourceUrl": "https://paper.people.com.cn/rmrb/pc/content/202610/01/content_30184018.html"
+  },
+  {
+    "artistKey": "apple-368669716",
+    "artistName": "张杰",
+    "type": "press",
+    "date": "2026-04-27",
+    "title": "新华网报道张杰鸟巢站巡演",
+    "context": "报道《未·LIVE—开往1982》北京站 · 报道发布日期",
+    "market": "mainland",
+    "sourceName": "新华网",
+    "sourceUrl": "https://www.news.cn/ent/20260427/ec36e4ef0f9b44648ba0f1855fb2cb92/c.html"
+  },
+  {
+    "artistKey": "apple-160809474",
+    "artistName": "薛之谦",
+    "type": "press",
+    "date": "2026-04-22",
+    "title": "中新网报道薛之谦列入太原已获许可的演出项目",
+    "context": "太原市演唱会活动发布 · 报道发布日期",
+    "market": "mainland",
+    "sourceName": "中国新闻网",
+    "sourceUrl": "https://www.chinanews.com.cn/cj/2026/04-22/10608706.shtml"
+  },
+  {
+    "artistKey": "apple-369227516",
+    "artistName": "郁可唯",
+    "type": "social",
+    "date": "2026-11-21",
+    "title": "郁可唯工作室发布《你好时光》收官音乐会预告",
+    "context": "公开官博帖 · 预告演唱《原谅不美好》《来日漫漫》 · 帖文发布日期",
+    "market": "mainland",
+    "sourceName": "郁可唯工作室官方微博（新浪页面）",
+    "sourceUrl": "https://www.sina.cn/news/detail/5367657580726876.html"
+  },
+  {
+    "artistKey": "apple-1154054707",
+    "artistName": "周深",
+    "type": "social",
+    "date": "2026-10-29",
+    "title": "周深工作室发帖分享 QQ 音乐巅峰榜第三季度获奖信息",
+    "context": "公开官博帖 · 涉及《如约》《全世界的雨》《大梦归》 · 帖文发布日期",
+    "market": "mainland",
+    "sourceName": "周深工作室官方微博（新浪页面）",
+    "sourceUrl": "https://www.sina.cn/news/detail/5359336449902214.html"
+  },
+  {
+    "artistKey": "apple-368669716",
+    "artistName": "张杰",
+    "type": "social",
+    "date": "2026-11-28",
+    "title": "张杰工作室发布武汉站巡演动态",
+    "context": "公开官博帖 · 《未·LIVE》巡回演唱会武汉站 · 帖文发布日期",
+    "market": "mainland",
+    "sourceName": "张杰工作室官方微博（新浪页面）",
+    "sourceUrl": "https://www.sina.cn/news/detail/5370278474418700.html"
+  },
+  {
+    "artistKey": "apple-160809474",
+    "artistName": "薛之谦",
+    "type": "social",
+    "date": "2026-08-31",
+    "title": "薛之谦工作室分享深圳站巡演现场图片",
+    "context": "公开官博帖 · 《万兽之王》深圳站 · 帖文发布日期",
+    "market": "mainland",
+    "sourceName": "薛之谦工作室官方微博（新浪页面）",
+    "sourceUrl": "https://sina.cn/news/detail/5338062267881121.html"
+  }
+]

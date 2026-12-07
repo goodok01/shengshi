@@ -1,0 +1,2496 @@
+{
+  "薛之谦": {
+    "aliases": [
+      "薛之謙",
+      "Joker Xue",
+      "쉐즈첸",
+      "Xue Zhiqian"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-160809474",
+        "url": "https://music.apple.com/cn/artist/%E8%96%9B%E4%B9%8B%E8%B0%A6/160809474",
+        "providerName": "薛之谦",
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-002J4UUk29y8BY",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/002J4UUk29y8BY"
+      }
+    ]
+  },
+  "陈奕迅": {
+    "aliases": [
+      "陳奕迅",
+      "イーソン・チャン",
+      "천이쉰",
+      "Eason Chan",
+      "진혁신",
+      "Eason Chan Yick Shun",
+      "Chan Yick Shun",
+      "Eason Chan Yik-shun",
+      "Eason",
+      "E臣",
+      "E神"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-137938148",
+        "url": "https://music.apple.com/cn/artist/137938148"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-003Nz2So3XXYek",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/003Nz2So3XXYek"
+      }
+    ]
+  },
+  "许嵩": {
+    "aliases": [
+      "Xu Song",
+      "許嵩",
+      "Vae"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-000CK5xN3yZDJt",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/000CK5xN3yZDJt"
+      }
+    ]
+  },
+  "林俊杰": {
+    "aliases": [
+      "林俊傑",
+      "JJ Lin",
+      "임준걸",
+      "Lin Junjie",
+      "Wayne Lin",
+      "Lin Jun Jie",
+      "Wayne Lin Junjie",
+      "リン・ジュンジエ",
+      "ウェイン",
+      "JJ"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-216635866",
+        "url": "https://music.apple.com/cn/artist/216635866"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-001BLpXF2DyJe2",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/001BLpXF2DyJe2"
+      }
+    ]
+  },
+  "孙燕姿": {
+    "aliases": [
+      "Stefanie Sun",
+      "孫燕姿",
+      "쑨옌즈",
+      "Sun Yanzi",
+      "Sng Ee Tze",
+      "そん えんし",
+      "スン・ヤンズィー",
+      "ステファニー・スン"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-001pWERg3vFgg8",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/001pWERg3vFgg8"
+      }
+    ]
+  },
+  "李荣浩": {
+    "aliases": [
+      "Li Ronghao",
+      "리롱하오",
+      "李栄浩",
+      "李榮浩",
+      "Ronghao Li",
+      "り えいこう",
+      "リー・ロンハオ"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-307674970",
+        "url": "https://music.apple.com/cn/artist/307674970",
+        "providerName": "李荣浩",
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-000aHmbL2aPXWH",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/000aHmbL2aPXWH"
+      }
+    ]
+  },
+  "赵雷": {
+    "aliases": [
+      "Zhao Lei",
+      "趙雷",
+      "我们的时光"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-937112027",
+        "url": "https://music.apple.com/cn/artist/937112027"
+      }
+    ]
+  },
+  "王力宏": {
+    "aliases": [
+      "Leehom Wang",
+      "ワン・リーホン",
+      "왕리훙",
+      "Alexander Wang",
+      "왕력굉",
+      "알렉산더 왕"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-117741179",
+        "url": "https://music.apple.com/cn/artist/117741179"
+      }
+    ]
+  },
+  "蔡健雅": {
+    "aliases": [
+      "Tanya Chua",
+      "タニア・チュア",
+      "Cai Jianya"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-387313548",
+        "url": "https://music.apple.com/cn/artist/387313548"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-000hNnWC3kko2c",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/000hNnWC3kko2c"
+      }
+    ]
+  },
+  "梁静茹": {
+    "aliases": [
+      "梁靜茹",
+      "Fish Leong",
+      "양정여",
+      "Jasmine Leong",
+      "梁翠萍"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-531134701",
+        "url": "https://music.apple.com/cn/artist/531134701"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-000GGDys0yA0Nk",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/000GGDys0yA0Nk"
+      }
+    ]
+  },
+  "汪苏泷": {
+    "aliases": [
+      "Silence Wang",
+      "汪蘇瀧",
+      "왕술롱",
+      "Wang Sulong",
+      "汪汪",
+      "泷泷",
+      "Silence",
+      "泷哥",
+      "小泷",
+      "老大",
+      "瀧瀧",
+      "瀧哥"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-001z2JmX09LLgL",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/001z2JmX09LLgL"
+      }
+    ]
+  },
+  "王杰": {
+    "aliases": [
+      "王傑",
+      "Dave Wang",
+      "デイブ・ウォン",
+      "왕걸",
+      "王大為",
+      "Dave Wang Chieh",
+      "Wang Chieh"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-368672310",
+        "url": "https://music.apple.com/cn/artist/368672310"
+      }
+    ]
+  },
+  "王菲": {
+    "aliases": [
+      "왕페이",
+      "Faye Wong",
+      "夏琳",
+      "夏林",
+      "Shirley Wong",
+      "웡페이",
+      "왕정문",
+      "페이 웡",
+      "フェイ・ウォン",
+      "フェイウォン",
+      "Faye Wong Fei",
+      "Wong Jing-Wen"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-41760704",
+        "url": "https://music.apple.com/cn/artist/41760704"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-000GDDuQ3sGQiT",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/000GDDuQ3sGQiT"
+      }
+    ]
+  },
+  "郁可唯": {
+    "aliases": [
+      "Yisa Yu",
+      "郁英霞",
+      "Yu Kewei"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-369227516",
+        "url": "https://music.apple.com/cn/artist/%E9%83%81%E5%8F%AF%E5%94%AF/369227516",
+        "providerName": "郁可唯",
+        "verifiedAt": "2026-12-02"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-000NUoMp2WAEpO",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/000NUoMp2WAEpO",
+        "providerName": "郁可唯",
+        "verifiedAt": "2026-12-02"
+      }
+    ]
+  },
+  "莫文蔚": {
+    "aliases": [
+      "Karen Mok",
+      "カレン・モク",
+      "목만와이",
+      "모원웨이",
+      "막문위",
+      "캐런 목",
+      "캐런 조이 모리스",
+      "Karen Joy Morris"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-162585630",
+        "url": "https://music.apple.com/cn/artist/162585630"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-000cISVf2QqLc6",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/000cISVf2QqLc6"
+      }
+    ]
+  },
+  "陈粒": {
+    "aliases": [
+      "陳粒",
+      "Chen Li",
+      "Li Chen",
+      "Chan Lap"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1138469250",
+        "url": "https://music.apple.com/cn/artist/1138469250"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-004WgCsE3KBddt",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/004WgCsE3KBddt"
+      }
+    ]
+  },
+  "杨丞琳": {
+    "aliases": [
+      "楊丞琳",
+      "양승림",
+      "Rainie Yang",
+      "Rainie",
+      "양청린",
+      "レイニー・ヤン",
+      "レイニーヤン",
+      "Yang Chenglin",
+      "Rainie Yang Cheng Lin"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-299846702",
+        "url": "https://music.apple.com/cn/artist/299846702"
+      }
+    ]
+  },
+  "任然": {
+    "aliases": [
+      "Ren Ran"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-950546264",
+        "url": "https://music.apple.com/cn/artist/950546264"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-00067r4p0wBDDN",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/00067r4p0wBDDN"
+      }
+    ]
+  },
+  "刀郎": {
+    "aliases": [
+      "Dao Lang",
+      "罗林",
+      "Luo Lin"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-000iZroE1VWLJG",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/000iZroE1VWLJG"
+      }
+    ]
+  },
+  "周深": {
+    "aliases": [
+      "Zhou Shen",
+      "Charlie Zhou Shen",
+      "Charlie Zhou",
+      "Charlie",
+      "卡布叻",
+      "周星星",
+      "チャーリー・ジョウ"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1154054707",
+        "url": "https://music.apple.com/cn/artist/%E5%91%A8%E6%B7%B1/1154054707",
+        "providerName": "周深",
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-003fA5G40k6hKc",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/003fA5G40k6hKc"
+      }
+    ]
+  },
+  "张杰": {
+    "aliases": [
+      "張傑",
+      "張杰",
+      "Jason Zhang",
+      "Zhang Jie",
+      "장지에"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-368669716",
+        "url": "https://music.apple.com/cn/artist/%E5%BC%A0%E6%9D%B0/368669716",
+        "providerName": "张杰",
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-002azErJ0UcDN6",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/002azErJ0UcDN6",
+        "providerName": "张杰",
+        "verifiedAt": "2026-12-01"
+      }
+    ]
+  },
+  "张学友": {
+    "aliases": [
+      "張學友",
+      "Jacky Cheung",
+      "ジャッキー・チュン",
+      "장학우",
+      "Zhang Xueyou",
+      "Jacky Cheung Hok Yau",
+      "Cheung Hok-yau",
+      "Jacky Cheung Hok-yau",
+      "張 学友",
+      "歌神",
+      "歌神 張学友",
+      "捕神"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-256718696",
+        "url": "https://music.apple.com/cn/artist/256718696"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-004Be55m1SJaLk",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/004Be55m1SJaLk"
+      }
+    ]
+  },
+  "Gareth.T": {
+    "aliases": [
+      "湯令山",
+      "汤令山",
+      "Tong Ling Shan Gareth",
+      "Gareth Tong"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1330022393",
+        "url": "https://music.apple.com/cn/artist/1330022393"
+      }
+    ]
+  },
+  "谭咏麟": {
+    "aliases": [
+      "譚詠麟",
+      "アラン・タム",
+      "Alan Tam",
+      "탄융린",
+      "譚校長",
+      "谭校长",
+      "阿倫",
+      "阿伦",
+      "Tan Yonglin",
+      "Alan Tam Wing-lun",
+      "Tam Wing-lun",
+      "譚 詠麟"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-320148563",
+        "url": "https://music.apple.com/cn/artist/320148563"
+      }
+    ]
+  },
+  "A-Lin": {
+    "aliases": [
+      "黄丽玲",
+      "黃麗玲",
+      "에이린",
+      "Lisang Pacidal Koyouan"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-370412270",
+        "url": "https://music.apple.com/cn/artist/370412270"
+      }
+    ]
+  },
+  "张韶涵": {
+    "aliases": [
+      "張韶涵",
+      "장소함",
+      "Angela Zhang",
+      "アンジェラ・チャン",
+      "장샤오한",
+      "안젤라 창"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-002raUWw3PXdkT",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/002raUWw3PXdkT"
+      }
+    ]
+  },
+  "陶喆": {
+    "aliases": [
+      "David Tao",
+      "타오저",
+      "陶絮忠",
+      "陶緒忠",
+      "陶吉吉",
+      "陶绪忠",
+      "デビッド・タオ",
+      "デヴィッド・タオ",
+      "タオ・ジャー"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-16789930",
+        "url": "https://music.apple.com/cn/artist/16789930"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-002cK0F12szD9T",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/002cK0F12szD9T"
+      }
+    ]
+  },
+  "Justin Bieber": {
+    "aliases": [
+      "贾斯汀·比伯",
+      "저스틴 비버",
+      "ジャスティン・ビーバー",
+      "小賈斯汀",
+      "贾斯丁·比伯",
+      "ジャスティンビーバー",
+      "賈斯汀·畢伯",
+      "賈斯汀·比伯",
+      "賈斯汀·畢柏",
+      "賈斯汀·比柏",
+      "저스틴 드루 비버",
+      "Justin Drew Bieber"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-320569549",
+        "url": "https://music.apple.com/cn/artist/320569549"
+      }
+    ]
+  },
+  "毛不易": {
+    "aliases": [
+      "Mao Buyi",
+      "마오부이",
+      "Wang Weijia",
+      "毛毛",
+      "왕웨이자"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1280926060",
+        "url": "https://music.apple.com/cn/artist/1280926060"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-001BHDR33FZVZ0",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/001BHDR33FZVZ0"
+      }
+    ]
+  },
+  "宋冬野": {
+    "aliases": [
+      "Song Dongye",
+      "Song Dong Ye"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-004KKLWZ4320g1",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/004KKLWZ4320g1"
+      }
+    ]
+  },
+  "许巍": {
+    "aliases": [
+      "Xu Wei",
+      "許巍"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-00235pCx2tYjlq",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/00235pCx2tYjlq"
+      }
+    ]
+  },
+  "林忆莲": {
+    "aliases": [
+      "林憶蓮",
+      "Sandy Lam",
+      "임억련",
+      "サンディ・ラム",
+      "Lin Yilian"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-14862436",
+        "url": "https://music.apple.com/cn/artist/14862436"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-002u0TJy47WWOj",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/002u0TJy47WWOj"
+      }
+    ]
+  },
+  "刘若英": {
+    "aliases": [
+      "劉若英",
+      "René Liu",
+      "류뤄잉",
+      "奶茶",
+      "劉娜娜",
+      "レネ・リウ",
+      "リウ・ルオイン",
+      "ルネ・リュウ",
+      "Rene Liu",
+      "Liu Ruo-ying",
+      "Rene Liu Ruo-ying",
+      "유약영"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-16027938",
+        "url": "https://music.apple.com/cn/artist/16027938"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-003jJGvv3C82KZ",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/003jJGvv3C82KZ"
+      }
+    ]
+  },
+  "郑源": {
+    "aliases": [
+      "Zheng Yuan"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-001e4pOU25pgzC",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/001e4pOU25pgzC"
+      }
+    ]
+  },
+  "张碧晨": {
+    "aliases": [
+      "Zhang Bichen",
+      "張碧晨",
+      "Diamond Zhang",
+      "Jeung Bik San",
+      "Zhang Bi Chen"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1019445030",
+        "url": "https://music.apple.com/cn/artist/1019445030",
+        "providerName": "张碧晨",
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-0003ZpE43ypssl",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/0003ZpE43ypssl"
+      }
+    ]
+  },
+  "徐佳莹": {
+    "aliases": [
+      "徐佳瑩",
+      "Lala Hsu",
+      "쉬자잉",
+      "Hsu Chia-ying"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-387317532",
+        "url": "https://music.apple.com/cn/artist/387317532"
+      }
+    ]
+  },
+  "The Weeknd": {
+    "aliases": [
+      "위켄드",
+      "ザ・ウィークエンド",
+      "亚伯·马坎恩·特斯法伊",
+      "威肯",
+      "エイベル・テスファイ",
+      "エイベル・マッコネン・テスファイ",
+      "에이블 테스페이",
+      "에이블 마코넨 테스파이",
+      "아벨 마코넨 테스파예",
+      "아벌 머코넌 터스파예",
+      "周末 (歌手)",
+      "亞柏·馬科南·特斯法耶"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-479756766",
+        "url": "https://music.apple.com/cn/artist/479756766"
+      }
+    ]
+  },
+  "赵本山": {
+    "aliases": [
+      "趙本山",
+      "Zhao Benshan",
+      "Benshan Zhao"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-003BQ5tR20tHEG",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/003BQ5tR20tHEG",
+        "providerName": "赵本山",
+        "verifiedAt": "2026-12-01"
+      }
+    ]
+  },
+  "任贤齐": {
+    "aliases": [
+      "任賢齊",
+      "リッチー・レン",
+      "임현제",
+      "Richie Jen",
+      "任 賢齊",
+      "런시안치",
+      "Richie Jen Hsien-chi",
+      "Jen Hsien-chi",
+      "Richie Ren"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-368372834",
+        "url": "https://music.apple.com/cn/artist/368372834"
+      }
+    ]
+  },
+  "单依纯": {
+    "aliases": [
+      "Shan Yichun",
+      "산이춘",
+      "선의순",
+      "Shan Yi Chun"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1546181214",
+        "url": "https://music.apple.com/cn/artist/1546181214",
+        "providerName": "单依纯",
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-002ug9Ha2zYM1y",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/002ug9Ha2zYM1y"
+      }
+    ]
+  },
+  "许茹芸": {
+    "aliases": [
+      "Valen Hsu",
+      "許茹芸",
+      "许宏琇",
+      "許宏琇",
+      "Xu Ruyun",
+      "Hsu Ru-yun",
+      "Hsu Hung-hsiu",
+      "Valen Hsu Ju-Yun"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-14933577",
+        "url": "https://music.apple.com/cn/artist/14933577"
+      }
+    ]
+  },
+  "Michael Jackson": {
+    "aliases": [
+      "マイケル・ジャクソン",
+      "마이클 잭슨",
+      "迈克尔·杰克逊",
+      "麥可·傑克森",
+      "米高·積遜",
+      "ポップの王様",
+      "マイケル・ジョセフ・ジャクソン",
+      "キング・オブ・ポップ",
+      "MJJ",
+      "流行樂之王",
+      "麦可·杰逊",
+      "麦克·杰逊"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-32940",
+        "url": "https://music.apple.com/cn/artist/32940"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-001Y2Gbc2Xt1hU",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/001Y2Gbc2Xt1hU"
+      }
+    ]
+  },
+  "张信哲": {
+    "aliases": [
+      "張信哲",
+      "Jeff Chang",
+      "Jeffrey Chang Shin-che"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-14619979",
+        "url": "https://music.apple.com/cn/artist/14619979"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-0000mFvh1jtLcz",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/0000mFvh1jtLcz"
+      }
+    ]
+  },
+  "容祖儿": {
+    "aliases": [
+      "容祖兒",
+      "Joey Yung",
+      "용조아",
+      "ジョイヨン",
+      "ジョイ・ヨン",
+      "Joey Yung Cho Yee"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-370528896",
+        "url": "https://music.apple.com/cn/artist/370528896"
+      }
+    ]
+  },
+  "萧亚轩": {
+    "aliases": [
+      "蕭亞軒",
+      "샤오야쉬안",
+      "Elva Hsiao",
+      "蕭亜軒",
+      "蕭雅之",
+      "シャオ・ヤーシュエン",
+      "しょう あけん",
+      "エルヴァ・シャオ",
+      "소아헌",
+      "엘바 샤오",
+      "Hsiao Ya-hsuan",
+      "Elva Hsiao Ah-Hin"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-14892084",
+        "url": "https://music.apple.com/cn/artist/14892084"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-002tkdEU4gLVqO",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/002tkdEU4gLVqO"
+      }
+    ]
+  },
+  "阿YueYue": {
+    "aliases": [
+      "A YueYue"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1530553566",
+        "url": "https://music.apple.com/cn/artist/1530553566"
+      }
+    ]
+  },
+  "李克勤": {
+    "aliases": [
+      "Hacken Lee",
+      "Hacken Lee Hak Kan",
+      "Stephen Lee Hak Kan",
+      "Lee Hak Kan",
+      "Li Keqin",
+      "ハッケン・リー"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-368904535",
+        "url": "https://music.apple.com/cn/artist/368904535"
+      }
+    ]
+  },
+  "郑润泽": {
+    "aliases": [
+      "Runze Zheng",
+      "鄭潤澤"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1551775603",
+        "url": "https://music.apple.com/cn/artist/1551775603"
+      }
+    ]
+  },
+  "姚晓棠": {
+    "aliases": [
+      "Yao Xiaotang",
+      "姚曉棠",
+      "Xiaotang Yao"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-003lEStu1DXNtz",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/003lEStu1DXNtz"
+      }
+    ]
+  },
+  "陈慧娴": {
+    "aliases": [
+      "陳慧嫻",
+      "プリシラ・チャン",
+      "Priscilla Chan",
+      "찬와이한",
+      "PC",
+      "慧嫻",
+      "Priscilla Chan Wai-han",
+      "Chan Wai-han",
+      "Chen Huixian",
+      "Chan Wai Han",
+      "프리실라 찬",
+      "천후이셴"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-42059214",
+        "url": "https://music.apple.com/cn/artist/42059214"
+      }
+    ]
+  },
+  "王心凌": {
+    "aliases": [
+      "왕신링",
+      "Cyndi Wang",
+      "신디 왕",
+      "왕심릉",
+      "シンディー・ワン",
+      "Cyndi",
+      "シンディーワン",
+      "シンディ・ワン",
+      "Wang Hsin-ling",
+      "Wang Xinling",
+      "Cyndi Wang Hsin-ling"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-347815083",
+        "url": "https://music.apple.com/cn/artist/347815083"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-003RVAdJ1YT5AI",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/003RVAdJ1YT5AI"
+      }
+    ]
+  },
+  "郑智化": {
+    "aliases": [
+      "鄭智化",
+      "Zheng Zhihua",
+      "チェン・チーホア"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-786431513",
+        "url": "https://music.apple.com/cn/artist/786431513"
+      }
+    ]
+  },
+  "鹿晗": {
+    "aliases": [
+      "루한",
+      "Lu Han",
+      "LuHan",
+      "ルハン"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1039367382",
+        "url": "https://music.apple.com/cn/artist/1039367382"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-001SqkF53OEhdO",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/001SqkF53OEhdO"
+      }
+    ]
+  },
+  "Charlie Puth": {
+    "aliases": [
+      "찰리 푸스",
+      "查理·普斯",
+      "チャーリー・プース",
+      "CP查理",
+      "Charles Otto Puth Jr.",
+      "Charles Puth",
+      "Charles Otto \"Charlie\" Puth",
+      "小查尔斯·奥托·“查理”·普斯",
+      "查尔斯·普斯",
+      "查理·佩夫",
+      "찰스 오토 푸스 주니어"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-336249253",
+        "url": "https://music.apple.com/cn/artist/336249253"
+      }
+    ]
+  },
+  "那英": {
+    "aliases": [
+      "Na Ying",
+      "나잉",
+      "ナー・イン",
+      "Natasha Na",
+      "너태샤 나"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-003LCFXH0eodXv",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/003LCFXH0eodXv"
+      }
+    ]
+  },
+  "张靓颖": {
+    "aliases": [
+      "Jane Zhang",
+      "ジェーン・チャン",
+      "장정영",
+      "張靚穎",
+      "Zhang Liangying",
+      "Jing Ying",
+      "Zhang Liang Ying",
+      "張 靚穎"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-276363061",
+        "url": "https://music.apple.com/cn/artist/276363061"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-000aw4WC2EQYTv",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/000aw4WC2EQYTv"
+      }
+    ]
+  },
+  "张惠妹": {
+    "aliases": [
+      "張惠妹",
+      "張恵妹",
+      "A-Mei",
+      "장후이메이",
+      "古歷來·阿蜜特",
+      "古歷來·阿密特",
+      "阿妹",
+      "アーメイ",
+      "阿密特",
+      "Amit Kulilay",
+      "Chang Hui-mei",
+      "Amei"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-422255649",
+        "url": "https://music.apple.com/cn/artist/422255649"
+      }
+    ]
+  },
+  "郑中基": {
+    "aliases": [
+      "鄭中基",
+      "ロナルド・チェン",
+      "Ronald Cheng",
+      "정중지",
+      "Ronald Cheng Chung Kei",
+      "Ronald Cheng Chung-kei"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-105171075",
+        "url": "https://music.apple.com/cn/artist/105171075"
+      }
+    ]
+  },
+  "张艺兴": {
+    "aliases": [
+      "Lay",
+      "레이",
+      "レイ",
+      "張藝興",
+      "张加帅",
+      "張加帥",
+      "Zhang Yixing",
+      "Zhang Jiashuai",
+      "Lay Zhang",
+      "장이씽",
+      "장이싱",
+      "장예흥"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1118027719",
+        "url": "https://music.apple.com/cn/artist/1118027719"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-002MfEld3FWp0R",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/002MfEld3FWp0R"
+      }
+    ]
+  },
+  "蔡依林": {
+    "aliases": [
+      "Jolin Tsai",
+      "ジョリン・ツァイ",
+      "채의림",
+      "Tsai I-lin",
+      "Jolin",
+      "Tsai I-ling",
+      "Cai Yilin",
+      "차이이린",
+      "졸린 차이",
+      "Cai Yiling",
+      "Jolin Cai",
+      "蔡宜凌"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-152678183",
+        "url": "https://music.apple.com/cn/artist/152678183"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-0027pdHE4STooO",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/0027pdHE4STooO"
+      }
+    ]
+  },
+  "刘德华": {
+    "aliases": [
+      "劉德華",
+      "Andy Lau",
+      "アンディ・ラウ",
+      "유덕화",
+      "华仔",
+      "Lau Tak Wah",
+      "Andy Lau Tak-wah",
+      "劉 徳華",
+      "華仔"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-19345683",
+        "url": "https://music.apple.com/cn/artist/19345683"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-003aQYLo2x8izP",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/003aQYLo2x8izP"
+      }
+    ]
+  },
+  "周杰伦": {
+    "aliases": [
+      "Jay Chou",
+      "周杰倫",
+      "저우제룬",
+      "Chou Chieh-lun",
+      "President Chou",
+      "Zhou Jielun",
+      "周董",
+      "ジェイ・チョウ"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-300117743",
+        "url": "https://music.apple.com/cn/artist/300117743"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-0025NhlN2yWrP4",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/0025NhlN2yWrP4"
+      }
+    ]
+  },
+  "戴羽彤": {
+    "aliases": [
+      "Dai Yutong",
+      "戴佳妤",
+      "Yutong Dai"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1484031766",
+        "url": "https://music.apple.com/cn/artist/1484031766"
+      }
+    ]
+  },
+  "邓丽君": {
+    "aliases": [
+      "鄧麗君",
+      "덩리쥔",
+      "テレサ・テン",
+      "Teresa Teng",
+      "Deng Lijun",
+      "Teng Li-Chun",
+      "Teresa Deng",
+      "테레사 텐",
+      "데레사 덴",
+      "등려균",
+      "등려군",
+      "테레사 뗑"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-137320901",
+        "url": "https://music.apple.com/cn/artist/%E9%82%93%E4%B8%BD%E5%90%9B/137320901",
+        "providerName": "鄧麗君",
+        "verifiedAt": "2026-12-02"
+      }
+    ]
+  },
+  "张国荣": {
+    "aliases": [
+      "張國榮",
+      "장국영",
+      "レスリー・チャン",
+      "Leslie Cheung",
+      "張發宗",
+      "張萊斯利",
+      "쩡궉윙",
+      "장궈룽",
+      "레슬리 청",
+      "チャン・グォロン",
+      "哥哥",
+      "Leslie Cheung Kwok-wing"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-41759136",
+        "url": "https://music.apple.com/cn/artist/41759136"
+      }
+    ]
+  },
+  "Shakira": {
+    "aliases": [
+      "シャキーラ",
+      "샤키라",
+      "夏奇拉",
+      "シャキーラ・イサベル・メバラク・リッポール",
+      "シャキーラ・メバラク",
+      "夏奇拉·伊蕯貝爾·美巴拉克·里波爾",
+      "사키라 이사벨 메바라크 리폴",
+      "Shakira Isabel Mebarak Ripoll"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-889327",
+        "url": "https://music.apple.com/cn/artist/889327"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-003IpJo44NX2AE",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/003IpJo44NX2AE"
+      }
+    ]
+  },
+  "光良": {
+    "aliases": [
+      "Michael Wong",
+      "광량",
+      "王光良",
+      "グァンリァン",
+      "マイケル・ウォン",
+      "Michael Wong Kong Leong",
+      "Guang Liang",
+      "Michael Guang Liang"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-152368592",
+        "url": "https://music.apple.com/cn/artist/152368592"
+      }
+    ]
+  },
+  "陈小春": {
+    "aliases": [
+      "陳小春",
+      "Jordan Chan",
+      "Jordan／Chan Siu Chun",
+      "ジョーダンチャン",
+      "ジョーダン・チャン",
+      "ジョーダン・チェン",
+      "ジョーダンチェン",
+      "チャン・シウチョン",
+      "Chen Xiaochun",
+      "Jordan Chan Siu Chun",
+      "Chan Siu Chun",
+      "Chan Siu-Chun"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-004DFS271osAwp",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/004DFS271osAwp"
+      }
+    ]
+  },
+  "金志文": {
+    "aliases": [
+      "Kim Ji-mun",
+      "김지문",
+      "Jin Zhiwen"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-638034749",
+        "url": "https://music.apple.com/cn/artist/638034749"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-004YXxql1sSr2o",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/004YXxql1sSr2o"
+      }
+    ]
+  },
+  "张敬轩": {
+    "aliases": [
+      "張敬軒",
+      "Hins Cheung",
+      "장경헌",
+      "Hins Cheung King Hin",
+      "Zhang Jingxuan",
+      "Cyrus Cheung King Hin"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-647198652",
+        "url": "https://music.apple.com/cn/artist/647198652"
+      }
+    ]
+  },
+  "古巨基": {
+    "aliases": [
+      "Leo Ku",
+      "レオ・クー",
+      "고거기",
+      "基仔",
+      "古sir",
+      "Leo Ku Kui Kei",
+      "Ku Kui Kei",
+      "Leo Ku Kui-kei"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-19346598",
+        "url": "https://music.apple.com/cn/artist/19346598"
+      }
+    ]
+  },
+  "Bruno Mars": {
+    "aliases": [
+      "ブルーノ・マーズ",
+      "브루노 마스",
+      "布鲁诺·马尔斯",
+      "火星人布魯諾",
+      "ピーター・ヘルナンデス",
+      "ピーター・ジーン・ヘルナンデス",
+      "火星哥",
+      "布魯諾·馬斯",
+      "피터 진 헤르난데스",
+      "Peter Gene Hernandez",
+      "Peter Hernandez",
+      "般奴·馬斯"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-278873078",
+        "url": "https://music.apple.com/cn/artist/278873078"
+      }
+    ]
+  },
+  "黄龄": {
+    "aliases": [
+      "Huang Ling",
+      "黃齡",
+      "Isabelle Huang",
+      "Yellow Zero"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-382553141",
+        "url": "https://music.apple.com/cn/artist/382553141"
+      }
+    ]
+  },
+  "PSY": {
+    "aliases": [
+      "싸이",
+      "朴載相",
+      "박재상",
+      "Park Jae-sang",
+      "Bak Jae-Sang",
+      "Pak Chaesang",
+      "Margaret",
+      "パク・チェサン",
+      "朴 載相",
+      "朴载相",
+      "鸟叔"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-554290495",
+        "url": "https://music.apple.com/cn/artist/554290495"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-002vbc3A2bv88T",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/002vbc3A2bv88T"
+      }
+    ]
+  },
+  "陈楚生": {
+    "aliases": [
+      "Chen Chusheng",
+      "陳楚生"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-930912184",
+        "url": "https://music.apple.com/cn/artist/930912184"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-002PZBgg1S9xPX",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/002PZBgg1S9xPX"
+      }
+    ]
+  },
+  "林子祥": {
+    "aliases": [
+      "ジョージ・ラム",
+      "George Lam",
+      "임자상",
+      "Lam Chi Cheung",
+      "George Lam Chi Cheung",
+      "George Lam Tsz Cheung",
+      "George Lam Tse Cheung",
+      "George Lam Tse-cheung",
+      "阿Lam"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-14116422",
+        "url": "https://music.apple.com/cn/artist/14116422"
+      }
+    ]
+  },
+  "海来阿木": {
+    "aliases": [
+      "Hailai Ahmu"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-004WYT5j1s7R6Y",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/004WYT5j1s7R6Y"
+      }
+    ]
+  },
+  "庾澄庆": {
+    "aliases": [
+      "庾澄慶",
+      "ハーレム・ユー",
+      "Harlem Yu",
+      "위청칭",
+      "哈林",
+      "Yu Chengqing",
+      "유징경",
+      "하린"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-306466690",
+        "url": "https://music.apple.com/cn/artist/306466690"
+      }
+    ]
+  },
+  "谭维维": {
+    "aliases": [
+      "Tan Weiwei",
+      "탄웨이웨이",
+      "譚維維",
+      "タン・ウェイウェイ",
+      "譚維維（タン・ウェイウェイ）",
+      "Sitar Tan"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-000we89k1hzBcA",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/000we89k1hzBcA"
+      }
+    ]
+  },
+  "海鸣威": {
+    "aliases": [
+      "海鳴威",
+      "Ocean Hai"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-0000QHSk0ruY3Y",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/0000QHSk0ruY3Y"
+      }
+    ]
+  },
+  "杨千嬅": {
+    "aliases": [
+      "Miriam Yeung",
+      "ミリアム・ヨン",
+      "楊千嬅",
+      "양천화",
+      "杨千𫰡",
+      "Yeung Chin-wah",
+      "Miriam Yeung Chin-wah",
+      "Miriam Chin-Wah Yeung"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-19433132",
+        "url": "https://music.apple.com/cn/artist/19433132"
+      }
+    ]
+  },
+  "周笔畅": {
+    "aliases": [
+      "周筆暢",
+      "Bibi Zhou",
+      "주필창",
+      "笔笔",
+      "Bibi Chou",
+      "Zhou Bichang",
+      "Zhou Bi Chang"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-004HlS192u9J5g",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/004HlS192u9J5g"
+      }
+    ]
+  },
+  "吴雨霏": {
+    "aliases": [
+      "吳雨霏",
+      "キャリー・ン",
+      "Kary Ng",
+      "오우비",
+      "吴家颖",
+      "吳家穎",
+      "Kary",
+      "呉雨霏"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-161779824",
+        "url": "https://music.apple.com/cn/artist/161779824"
+      }
+    ]
+  },
+  "阿肆": {
+    "aliases": [
+      "A Si",
+      "炸鸡少女阿肆"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-708069100",
+        "url": "https://music.apple.com/cn/artist/708069100"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-003VJ4nP0Q19xJ",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/003VJ4nP0Q19xJ"
+      }
+    ]
+  },
+  "林志炫": {
+    "aliases": [
+      "Terry Lin"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-312655409",
+        "url": "https://music.apple.com/cn/artist/312655409"
+      }
+    ]
+  },
+  "杨坤": {
+    "aliases": [
+      "Yang Kun",
+      "楊坤",
+      "Yang, Kun"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-0043OO7j3TsLnO",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/0043OO7j3TsLnO"
+      }
+    ]
+  },
+  "Ariana Grande": {
+    "aliases": [
+      "アリアナ・グランデ",
+      "아리아나 그란데",
+      "爱莉安娜·格兰德",
+      "亞莉安娜·格蘭德",
+      "阿里安娜·格兰德",
+      "Ariana Grande-Butera"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-412778295",
+        "url": "https://music.apple.com/cn/artist/412778295"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-004eTCF03KvBOE",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/004eTCF03KvBOE"
+      }
+    ]
+  },
+  "谢安琪": {
+    "aliases": [
+      "Kay Tse",
+      "謝安琪",
+      "ケイ・ツェー",
+      "사안기",
+      "謝安琪〈Kay Tse〉",
+      "ケイツェ",
+      "Kay Tse On Kay",
+      "Tse On Kay"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-194032752",
+        "url": "https://music.apple.com/cn/artist/194032752"
+      }
+    ]
+  },
+  "Kelly Clarkson": {
+    "aliases": [
+      "凯莉·克莱森",
+      "凱莉·克萊森",
+      "켈리 클락슨",
+      "ケリー・クラークソン",
+      "凯莉·克拉克森",
+      "켈리 클라크슨",
+      "凯莉·克莱克森",
+      "凱莉克萊森",
+      "凱莉·克拉克森",
+      "Kelly Brianne Clarkson",
+      "Kelly Brianne"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-316265",
+        "url": "https://music.apple.com/cn/artist/316265"
+      }
+    ]
+  },
+  "许冠杰": {
+    "aliases": [
+      "Samuel Hui",
+      "サミュエル・ホイ",
+      "허관걸",
+      "許冠傑",
+      "Samuel Hui Koon-kit",
+      "Samuel \"Sam\" Hui Kwun-kit",
+      "Hui Koon-kit",
+      "Hui Kwun-kit",
+      "Hui Koon Kit",
+      "Hui Kwun Kit",
+      "Xu Guanjie",
+      "Sam Hui"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-41642722",
+        "url": "https://music.apple.com/cn/artist/41642722"
+      }
+    ]
+  },
+  "郑秀文": {
+    "aliases": [
+      "鄭秀文",
+      "サミー・チェン",
+      "정수문",
+      "Sammi Cheng",
+      "Cheng Sau-Man",
+      "Sammi Cheng Sau Man",
+      "Zheng Xiuwen",
+      "Sammi Cheng Sau-man"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-68360813",
+        "url": "https://music.apple.com/cn/artist/68360813"
+      }
+    ]
+  },
+  "韩红": {
+    "aliases": [
+      "韓紅",
+      "Han Hong",
+      "한훙",
+      "央金卓玛",
+      "XXXL",
+      "ハン・ホン",
+      "한홍"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-217321239",
+        "url": "https://music.apple.com/cn/artist/217321239"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-003WlPvN2EvRaj",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/003WlPvN2EvRaj"
+      }
+    ]
+  },
+  "Whitney Houston": {
+    "aliases": [
+      "惠特妮·休斯顿",
+      "휘트니 휴스턴",
+      "ホイットニー・ヒューストン",
+      "雲妮侯斯頓",
+      "惠妮·休斯頓",
+      "惠妮休斯頓",
+      "威特尼·休斯敦",
+      "惠特尼·休斯顿",
+      "惠特尼·休斯敦",
+      "云妮·侯斯顿",
+      "雲妮·侯斯頓",
+      "휘트니엘리자베스 휴스턴"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-13952",
+        "url": "https://music.apple.com/cn/artist/13952"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-000kGFi43au5bI",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/000kGFi43au5bI"
+      }
+    ]
+  },
+  "罗大佑": {
+    "aliases": [
+      "羅大佑",
+      "Lo Ta-yu",
+      "뤄다유",
+      "Lo Tayou",
+      "Ta-yu Lo",
+      "Luo Da-You",
+      "Luo Dayou"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-151602760",
+        "url": "https://music.apple.com/cn/artist/151602760"
+      }
+    ]
+  },
+  "胡夏": {
+    "aliases": [
+      "Hu Xia",
+      "후샤"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-408937662",
+        "url": "https://music.apple.com/cn/artist/408937662"
+      }
+    ]
+  },
+  "李丽芬": {
+    "aliases": [
+      "李麗芬",
+      "Lily Lee",
+      "李麗芬 (女歌手)",
+      "Li Lifen"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-158463889",
+        "url": "https://music.apple.com/cn/artist/158463889"
+      }
+    ]
+  },
+  "杨乃文": {
+    "aliases": [
+      "楊乃文",
+      "Faith Yang",
+      "양나이원",
+      "搖滾女王",
+      "Naiwen Yang",
+      "Faith Yang Naiwen",
+      "Yang Nai-wen",
+      "페이스 양",
+      "양내문"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-150204768",
+        "url": "https://music.apple.com/cn/artist/150204768"
+      }
+    ]
+  },
+  "XXXTENTACION": {
+    "aliases": [
+      "XXX텐타시온",
+      "XXXテンタシオン",
+      "賈西·德韋恩·里卡多·昂佛萊",
+      "Jah",
+      "Jahseh Dwayne Ricardo Onfroy",
+      "Young Dagger Dick",
+      "Triple X",
+      "XXX",
+      "三倍X",
+      "XXX滕塔西翁"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1082533559",
+        "url": "https://music.apple.com/cn/artist/1082533559"
+      }
+    ]
+  },
+  "imase": {
+    "aliases": [
+      "今瀨",
+      "이마세"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1598758503",
+        "url": "https://music.apple.com/cn/artist/1598758503"
+      }
+    ]
+  },
+  "Oliver Tree": {
+    "aliases": [
+      "オリバー・ツリー",
+      "奧利佛樹",
+      "올리버 트리",
+      "Oliver Tree Nickell",
+      "올리버 트리 니켈"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1140096017",
+        "url": "https://music.apple.com/cn/artist/1140096017"
+      }
+    ]
+  },
+  "黎明": {
+    "aliases": [
+      "Leon Lai",
+      "レオン・ライ",
+      "여명",
+      "Lai Ming",
+      "Leon Lai Ming",
+      "라이밍",
+      "리밍",
+      "리언 라이"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-41756143",
+        "url": "https://music.apple.com/cn/artist/41756143"
+      }
+    ]
+  },
+  "bbno$": {
+    "aliases": [
+      "베이비노머니",
+      "알렉산더 구무치언",
+      "알렉산더 리언 구무치언",
+      "ベイビー・ノー・マネー",
+      "アレグザンダー・レオン・グムチアン",
+      "アレグザンダー・グムチアン",
+      "Alexander Gumuchian"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1161580951",
+        "url": "https://music.apple.com/cn/artist/1161580951"
+      }
+    ]
+  },
+  "梁咏琪": {
+    "aliases": [
+      "梁詠琪",
+      "ジジ・リョン",
+      "Gigi Leung",
+      "량융치",
+      "梁碧姿",
+      "Gigi Leung Wing-kei"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-137938636",
+        "url": "https://music.apple.com/cn/artist/137938636"
+      }
+    ]
+  },
+  "Britney Spears": {
+    "aliases": [
+      "ブリトニー・スピアーズ",
+      "브리트니 스피어스",
+      "布蘭妮·斯皮爾斯",
+      "布蘭妮",
+      "碧妮·史比絲",
+      "Britney Bitch",
+      "The Princess of Pop",
+      "Princess of Pop",
+      "小甜甜布蘭妮",
+      "布蘭妮·珍·斯皮爾斯",
+      "브리트니 진 스피어스",
+      "Britney Jean Spears"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-217005",
+        "url": "https://music.apple.com/cn/artist/217005"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-002EYdg22Ts0BV",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/002EYdg22Ts0BV"
+      }
+    ]
+  },
+  "米津玄師": {
+    "aliases": [
+      "Kenshi Yonezu",
+      "요네즈 켄시",
+      "米津玄师",
+      "Hachi",
+      "Yonezu Kenshi",
+      "ハチ",
+      "蛙屋",
+      "Kawazuya",
+      "八爺",
+      "八爷"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-530814268",
+        "url": "https://music.apple.com/cn/artist/530814268"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-000LExWa0hMj4m",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/000LExWa0hMj4m"
+      }
+    ]
+  },
+  "蔡卓妍": {
+    "aliases": [
+      "채탁연",
+      "Charlene Choi",
+      "シャーリーン・チョイ",
+      "阿Sa",
+      "차이줘옌",
+      "샬린 초이",
+      "Choi Tsoek-jin",
+      "Charlene Choi Tsoek-jin"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-616827020",
+        "url": "https://music.apple.com/cn/artist/616827020"
+      }
+    ]
+  },
+  "大张伟": {
+    "aliases": [
+      "다장웨이",
+      "Wowkie Zhang",
+      "大張偉",
+      "張偉",
+      "张伟",
+      "Dà Zhāng Wěi",
+      "Da Zhang Wei",
+      "Zhāng Wěi",
+      "Zhang Wei",
+      "Wowkie Da"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-331434992",
+        "url": "https://music.apple.com/cn/artist/331434992"
+      }
+    ]
+  },
+  "魏如萱": {
+    "aliases": [
+      "Waa Wei"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-426913195",
+        "url": "https://music.apple.com/cn/artist/426913195"
+      }
+    ]
+  },
+  "费玉清": {
+    "aliases": [
+      "費玉清",
+      "Fei Yu-ching",
+      "페이위칭",
+      "費玉青",
+      "張彥亭",
+      "张彦亭",
+      "小哥",
+      "張彦亭"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-369206337",
+        "url": "https://music.apple.com/cn/artist/369206337"
+      }
+    ]
+  },
+  "庄心妍": {
+    "aliases": [
+      "Zhuang Xinyan",
+      "莊心妍"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-003Cn3Yh16q1MO",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/003Cn3Yh16q1MO"
+      }
+    ]
+  },
+  "Gwen Stefani": {
+    "aliases": [
+      "グウェン・ステファニー",
+      "그웬 스테파니",
+      "關·史蒂芬妮",
+      "格温·史蒂芬妮",
+      "グウェン・ステファーニ",
+      "그웬 스테퍼니",
+      "그웬 허네 스테파니",
+      "格温·史蒂芬尼",
+      "Gwen Renée Stefani",
+      "Gwen Renee Stefani",
+      "Gwen Rossdale",
+      "Gwen Shelton"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-108717",
+        "url": "https://music.apple.com/cn/artist/108717"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-002MoM6C0MuRuL",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/002MoM6C0MuRuL"
+      }
+    ]
+  },
+  "邝美云": {
+    "aliases": [
+      "鄺美雲",
+      "Cally Kwong",
+      "Cally Kwong Mei-wan"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-14128106",
+        "url": "https://music.apple.com/cn/artist/14128106"
+      }
+    ]
+  },
+  "Darren Hayes": {
+    "aliases": [
+      "ダレン・ヘイズ",
+      "대런 헤이스",
+      "達倫·海耶斯",
+      "达伦·海耶斯",
+      "戴倫·海耶斯",
+      "Darren Stanley Hayes"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-463181",
+        "url": "https://music.apple.com/cn/artist/463181"
+      }
+    ]
+  },
+  "Céline Dion": {
+    "aliases": [
+      "セリーヌ・ディオン",
+      "셀린 디옹",
+      "席琳·迪翁",
+      "席琳·狄翁",
+      "Celine Marie Claudette Dion",
+      "Céline Marie Claudette Dion",
+      "Celine Dion",
+      "셀린 마리 클로데트 디옹",
+      "席琳·迪昂"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-63729",
+        "url": "https://music.apple.com/cn/artist/63729"
+      },
+      {
+        "sourceId": "qq",
+        "key": "qq-003IWVh42ClFnB",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/003IWVh42ClFnB"
+      }
+    ]
+  },
+  "Giveon": {
+    "aliases": [
+      "吉维昂",
+      "ギヴィオン",
+      "기브온",
+      "Giveon Dezmann Evans",
+      "吉旺",
+      "紀維昂",
+      "吉維昂",
+      "吉文",
+      "吉翁"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1070668868",
+        "url": "https://music.apple.com/cn/artist/1070668868"
+      }
+    ]
+  },
+  "Tinashe": {
+    "aliases": [
+      "티나셰",
+      "ティナーシェ",
+      "蒂娜雪",
+      "Tinashe Jorgensen Kachingwe",
+      "Tinashe Kachingwe",
+      "Sweet T",
+      "티나셰 카칭퀘"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-464835513",
+        "url": "https://music.apple.com/cn/artist/464835513"
+      }
+    ]
+  },
+  "Hayd": {
+    "aliases": [
+      "Hayden Hubers",
+      "Hayden Robert Hubers"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1409800302",
+        "url": "https://music.apple.com/cn/artist/1409800302"
+      }
+    ]
+  },
+  "郭富城": {
+    "aliases": [
+      "Aaron Kwok",
+      "곽부성",
+      "アーロン・クオック",
+      "Guo Fucheng",
+      "Aaron Kwok Fu Shing",
+      "Aaron Kwok Fu-shing",
+      "郭 富城",
+      "舞王",
+      "ダンスの王様",
+      "궉푸싱",
+      "에런 쿽",
+      "궈푸청"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-369025305",
+        "url": "https://music.apple.com/cn/artist/369025305"
+      }
+    ]
+  },
+  "焦迈奇": {
+    "aliases": [
+      "Jiao Maiqi",
+      "焦邁奇",
+      "Mikey Jiao"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1449266770",
+        "url": "https://music.apple.com/cn/artist/1449266770"
+      }
+    ]
+  },
+  "降央卓玛": {
+    "aliases": [
+      "Jamyang Dolma",
+      "잠양 돌마"
+    ],
+    "profiles": [
+      {
+        "sourceId": "qq",
+        "key": "qq-001Ah7ZB0siso7",
+        "url": "https://y.qq.com/n/ryqq_v2/singer/001Ah7ZB0siso7"
+      }
+    ]
+  },
+  "徐小凤": {
+    "aliases": [
+      "Paula Tsui",
+      "ポーラ・チョイ",
+      "徐小鳳",
+      "Xu Xiaofeng",
+      "Paula Tsui Siu-fung",
+      "Paula Tsui Siu Fung",
+      "Tsui Siu-fung",
+      "Tsui Paula",
+      "Tsui Siu-Fung Paula",
+      "徐鄖書"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-41755372",
+        "url": "https://music.apple.com/cn/artist/41755372"
+      }
+    ]
+  },
+  "金池": {
+    "aliases": [
+      "Ada"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-393774264",
+        "url": "https://music.apple.com/cn/artist/393774264"
+      }
+    ]
+  },
+  "YNW Melly": {
+    "aliases": [
+      "梅爾文",
+      "YNW_Melly",
+      "YNWメリー",
+      "Jamell Maurice Demons",
+      "Jamell Demons",
+      "Melly",
+      "Melvin",
+      "賈梅爾·莫里斯·德門斯"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1294478827",
+        "url": "https://music.apple.com/cn/artist/1294478827"
+      }
+    ]
+  },
+  "Juice WRLD": {
+    "aliases": [
+      "ジュース・ワールド",
+      "주스 월드",
+      "朱斯·沃尔德",
+      "賈拉德·安東尼·希金斯",
+      "果汁小子",
+      "ジャラド・アンソニー・ヒギンズ",
+      "Jarad Anthony Higgins",
+      "JuicetheKidd",
+      "Jarad Higgins"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-1368733420",
+        "url": "https://music.apple.com/cn/artist/1368733420"
+      }
+    ]
+  },
+  "张卫健": {
+    "aliases": [
+      "張衛健",
+      "張衞健",
+      "ディッキー・チョン",
+      "Dicky Cheung",
+      "장위건,",
+      "張 衛健",
+      "Zhang Weijian",
+      "Dicky Cheung Wai-kin"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-733004458",
+        "url": "https://music.apple.com/cn/artist/733004458"
+      }
+    ]
+  },
+  "林峯": {
+    "aliases": [
+      "Raymond Lam",
+      "レイモンド・ラム",
+      "레이먼드 람",
+      "Lam Hui Man"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-543167341",
+        "url": "https://music.apple.com/cn/artist/543167341"
+      }
+    ]
+  },
+  "MC MONG": {
+    "aliases": [
+      "MCモン",
+      "MC몽",
+      "MC夢",
+      "엠시몽",
+      "엠씨몽",
+      "신동현",
+      "MC 몽",
+      "MC 夢",
+      "Shin Dong-hyun"
+    ],
+    "profiles": [
+      {
+        "sourceId": "apple",
+        "key": "apple-122187891",
+        "url": "https://music.apple.com/cn/artist/122187891"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2086 @@
+[
+  {
+    "id": "qq",
+    "name": "QQ 音乐",
+    "title": "飙升榜",
+    "sourceUrl": "https://y.qq.com/n/ryqq_v2/toplist/62",
+    "sourceDate": "2026-12-01",
+    "updatedAt": "2026-11-30T16:00:00.000Z",
+    "fetchedAt": "2026-12-01T05:40:47.896Z",
+    "tracks": [
+      {
+        "id": "004N1WI313yVZh",
+        "rank": 1,
+        "title": "巷口",
+        "artist": "梓渝",
+        "artistId": "002Mp50T4HjMya",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002Mp50T4HjMya",
+        "artists": [
+          {
+            "id": "002Mp50T4HjMya",
+            "name": "梓渝",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002Mp50T4HjMya"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004N1WI313yVZh",
+        "genre": null,
+        "growthPct": 195
+      },
+      {
+        "id": "003jvNyt0Zi1z6",
+        "rank": 2,
+        "title": "人质宝贝",
+        "artist": "丁程鑫",
+        "artistId": "002J81Pr09yjag",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002J81Pr09yjag",
+        "artists": [
+          {
+            "id": "002J81Pr09yjag",
+            "name": "丁程鑫",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002J81Pr09yjag"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003jvNyt0Zi1z6",
+        "genre": null,
+        "growthPct": 93
+      },
+      {
+        "id": "004LqieL1pCCl8",
+        "rank": 3,
+        "title": "Lowkey",
+        "artist": "PLAVE (플레이브) / RIIZE (라이즈)",
+        "artistId": "002PwG3J2ZGuT8",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002PwG3J2ZGuT8",
+        "artists": [
+          {
+            "id": "002PwG3J2ZGuT8",
+            "name": "PLAVE (플레이브)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002PwG3J2ZGuT8"
+          },
+          {
+            "id": "0041khhR2RQyJk",
+            "name": "RIIZE (라이즈)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0041khhR2RQyJk"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004LqieL1pCCl8",
+        "genre": null,
+        "growthPct": 34
+      },
+      {
+        "id": "000tyWZD16SFVG",
+        "rank": 4,
+        "title": "十二月的奇迹 (Miracles in December) (Chinese Ver.)",
+        "artist": "EXO (엑소)",
+        "artistId": "001QVwtq3l8cKC",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001QVwtq3l8cKC",
+        "artists": [
+          {
+            "id": "001QVwtq3l8cKC",
+            "name": "EXO (엑소)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001QVwtq3l8cKC"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000tyWZD16SFVG",
+        "genre": null,
+        "growthPct": 21
+      },
+      {
+        "id": "003jNQ690llDf8",
+        "rank": 5,
+        "title": "Unspecial",
+        "artist": "太妍 (태연)",
+        "artistId": "000Dt3oh13pg4o",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o",
+        "artists": [
+          {
+            "id": "000Dt3oh13pg4o",
+            "name": "太妍 (태연)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003jNQ690llDf8",
+        "genre": null,
+        "growthPct": 20
+      },
+      {
+        "id": "000E0RqY3iS9Iy",
+        "rank": 6,
+        "title": "In My Head",
+        "artist": "太妍 (태연)",
+        "artistId": "000Dt3oh13pg4o",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o",
+        "artists": [
+          {
+            "id": "000Dt3oh13pg4o",
+            "name": "太妍 (태연)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000E0RqY3iS9Iy",
+        "genre": null,
+        "growthPct": 17
+      },
+      {
+        "id": "0014YYIm396O5v",
+        "rank": 7,
+        "title": "No Rules",
+        "artist": "太妍 (태연)",
+        "artistId": "000Dt3oh13pg4o",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o",
+        "artists": [
+          {
+            "id": "000Dt3oh13pg4o",
+            "name": "太妍 (태연)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/0014YYIm396O5v",
+        "genre": null,
+        "growthPct": 16
+      },
+      {
+        "id": "000hNNdO0IuwPI",
+        "rank": 8,
+        "title": "Only Lover",
+        "artist": "太妍 (태연)",
+        "artistId": "000Dt3oh13pg4o",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o",
+        "artists": [
+          {
+            "id": "000Dt3oh13pg4o",
+            "name": "太妍 (태연)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000hNNdO0IuwPI",
+        "genre": null,
+        "growthPct": 15
+      },
+      {
+        "id": "001z84bk004AtU",
+        "rank": 9,
+        "title": "Sweet Dreams",
+        "artist": "TOMORROW X TOGETHER (투모로우바이투게더)",
+        "artistId": "001LMcnR3bA7m5",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001LMcnR3bA7m5",
+        "artists": [
+          {
+            "id": "001LMcnR3bA7m5",
+            "name": "TOMORROW X TOGETHER (투모로우바이투게더)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001LMcnR3bA7m5"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001z84bk004AtU",
+        "genre": null,
+        "growthPct": 15
+      },
+      {
+        "id": "002VMp3l3R0Ssi",
+        "rank": 10,
+        "title": "Floating",
+        "artist": "太妍 (태연)",
+        "artistId": "000Dt3oh13pg4o",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o",
+        "artists": [
+          {
+            "id": "000Dt3oh13pg4o",
+            "name": "太妍 (태연)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002VMp3l3R0Ssi",
+        "genre": null,
+        "growthPct": 14
+      },
+      {
+        "id": "002mX3xi2W167Z",
+        "rank": 11,
+        "title": "SWERVE",
+        "artist": "鹭卓",
+        "artistId": "0034HhNB0CRhr5",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0034HhNB0CRhr5",
+        "artists": [
+          {
+            "id": "0034HhNB0CRhr5",
+            "name": "鹭卓",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0034HhNB0CRhr5"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002mX3xi2W167Z",
+        "genre": null,
+        "growthPct": 14
+      },
+      {
+        "id": "001ETtcB3mnPiB",
+        "rank": 12,
+        "title": "Taxi",
+        "artist": "太妍 (태연)",
+        "artistId": "000Dt3oh13pg4o",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o",
+        "artists": [
+          {
+            "id": "000Dt3oh13pg4o",
+            "name": "太妍 (태연)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001ETtcB3mnPiB",
+        "genre": null,
+        "growthPct": 13
+      },
+      {
+        "id": "000aNe5E2vK2f2",
+        "rank": 13,
+        "title": "WDYLM",
+        "artist": "太妍 (태연)",
+        "artistId": "000Dt3oh13pg4o",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o",
+        "artists": [
+          {
+            "id": "000Dt3oh13pg4o",
+            "name": "太妍 (태연)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000aNe5E2vK2f2",
+        "genre": null,
+        "growthPct": 13
+      },
+      {
+        "id": "000kjIQM3LGBiG",
+        "rank": 14,
+        "title": "Toothache",
+        "artist": "太妍 (태연)",
+        "artistId": "000Dt3oh13pg4o",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o",
+        "artists": [
+          {
+            "id": "000Dt3oh13pg4o",
+            "name": "太妍 (태연)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000kjIQM3LGBiG",
+        "genre": null,
+        "growthPct": 12
+      },
+      {
+        "id": "0009SVgc3t6L45",
+        "rank": 15,
+        "title": "Cheers",
+        "artist": "太妍 (태연)",
+        "artistId": "000Dt3oh13pg4o",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o",
+        "artists": [
+          {
+            "id": "000Dt3oh13pg4o",
+            "name": "太妍 (태연)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/0009SVgc3t6L45",
+        "genre": null,
+        "growthPct": 12
+      },
+      {
+        "id": "000QRIzC0mUcJt",
+        "rank": 16,
+        "title": "Hear Me Out",
+        "artist": "太妍 (태연)",
+        "artistId": "000Dt3oh13pg4o",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o",
+        "artists": [
+          {
+            "id": "000Dt3oh13pg4o",
+            "name": "太妍 (태연)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000QRIzC0mUcJt",
+        "genre": null,
+        "growthPct": 11
+      },
+      {
+        "id": "003YFc0r2yi4XI",
+        "rank": 17,
+        "title": "Parachute",
+        "artist": "太妍 (태연)",
+        "artistId": "000Dt3oh13pg4o",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o",
+        "artists": [
+          {
+            "id": "000Dt3oh13pg4o",
+            "name": "太妍 (태연)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003YFc0r2yi4XI",
+        "genre": null,
+        "growthPct": 11
+      },
+      {
+        "id": "003ZAIuJ3nqFWR",
+        "rank": 18,
+        "title": "Nobody's Baby",
+        "artist": "太妍 (태연)",
+        "artistId": "000Dt3oh13pg4o",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o",
+        "artists": [
+          {
+            "id": "000Dt3oh13pg4o",
+            "name": "太妍 (태연)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000Dt3oh13pg4o"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003ZAIuJ3nqFWR",
+        "genre": null,
+        "growthPct": 10
+      },
+      {
+        "id": "0016Gx7I42MpVw",
+        "rank": 19,
+        "title": "You&Me",
+        "artist": "黄景瑜",
+        "artistId": "004YyD7g1E1Eot",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/004YyD7g1E1Eot",
+        "artists": [
+          {
+            "id": "004YyD7g1E1Eot",
+            "name": "黄景瑜",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004YyD7g1E1Eot"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/0016Gx7I42MpVw",
+        "genre": null,
+        "growthPct": 9
+      },
+      {
+        "id": "002I6tUo3kXZZz",
+        "rank": 20,
+        "title": "陪你一起走天涯",
+        "artist": "周笙",
+        "artistId": "000ldexo2fFd0q",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000ldexo2fFd0q",
+        "artists": [
+          {
+            "id": "000ldexo2fFd0q",
+            "name": "周笙",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000ldexo2fFd0q"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002I6tUo3kXZZz",
+        "genre": null,
+        "growthPct": 8
+      }
+    ],
+    "boardKey": "qq-62",
+    "category": "趋势",
+    "totalTracks": 100,
+    "growthMetric": "day-over-day",
+    "growthLabel": "完整播放日环比"
+  },
+  {
+    "id": "qq",
+    "name": "QQ 音乐",
+    "title": "新歌榜",
+    "sourceUrl": "https://y.qq.com/n/ryqq_v2/toplist/27",
+    "sourceDate": "2026-12-01",
+    "updatedAt": "2026-11-30T16:00:00.000Z",
+    "fetchedAt": "2026-12-01T05:39:56.854Z",
+    "tracks": [
+      {
+        "id": "003jvNyt0Zi1z6",
+        "rank": 1,
+        "title": "人质宝贝",
+        "artist": "丁程鑫",
+        "artistId": "002J81Pr09yjag",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002J81Pr09yjag",
+        "artists": [
+          {
+            "id": "002J81Pr09yjag",
+            "name": "丁程鑫",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002J81Pr09yjag"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003jvNyt0Zi1z6",
+        "genre": null
+      },
+      {
+        "id": "004N1WI313yVZh",
+        "rank": 2,
+        "title": "巷口",
+        "artist": "梓渝",
+        "artistId": "002Mp50T4HjMya",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002Mp50T4HjMya",
+        "artists": [
+          {
+            "id": "002Mp50T4HjMya",
+            "name": "梓渝",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002Mp50T4HjMya"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004N1WI313yVZh",
+        "genre": null
+      },
+      {
+        "id": "002lzYCa14usQ5",
+        "rank": 3,
+        "title": "慌啥子嘛 (赵本山版)",
+        "artist": "赵本山",
+        "artistId": "003BQ5tR20tHEG",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003BQ5tR20tHEG",
+        "artists": [
+          {
+            "id": "003BQ5tR20tHEG",
+            "name": "赵本山",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003BQ5tR20tHEG"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002lzYCa14usQ5",
+        "genre": null
+      },
+      {
+        "id": "00255MYE3GNkZF",
+        "rank": 4,
+        "title": "Hong Kong (feat. 王菲季候风)",
+        "artist": "The Weeknd",
+        "artistId": "004YnseG2vQN7h",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/004YnseG2vQN7h",
+        "artists": [
+          {
+            "id": "004YnseG2vQN7h",
+            "name": "The Weeknd",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004YnseG2vQN7h"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/00255MYE3GNkZF",
+        "genre": null
+      },
+      {
+        "id": "002OmVTq3ARRvj",
+        "rank": 5,
+        "title": "心动一半",
+        "artist": "Gareth.T",
+        "artistId": "001xkyje0vmXFX",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001xkyje0vmXFX",
+        "artists": [
+          {
+            "id": "001xkyje0vmXFX",
+            "name": "Gareth.T",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001xkyje0vmXFX"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002OmVTq3ARRvj",
+        "genre": null
+      },
+      {
+        "id": "002mX3xi2W167Z",
+        "rank": 6,
+        "title": "SWERVE",
+        "artist": "鹭卓",
+        "artistId": "0034HhNB0CRhr5",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0034HhNB0CRhr5",
+        "artists": [
+          {
+            "id": "0034HhNB0CRhr5",
+            "name": "鹭卓",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0034HhNB0CRhr5"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002mX3xi2W167Z",
+        "genre": null
+      },
+      {
+        "id": "002vLHzq2nIta1",
+        "rank": 7,
+        "title": "25°C",
+        "artist": "万妮达Vinida Weng",
+        "artistId": "003cHsJw40aXQ3",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003cHsJw40aXQ3",
+        "artists": [
+          {
+            "id": "003cHsJw40aXQ3",
+            "name": "万妮达Vinida Weng",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003cHsJw40aXQ3"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002vLHzq2nIta1",
+        "genre": null
+      },
+      {
+        "id": "001C5QWr4bvY1A",
+        "rank": 8,
+        "title": "DEPENDS",
+        "artist": "XG",
+        "artistId": "001SMJiK1x8lKY",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001SMJiK1x8lKY",
+        "artists": [
+          {
+            "id": "001SMJiK1x8lKY",
+            "name": "XG",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001SMJiK1x8lKY"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001C5QWr4bvY1A",
+        "genre": null
+      },
+      {
+        "id": "004LqieL1pCCl8",
+        "rank": 9,
+        "title": "Lowkey",
+        "artist": "PLAVE (플레이브) / RIIZE (라이즈)",
+        "artistId": "002PwG3J2ZGuT8",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002PwG3J2ZGuT8",
+        "artists": [
+          {
+            "id": "002PwG3J2ZGuT8",
+            "name": "PLAVE (플레이브)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002PwG3J2ZGuT8"
+          },
+          {
+            "id": "0041khhR2RQyJk",
+            "name": "RIIZE (라이즈)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0041khhR2RQyJk"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004LqieL1pCCl8",
+        "genre": null
+      },
+      {
+        "id": "003kmOWC3Z7mhq",
+        "rank": 10,
+        "title": "成全",
+        "artist": "江辰",
+        "artistId": "004XwDaf3xVKop",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/004XwDaf3xVKop",
+        "artists": [
+          {
+            "id": "004XwDaf3xVKop",
+            "name": "江辰",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004XwDaf3xVKop"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003kmOWC3Z7mhq",
+        "genre": null
+      },
+      {
+        "id": "002RsKKv2Rd7Ih",
+        "rank": 11,
+        "title": "慌啥子嘛 (合唱版)",
+        "artist": "赵本山 / 赵大牛 / 球球",
+        "artistId": "003BQ5tR20tHEG",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003BQ5tR20tHEG",
+        "artists": [
+          {
+            "id": "003BQ5tR20tHEG",
+            "name": "赵本山",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003BQ5tR20tHEG"
+          },
+          {
+            "id": "003bzu6f3BELLA",
+            "name": "赵大牛",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003bzu6f3BELLA"
+          },
+          {
+            "id": "0003UO5L1a9p63",
+            "name": "球球",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0003UO5L1a9p63"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002RsKKv2Rd7Ih",
+        "genre": null
+      },
+      {
+        "id": "002swe0E0c9wLY",
+        "rank": 12,
+        "title": "冬天又来临",
+        "artist": "罗言RollFlash",
+        "artistId": "002UCgsA0F2VHh",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002UCgsA0F2VHh",
+        "artists": [
+          {
+            "id": "002UCgsA0F2VHh",
+            "name": "罗言RollFlash",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002UCgsA0F2VHh"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002swe0E0c9wLY",
+        "genre": null
+      },
+      {
+        "id": "002FSknq017m5l",
+        "rank": 13,
+        "title": "无人知晓的我",
+        "artist": "Eric周兴哲",
+        "artistId": "0022bqqN3dRfN4",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0022bqqN3dRfN4",
+        "artists": [
+          {
+            "id": "0022bqqN3dRfN4",
+            "name": "Eric周兴哲",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0022bqqN3dRfN4"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002FSknq017m5l",
+        "genre": null
+      },
+      {
+        "id": "001w94Dq1iD4zV",
+        "rank": 14,
+        "title": "Like You",
+        "artist": "Yim Siwan",
+        "artistId": "000VVc0v3x9R6z",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000VVc0v3x9R6z",
+        "artists": [
+          {
+            "id": "000VVc0v3x9R6z",
+            "name": "Yim Siwan",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000VVc0v3x9R6z"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001w94Dq1iD4zV",
+        "genre": null
+      },
+      {
+        "id": "002uoh7A3NVn3P",
+        "rank": 15,
+        "title": "晚风",
+        "artist": "鹿晗",
+        "artistId": "001SqkF53OEhdO",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001SqkF53OEhdO",
+        "artists": [
+          {
+            "id": "001SqkF53OEhdO",
+            "name": "鹿晗",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001SqkF53OEhdO"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002uoh7A3NVn3P",
+        "genre": null
+      },
+      {
+        "id": "004HiAfk1CFJWO",
+        "rank": 16,
+        "title": "找一个忘记的理由",
+        "artist": "文夫",
+        "artistId": "0011Q1CR1FAUku",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0011Q1CR1FAUku",
+        "artists": [
+          {
+            "id": "0011Q1CR1FAUku",
+            "name": "文夫",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0011Q1CR1FAUku"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004HiAfk1CFJWO",
+        "genre": null
+      },
+      {
+        "id": "0006kMcx28RPDA",
+        "rank": 17,
+        "title": "明州谣",
+        "artist": "喻越越",
+        "artistId": "000yJll80WKTA5",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000yJll80WKTA5",
+        "artists": [
+          {
+            "id": "000yJll80WKTA5",
+            "name": "喻越越",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000yJll80WKTA5"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/0006kMcx28RPDA",
+        "genre": null
+      },
+      {
+        "id": "002S33vz1t3MBz",
+        "rank": 18,
+        "title": "Dancing in the Dark",
+        "artist": "A2O SOUL / A2O",
+        "artistId": "001PaqIP4CMMOI",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001PaqIP4CMMOI",
+        "artists": [
+          {
+            "id": "001PaqIP4CMMOI",
+            "name": "A2O SOUL",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001PaqIP4CMMOI"
+          },
+          {
+            "id": "000rmEay0gfWiA",
+            "name": "A2O",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000rmEay0gfWiA"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002S33vz1t3MBz",
+        "genre": null
+      },
+      {
+        "id": "000PB9Ol2Em0Oa",
+        "rank": 19,
+        "title": "雪化作泪滴",
+        "artist": "Cheeze / Lil Trazzy / 雾明",
+        "artistId": "003wUXGV3z0aFy",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003wUXGV3z0aFy",
+        "artists": [
+          {
+            "id": "003wUXGV3z0aFy",
+            "name": "Cheeze",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003wUXGV3z0aFy"
+          },
+          {
+            "id": "001MRqn1311dnK",
+            "name": "Lil Trazzy",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001MRqn1311dnK"
+          },
+          {
+            "id": "000oXfK50IaoCx",
+            "name": "雾明",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000oXfK50IaoCx"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000PB9Ol2Em0Oa",
+        "genre": null
+      },
+      {
+        "id": "004OkWaK0fbwj9",
+        "rank": 20,
+        "title": "宿命之外",
+        "artist": "时代少年团",
+        "artistId": "0039JTTG0s4SCv",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0039JTTG0s4SCv",
+        "artists": [
+          {
+            "id": "0039JTTG0s4SCv",
+            "name": "时代少年团",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0039JTTG0s4SCv"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004OkWaK0fbwj9",
+        "genre": null
+      }
+    ],
+    "boardKey": "qq-27",
+    "category": "新发行",
+    "totalTracks": 100,
+    "periodLabel": "日榜"
+  },
+  {
+    "id": "qq",
+    "name": "QQ 音乐",
+    "title": "说唱榜",
+    "sourceUrl": "https://y.qq.com/n/ryqq_v2/toplist/58",
+    "sourceDate": "2026-11-26",
+    "updatedAt": "2026-11-25T16:00:00.000Z",
+    "fetchedAt": "2026-12-01T05:39:58.186Z",
+    "tracks": [
+      {
+        "id": "0009cN231s93BH",
+        "rank": 1,
+        "title": "周旋",
+        "artist": "王以太 / 艾热AIR",
+        "artistId": "002iHA5S4LdDjr",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002iHA5S4LdDjr",
+        "artists": [
+          {
+            "id": "002iHA5S4LdDjr",
+            "name": "王以太",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002iHA5S4LdDjr"
+          },
+          {
+            "id": "000djEdv2aAycA",
+            "name": "艾热AIR",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000djEdv2aAycA"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/0009cN231s93BH",
+        "genre": null
+      },
+      {
+        "id": "000DUwmI0PiCxI",
+        "rank": 2,
+        "title": "Keep Real",
+        "artist": "白敬亭 / Melo / 邓典果DDG",
+        "artistId": "001eGMwy4T3Y5S",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001eGMwy4T3Y5S",
+        "artists": [
+          {
+            "id": "001eGMwy4T3Y5S",
+            "name": "白敬亭",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001eGMwy4T3Y5S"
+          },
+          {
+            "id": "004QMYEp01IZPT",
+            "name": "Melo",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004QMYEp01IZPT"
+          },
+          {
+            "id": "004Qs1GT2qUyUc",
+            "name": "邓典果DDG",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004Qs1GT2qUyUc"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000DUwmI0PiCxI",
+        "genre": null
+      },
+      {
+        "id": "004GCD0Y38yopk",
+        "rank": 3,
+        "title": "颜如玉2.0 (Live)",
+        "artist": "李大奔BENZO / 严浩翔 / Rapeter",
+        "artistId": "004I4Ts81sE55d",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/004I4Ts81sE55d",
+        "artists": [
+          {
+            "id": "004I4Ts81sE55d",
+            "name": "李大奔BENZO",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004I4Ts81sE55d"
+          },
+          {
+            "id": "001C8eOJ0f7yoq",
+            "name": "严浩翔",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001C8eOJ0f7yoq"
+          },
+          {
+            "id": "000SxLEp2aNunQ",
+            "name": "Rapeter",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000SxLEp2aNunQ"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004GCD0Y38yopk",
+        "genre": null
+      },
+      {
+        "id": "003twp2w4OaRcC",
+        "rank": 4,
+        "title": "Bad Boy",
+        "artist": "万妮达Vinida Weng",
+        "artistId": "003cHsJw40aXQ3",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003cHsJw40aXQ3",
+        "artists": [
+          {
+            "id": "003cHsJw40aXQ3",
+            "name": "万妮达Vinida Weng",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003cHsJw40aXQ3"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003twp2w4OaRcC",
+        "genre": null
+      },
+      {
+        "id": "000KIyvE1Lsd6i",
+        "rank": 5,
+        "title": "特效药",
+        "artist": "江辰",
+        "artistId": "004XwDaf3xVKop",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/004XwDaf3xVKop",
+        "artists": [
+          {
+            "id": "004XwDaf3xVKop",
+            "name": "江辰",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004XwDaf3xVKop"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000KIyvE1Lsd6i",
+        "genre": null
+      },
+      {
+        "id": "0029YomQ2cOgCi",
+        "rank": 6,
+        "title": "Crazy Love",
+        "artist": "王以太 / 艾热AIR",
+        "artistId": "002iHA5S4LdDjr",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002iHA5S4LdDjr",
+        "artists": [
+          {
+            "id": "002iHA5S4LdDjr",
+            "name": "王以太",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002iHA5S4LdDjr"
+          },
+          {
+            "id": "000djEdv2aAycA",
+            "name": "艾热AIR",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000djEdv2aAycA"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/0029YomQ2cOgCi",
+        "genre": null
+      },
+      {
+        "id": "003inbbd2llluQ",
+        "rank": 7,
+        "title": "colt.45 (烈驹45号) (Live)",
+        "artist": "弹壳",
+        "artistId": "003HBe0O0Idgzm",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003HBe0O0Idgzm",
+        "artists": [
+          {
+            "id": "003HBe0O0Idgzm",
+            "name": "弹壳",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003HBe0O0Idgzm"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003inbbd2llluQ",
+        "genre": null
+      },
+      {
+        "id": "000iVoO43Na7Kr",
+        "rank": 8,
+        "title": "坏结局",
+        "artist": "AY楊佬叁",
+        "artistId": "001jkcDj3sAwKX",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001jkcDj3sAwKX",
+        "artists": [
+          {
+            "id": "001jkcDj3sAwKX",
+            "name": "AY楊佬叁",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001jkcDj3sAwKX"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000iVoO43Na7Kr",
+        "genre": null
+      },
+      {
+        "id": "001RuIB8363HZu",
+        "rank": 9,
+        "title": "写给讨厌我的人",
+        "artist": "KAFE.HU胡懿 / 王以太",
+        "artistId": "001zM9Z31Ebvc1",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001zM9Z31Ebvc1",
+        "artists": [
+          {
+            "id": "001zM9Z31Ebvc1",
+            "name": "KAFE.HU胡懿",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001zM9Z31Ebvc1"
+          },
+          {
+            "id": "002iHA5S4LdDjr",
+            "name": "王以太",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002iHA5S4LdDjr"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001RuIB8363HZu",
+        "genre": null
+      },
+      {
+        "id": "002Sv0Qy36pYwb",
+        "rank": 10,
+        "title": "大桌子",
+        "artist": "顽童MJ116",
+        "artistId": "002lZMNU1HveJj",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002lZMNU1HveJj",
+        "artists": [
+          {
+            "id": "002lZMNU1HveJj",
+            "name": "顽童MJ116",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002lZMNU1HveJj"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002Sv0Qy36pYwb",
+        "genre": null
+      },
+      {
+        "id": "000g39xv0E6m41",
+        "rank": 11,
+        "title": "红尘之客（Dustbound）",
+        "artist": "银河快递 (Galaxy Express) / RANZER叶润泽",
+        "artistId": "000Gsupx3yzyVL",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000Gsupx3yzyVL",
+        "artists": [
+          {
+            "id": "000Gsupx3yzyVL",
+            "name": "银河快递 (Galaxy Express)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000Gsupx3yzyVL"
+          },
+          {
+            "id": "001fTI5Y1PL7Bz",
+            "name": "RANZER叶润泽",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001fTI5Y1PL7Bz"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000g39xv0E6m41",
+        "genre": null
+      },
+      {
+        "id": "000YaMKi0XvyTY",
+        "rank": 12,
+        "title": "The Gentlemen (绅士们) (Live)",
+        "artist": "弹壳 / Vinz-T",
+        "artistId": "003HBe0O0Idgzm",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003HBe0O0Idgzm",
+        "artists": [
+          {
+            "id": "003HBe0O0Idgzm",
+            "name": "弹壳",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003HBe0O0Idgzm"
+          },
+          {
+            "id": "000vTwsJ2X4e08",
+            "name": "Vinz-T",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000vTwsJ2X4e08"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000YaMKi0XvyTY",
+        "genre": null
+      },
+      {
+        "id": "0046opI92fWzil",
+        "rank": 13,
+        "title": "Talk like me (像我这样说) (Live)",
+        "artist": "弹壳",
+        "artistId": "003HBe0O0Idgzm",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003HBe0O0Idgzm",
+        "artists": [
+          {
+            "id": "003HBe0O0Idgzm",
+            "name": "弹壳",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003HBe0O0Idgzm"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/0046opI92fWzil",
+        "genre": null
+      },
+      {
+        "id": "004D9b6511yPHT",
+        "rank": 14,
+        "title": "最好的伴",
+        "artist": "宝石Gem",
+        "artistId": "002RjVgP3sbc0f",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002RjVgP3sbc0f",
+        "artists": [
+          {
+            "id": "002RjVgP3sbc0f",
+            "name": "宝石Gem",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002RjVgP3sbc0f"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004D9b6511yPHT",
+        "genre": null
+      },
+      {
+        "id": "003e0WnR4Pc1Zn",
+        "rank": 15,
+        "title": "独自一人也挺好",
+        "artist": "逵逵爱唱歌（KuiKui）",
+        "artistId": "001RHHgf2llQyK",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001RHHgf2llQyK",
+        "artists": [
+          {
+            "id": "001RHHgf2llQyK",
+            "name": "逵逵爱唱歌（KuiKui）",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001RHHgf2llQyK"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003e0WnR4Pc1Zn",
+        "genre": null
+      },
+      {
+        "id": "003tZXnB1DjVB5",
+        "rank": 16,
+        "title": "My job (老本行) (Live)",
+        "artist": "ICE杨长青 / 那奇沃夫 / 张峻豪SHUN",
+        "artistId": "004JEwyl37R60p",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/004JEwyl37R60p",
+        "artists": [
+          {
+            "id": "004JEwyl37R60p",
+            "name": "ICE杨长青",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004JEwyl37R60p"
+          },
+          {
+            "id": "0043ujuR27z2p8",
+            "name": "那奇沃夫",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0043ujuR27z2p8"
+          },
+          {
+            "id": "001lzZRd3EB5bm",
+            "name": "张峻豪SHUN",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001lzZRd3EB5bm"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003tZXnB1DjVB5",
+        "genre": null
+      },
+      {
+        "id": "0043SKtU43t07I",
+        "rank": 17,
+        "title": "学会让自己快乐",
+        "artist": "风范 / 许风驰",
+        "artistId": "003rAtF543ew8v",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003rAtF543ew8v",
+        "artists": [
+          {
+            "id": "003rAtF543ew8v",
+            "name": "风范",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003rAtF543ew8v"
+          },
+          {
+            "id": "004Hx6wB3vkMDH",
+            "name": "许风驰",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004Hx6wB3vkMDH"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/0043SKtU43t07I",
+        "genre": null
+      },
+      {
+        "id": "000iuju84M7wUO",
+        "rank": 18,
+        "title": "BACKHOME (回家)",
+        "artist": "Tyson Yoshi",
+        "artistId": "0017uUbN279ZLk",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0017uUbN279ZLk",
+        "artists": [
+          {
+            "id": "0017uUbN279ZLk",
+            "name": "Tyson Yoshi",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0017uUbN279ZLk"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000iuju84M7wUO",
+        "genre": null
+      },
+      {
+        "id": "001nTHoo0YS9UT",
+        "rank": 19,
+        "title": "我想一个人呆一呆",
+        "artist": "XMASwu吴骜",
+        "artistId": "003INxqz1G6CWr",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003INxqz1G6CWr",
+        "artists": [
+          {
+            "id": "003INxqz1G6CWr",
+            "name": "XMASwu吴骜",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003INxqz1G6CWr"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001nTHoo0YS9UT",
+        "genre": null
+      },
+      {
+        "id": "004QZvVo0KmxqK",
+        "rank": 20,
+        "title": "Forever (永不凋零) (Live)",
+        "artist": "弹壳 / BrAnTB白景屹",
+        "artistId": "003HBe0O0Idgzm",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003HBe0O0Idgzm",
+        "artists": [
+          {
+            "id": "003HBe0O0Idgzm",
+            "name": "弹壳",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003HBe0O0Idgzm"
+          },
+          {
+            "id": "002Wyv493SK6V9",
+            "name": "BrAnTB白景屹",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002Wyv493SK6V9"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004QZvVo0KmxqK",
+        "genre": null
+      }
+    ],
+    "boardKey": "qq-58",
+    "category": "曲风",
+    "totalTracks": 50
+  },
+  {
+    "id": "qq",
+    "name": "QQ 音乐",
+    "title": "流行指数榜",
+    "sourceUrl": "https://y.qq.com/n/ryqq_v2/toplist/4",
+    "sourceDate": "2026-12-01",
+    "updatedAt": "2026-11-30T16:00:00.000Z",
+    "fetchedAt": "2026-12-01T06:18:30.993Z",
+    "tracks": [
+      {
+        "id": "004N1WI313yVZh",
+        "rank": 1,
+        "title": "巷口",
+        "artist": "梓渝",
+        "artistId": "002Mp50T4HjMya",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002Mp50T4HjMya",
+        "artists": [
+          {
+            "id": "002Mp50T4HjMya",
+            "name": "梓渝",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002Mp50T4HjMya"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004N1WI313yVZh",
+        "genre": null,
+        "growthPct": 116
+      },
+      {
+        "id": "003jvNyt0Zi1z6",
+        "rank": 2,
+        "title": "人质宝贝",
+        "artist": "丁程鑫",
+        "artistId": "002J81Pr09yjag",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002J81Pr09yjag",
+        "artists": [
+          {
+            "id": "002J81Pr09yjag",
+            "name": "丁程鑫",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002J81Pr09yjag"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003jvNyt0Zi1z6",
+        "genre": null,
+        "growthPct": 86
+      },
+      {
+        "id": "003hU1Q11Wm6sz",
+        "rank": 3,
+        "title": "天下有情人 (合唱版)",
+        "artist": "澜雨临汀",
+        "artistId": "001qkdbt4gADWQ",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001qkdbt4gADWQ",
+        "artists": [
+          {
+            "id": "001qkdbt4gADWQ",
+            "name": "澜雨临汀",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001qkdbt4gADWQ"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003hU1Q11Wm6sz",
+        "genre": null,
+        "growthPct": 83
+      },
+      {
+        "id": "002OmVTq3ARRvj",
+        "rank": 4,
+        "title": "心动一半",
+        "artist": "Gareth.T",
+        "artistId": "001xkyje0vmXFX",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001xkyje0vmXFX",
+        "artists": [
+          {
+            "id": "001xkyje0vmXFX",
+            "name": "Gareth.T",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001xkyje0vmXFX"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002OmVTq3ARRvj",
+        "genre": null,
+        "growthPct": 54
+      },
+      {
+        "id": "002vLHzq2nIta1",
+        "rank": 5,
+        "title": "25°C",
+        "artist": "万妮达Vinida Weng",
+        "artistId": "003cHsJw40aXQ3",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003cHsJw40aXQ3",
+        "artists": [
+          {
+            "id": "003cHsJw40aXQ3",
+            "name": "万妮达Vinida Weng",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003cHsJw40aXQ3"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002vLHzq2nIta1",
+        "genre": null,
+        "growthPct": 52
+      },
+      {
+        "id": "000yg6pd41Ysc5",
+        "rank": 6,
+        "title": "一眼万年",
+        "artist": "林俊杰",
+        "artistId": "001BLpXF2DyJe2",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001BLpXF2DyJe2",
+        "artists": [
+          {
+            "id": "001BLpXF2DyJe2",
+            "name": "林俊杰",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001BLpXF2DyJe2"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000yg6pd41Ysc5",
+        "genre": null,
+        "growthPct": 44
+      },
+      {
+        "id": "001xs81O4BCniq",
+        "rank": 7,
+        "title": "梦游记 (Live)",
+        "artist": "周深",
+        "artistId": "003fA5G40k6hKc",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003fA5G40k6hKc",
+        "artists": [
+          {
+            "id": "003fA5G40k6hKc",
+            "name": "周深",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003fA5G40k6hKc"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001xs81O4BCniq",
+        "genre": null,
+        "growthPct": 41
+      },
+      {
+        "id": "00471z1Z49DUmW",
+        "rank": 8,
+        "title": "传奇",
+        "artist": "李健",
+        "artistId": "001oEyQf4Ub6s7",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001oEyQf4Ub6s7",
+        "artists": [
+          {
+            "id": "001oEyQf4Ub6s7",
+            "name": "李健",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001oEyQf4Ub6s7"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/00471z1Z49DUmW",
+        "genre": null,
+        "growthPct": 37
+      },
+      {
+        "id": "0024NyvU2HLLA7",
+        "rank": 9,
+        "title": "开口前 (Live)",
+        "artist": "容祖儿 / 薛之谦 / 周深 / 刘宇宁 / 黄子弘凡 / 希林娜依高 / 陈立农 / 喻言 / 蒋敦豪 / 王一珩OneSD / R.E.D",
+        "artistId": "001uXFgt1kpLyI",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001uXFgt1kpLyI",
+        "artists": [
+          {
+            "id": "001uXFgt1kpLyI",
+            "name": "容祖儿",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001uXFgt1kpLyI"
+          },
+          {
+            "id": "002J4UUk29y8BY",
+            "name": "薛之谦",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002J4UUk29y8BY"
+          },
+          {
+            "id": "003fA5G40k6hKc",
+            "name": "周深",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003fA5G40k6hKc"
+          },
+          {
+            "id": "001Iu4Dv1NzRCD",
+            "name": "刘宇宁",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001Iu4Dv1NzRCD"
+          },
+          {
+            "id": "002GyzGi2KYagN",
+            "name": "黄子弘凡",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002GyzGi2KYagN"
+          },
+          {
+            "id": "000PJRig3WnHYX",
+            "name": "希林娜依高",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000PJRig3WnHYX"
+          },
+          {
+            "id": "000W6adM4E0PK6",
+            "name": "陈立农",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000W6adM4E0PK6"
+          },
+          {
+            "id": "004HQr9k3Qr6aB",
+            "name": "喻言",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004HQr9k3Qr6aB"
+          },
+          {
+            "id": "001YS2uE1TV9qy",
+            "name": "蒋敦豪",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001YS2uE1TV9qy"
+          },
+          {
+            "id": "001JH6VQ4UsKIk",
+            "name": "王一珩OneSD",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001JH6VQ4UsKIk"
+          },
+          {
+            "id": "002LgL2b2WcQl7",
+            "name": "R.E.D",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002LgL2b2WcQl7"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/0024NyvU2HLLA7",
+        "genre": null,
+        "growthPct": 35
+      },
+      {
+        "id": "004GBOm60lKgkg",
+        "rank": 10,
+        "title": "祝你一路顺风 (Live)",
+        "artist": "任贤齐 / 陈楚生",
+        "artistId": "002cENGP2BtEVR",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002cENGP2BtEVR",
+        "artists": [
+          {
+            "id": "002cENGP2BtEVR",
+            "name": "任贤齐",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002cENGP2BtEVR"
+          },
+          {
+            "id": "002PZBgg1S9xPX",
+            "name": "陈楚生",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002PZBgg1S9xPX"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004GBOm60lKgkg",
+        "genre": null,
+        "growthPct": 35
+      },
+      {
+        "id": "002mX3xi2W167Z",
+        "rank": 11,
+        "title": "SWERVE",
+        "artist": "鹭卓",
+        "artistId": "0034HhNB0CRhr5",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0034HhNB0CRhr5",
+        "artists": [
+          {
+            "id": "0034HhNB0CRhr5",
+            "name": "鹭卓",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0034HhNB0CRhr5"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002mX3xi2W167Z",
+        "genre": null,
+        "growthPct": 34
+      },
+      {
+        "id": "002Wvw4J1bEUqe",
+        "rank": 12,
+        "title": "趁早",
+        "artist": "张惠妹",
+        "artistId": "003JGrNQ3RjelA",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003JGrNQ3RjelA",
+        "artists": [
+          {
+            "id": "003JGrNQ3RjelA",
+            "name": "张惠妹",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003JGrNQ3RjelA"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002Wvw4J1bEUqe",
+        "genre": null,
+        "growthPct": 34
+      },
+      {
+        "id": "002nBWui0y5bbM",
+        "rank": 13,
+        "title": "白日梦醒",
+        "artist": "周太初",
+        "artistId": "003If6oo0eroSm",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003If6oo0eroSm",
+        "artists": [
+          {
+            "id": "003If6oo0eroSm",
+            "name": "周太初",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003If6oo0eroSm"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002nBWui0y5bbM",
+        "genre": null,
+        "growthPct": 33
+      },
+      {
+        "id": "002uoh7A3NVn3P",
+        "rank": 14,
+        "title": "晚风",
+        "artist": "鹿晗",
+        "artistId": "001SqkF53OEhdO",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001SqkF53OEhdO",
+        "artists": [
+          {
+            "id": "001SqkF53OEhdO",
+            "name": "鹿晗",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001SqkF53OEhdO"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002uoh7A3NVn3P",
+        "genre": null,
+        "growthPct": 33
+      },
+      {
+        "id": "002FSknq017m5l",
+        "rank": 15,
+        "title": "无人知晓的我",
+        "artist": "Eric周兴哲",
+        "artistId": "0022bqqN3dRfN4",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0022bqqN3dRfN4",
+        "artists": [
+          {
+            "id": "0022bqqN3dRfN4",
+            "name": "Eric周兴哲",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0022bqqN3dRfN4"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/002FSknq017m5l",
+        "genre": null,
+        "growthPct": 33
+      },
+      {
+        "id": "001YYVKV230Qr6",
+        "rank": 16,
+        "title": "A Little Love",
+        "artist": "Cloud.37",
+        "artistId": "002gqV443XvWXL",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002gqV443XvWXL",
+        "artists": [
+          {
+            "id": "002gqV443XvWXL",
+            "name": "Cloud.37",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002gqV443XvWXL"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001YYVKV230Qr6",
+        "genre": null,
+        "growthPct": 32
+      },
+      {
+        "id": "0044beUR3K3w0P",
+        "rank": 17,
+        "title": "临时角色 (Live)",
+        "artist": "刘宇宁",
+        "artistId": "001Iu4Dv1NzRCD",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001Iu4Dv1NzRCD",
+        "artists": [
+          {
+            "id": "001Iu4Dv1NzRCD",
+            "name": "刘宇宁",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001Iu4Dv1NzRCD"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/0044beUR3K3w0P",
+        "genre": null,
+        "growthPct": 30
+      },
+      {
+        "id": "000eGt1D4XWMeW",
+        "rank": 18,
+        "title": "富有 (Live)",
+        "artist": "黄子弘凡",
+        "artistId": "002GyzGi2KYagN",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002GyzGi2KYagN",
+        "artists": [
+          {
+            "id": "002GyzGi2KYagN",
+            "name": "黄子弘凡",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002GyzGi2KYagN"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000eGt1D4XWMeW",
+        "genre": null,
+        "growthPct": 29
+      },
+      {
+        "id": "004cp4xH0J5Fxc",
+        "rank": 19,
+        "title": "I Love You",
+        "artist": "2NE1 (투애니 원)",
+        "artistId": "003ttqbL3tCypU",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003ttqbL3tCypU",
+        "artists": [
+          {
+            "id": "003ttqbL3tCypU",
+            "name": "2NE1 (투애니 원)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003ttqbL3tCypU"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004cp4xH0J5Fxc",
+        "genre": null,
+        "growthPct": 24
+      },
+      {
+        "id": "00317PbF4Mobv1",
+        "rank": 20,
+        "title": "罪般配(我们是天生般配)",
+        "artist": "沈宥禾",
+        "artistId": "004IUivk1WJJ91",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/004IUivk1WJJ91",
+        "artists": [
+          {
+            "id": "004IUivk1WJJ91",
+            "name": "沈宥禾",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004IUivk1WJJ91"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/00317PbF4Mobv1",
+        "genre": null,
+        "growthPct": 24
+      }
+    ],
+    "boardKey": "qq-4",
+    "category": "趋势",
+    "totalTracks": 100,
+    "periodLabel": "日更",
+    "growthMetric": "week-over-week",
+    "growthLabel": "完整播放周环比"
+  },
+  {
+    "id": "qq",
+    "name": "QQ 音乐",
+    "title": "抖音热歌榜",
+    "sourceUrl": "https://y.qq.com/n/ryqq_v2/toplist/60",
+    "sourceDate": "2026-11-26",
+    "updatedAt": "2026-11-25T16:00:00.000Z",
+    "fetchedAt": "2026-12-02T09:36:39.200Z",
+    "tracks": [
+      {
+        "id": "00100C6W12WCLL",
+        "rank": 1,
+        "title": "time machine (feat. aren park)",
+        "artist": "mj apanay / aren park",
+        "artistId": "004c8MtG2z2khz",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/004c8MtG2z2khz",
+        "artists": [
+          {
+            "id": "004c8MtG2z2khz",
+            "name": "mj apanay",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004c8MtG2z2khz"
+          },
+          {
+            "id": "001EalV43gPyVn",
+            "name": "aren park",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001EalV43gPyVn"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/00100C6W12WCLL",
+        "genre": null
+      },
+      {
+        "id": "0027oMO61wWi55",
+        "rank": 2,
+        "title": "发如雪",
+        "artist": "周杰伦",
+        "artistId": "0025NhlN2yWrP4",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0025NhlN2yWrP4",
+        "artists": [
+          {
+            "id": "0025NhlN2yWrP4",
+            "name": "周杰伦",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0025NhlN2yWrP4"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/0027oMO61wWi55",
+        "genre": null
+      },
+      {
+        "id": "000DwlYJ09mLoO",
+        "rank": 3,
+        "title": "哪里都是你",
+        "artist": "队长",
+        "artistId": "002rHyN14UyyaW",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002rHyN14UyyaW",
+        "artists": [
+          {
+            "id": "002rHyN14UyyaW",
+            "name": "队长",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002rHyN14UyyaW"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000DwlYJ09mLoO",
+        "genre": null
+      },
+      {
+        "id": "003N7EbT2mUdPG",
+        "rank": 4,
+        "title": "愿与愁",
+        "artist": "林俊杰",
+        "artistId": "001BLpXF2DyJe2",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001BLpXF2DyJe2",
+        "artists": [
+          {
+            "id": "001BLpXF2DyJe2",
+            "name": "林俊杰",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001BLpXF2DyJe2"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003N7EbT2mUdPG",
+        "genre": null
+      },
+      {
+        "id": "001bLkWD2EYA4P",
+        "rank": 5,
+        "title": "天龙八部之宿敌",
+        "artist": "许嵩",
+        "artistId": "000CK5xN3yZDJt",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000CK5xN3yZDJt",
+        "artists": [
+          {
+            "id": "000CK5xN3yZDJt",
+            "name": "许嵩",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000CK5xN3yZDJt"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001bLkWD2EYA4P",
+        "genre": null
+      },
+      {
+        "id": "0039MnYb0qxYhV",
+        "rank": 6,
+        "title": "晴天",
+        "artist": "周杰伦",
+        "artistId": "0025NhlN2yWrP4",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0025NhlN2yWrP4",
+        "artists": [
+          {
+            "id": "0025NhlN2yWrP4",
+            "name": "周杰伦",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0025NhlN2yWrP4"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/0039MnYb0qxYhV",
+        "genre": null
+      },
+      {
+        "id": "004Uln1G2Aunqw",
+        "rank": 7,
+        "title": "春娇与志明",
+        "artist": "街道办GDC / 欧阳耀莹",
+        "artistId": "003RGAyU46oc94",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003RGAyU46oc94",
+        "artists": [
+          {
+            "id": "003RGAyU46oc94",
+            "name": "街道办GDC",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003RGAyU46oc94"
+          },
+          {
+            "id": "002xniyG2Zeszn",
+            "name": "欧阳耀莹",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002xniyG2Zeszn"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004Uln1G2Aunqw",
+        "genre": null
+      },
+      {
+        "id": "001S0qKq0Vrdw4",
+        "rank": 8,
+        "title": "하루하루 (一天一天)",
+        "artist": "BIGBANG (빅뱅)",
+        "artistId": "004AlfUb0cVkN1",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/004AlfUb0cVkN1",
+        "artists": [
+          {
+            "id": "004AlfUb0cVkN1",
+            "name": "BIGBANG (빅뱅)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/004AlfUb0cVkN1"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001S0qKq0Vrdw4",
+        "genre": null
+      },
+      {
+        "id": "001N8e5Q4Gjxda",
+        "rank": 9,
+        "title": "Always Online",
+        "artist": "林俊杰",
+        "artistId": "001BLpXF2DyJe2",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001BLpXF2DyJe2",
+        "artists": [
+          {
+            "id": "001BLpXF2DyJe2",
+            "name": "林俊杰",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001BLpXF2DyJe2"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001N8e5Q4Gjxda",
+        "genre": null
+      },
+      {
+        "id": "001auUcH4WQs2V",
+        "rank": 10,
+        "title": "恋人",
+        "artist": "李荣浩",
+        "artistId": "000aHmbL2aPXWH",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000aHmbL2aPXWH",
+        "artists": [
+          {
+            "id": "000aHmbL2aPXWH",
+            "name": "李荣浩",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000aHmbL2aPXWH"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001auUcH4WQs2V",
+        "genre": null
+      },
+      {
+        "id": "003KtYhg4frNXC",
+        "rank": 11,
+        "title": "枫",
+        "artist": "周杰伦",
+        "artistId": "0025NhlN2yWrP4",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0025NhlN2yWrP4",
+        "artists": [
+          {
+            "id": "0025NhlN2yWrP4",
+            "name": "周杰伦",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0025NhlN2yWrP4"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003KtYhg4frNXC",
+        "genre": null
+      },
+      {
+        "id": "001zMQr71F1Qo8",
+        "rank": 12,
+        "title": "夜曲",
+        "artist": "周杰伦",
+        "artistId": "0025NhlN2yWrP4",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/0025NhlN2yWrP4",
+        "artists": [
+          {
+            "id": "0025NhlN2yWrP4",
+            "name": "周杰伦",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/0025NhlN2yWrP4"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001zMQr71F1Qo8",
+        "genre": null
+      },
+      {
+        "id": "004VBMk71TdUuR",
+        "rank": 13,
+        "title": "我好像在哪见过你",
+        "artist": "薛之谦",
+        "artistId": "002J4UUk29y8BY",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/002J4UUk29y8BY",
+        "artists": [
+          {
+            "id": "002J4UUk29y8BY",
+            "name": "薛之谦",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/002J4UUk29y8BY"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004VBMk71TdUuR",
+        "genre": null
+      },
+      {
+        "id": "000BO3xy4fd8BJ",
+        "rank": 14,
+        "title": "我怀念的",
+        "artist": "孙燕姿",
+        "artistId": "001pWERg3vFgg8",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001pWERg3vFgg8",
+        "artists": [
+          {
+            "id": "001pWERg3vFgg8",
+            "name": "孙燕姿",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001pWERg3vFgg8"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000BO3xy4fd8BJ",
+        "genre": null
+      },
+      {
+        "id": "004DiVWg09UKQx",
+        "rank": 15,
+        "title": "出现又离开 (Live)",
+        "artist": "梁博",
+        "artistId": "003CNC9D00CaVx",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003CNC9D00CaVx",
+        "artists": [
+          {
+            "id": "003CNC9D00CaVx",
+            "name": "梁博",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003CNC9D00CaVx"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004DiVWg09UKQx",
+        "genre": null
+      },
+      {
+        "id": "000rh0dE2TyUic",
+        "rank": 16,
+        "title": "雨爱",
+        "artist": "杨丞琳",
+        "artistId": "000ZVS6E1f6f0d",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000ZVS6E1f6f0d",
+        "artists": [
+          {
+            "id": "000ZVS6E1f6f0d",
+            "name": "杨丞琳",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000ZVS6E1f6f0d"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/000rh0dE2TyUic",
+        "genre": null
+      },
+      {
+        "id": "004GEXe13HYtsE",
+        "rank": 17,
+        "title": "雨过后的风景",
+        "artist": "Dizzy Dizzo (蔡诗芸)",
+        "artistId": "003mcMd243gGYp",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/003mcMd243gGYp",
+        "artists": [
+          {
+            "id": "003mcMd243gGYp",
+            "name": "Dizzy Dizzo (蔡诗芸)",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/003mcMd243gGYp"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/004GEXe13HYtsE",
+        "genre": null
+      },
+      {
+        "id": "003PSWcB4EDl6P",
+        "rank": 18,
+        "title": "开始懂了",
+        "artist": "孙燕姿",
+        "artistId": "001pWERg3vFgg8",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001pWERg3vFgg8",
+        "artists": [
+          {
+            "id": "001pWERg3vFgg8",
+            "name": "孙燕姿",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001pWERg3vFgg8"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/003PSWcB4EDl6P",
+        "genre": null
+      },
+      {
+        "id": "001NgljR0RUhy1",
+        "rank": 19,
+        "title": "唯一",
+        "artist": "G.E.M.邓紫棋",
+        "artistId": "001fNHEf1SFEFN",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/001fNHEf1SFEFN",
+        "artists": [
+          {
+            "id": "001fNHEf1SFEFN",
+            "name": "G.E.M.邓紫棋",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/001fNHEf1SFEFN"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/001NgljR0RUhy1",
+        "genre": null
+      },
+      {
+        "id": "0010BrWk2SucQr",
+        "rank": 20,
+        "title": "情歌",
+        "artist": "梁静茹",
+        "artistId": "000GGDys0yA0Nk",
+        "artistUrl": "https://y.qq.com/n/ryqq_v2/singer/000GGDys0yA0Nk",
+        "artists": [
+          {
+            "id": "000GGDys0yA0Nk",
+            "name": "梁静茹",
+            "url": "https://y.qq.com/n/ryqq_v2/singer/000GGDys0yA0Nk"
+          }
+        ],
+        "releaseDate": null,
+        "url": "https://y.qq.com/n/ryqq_v2/songDetail/0010BrWk2SucQr",
+        "genre": null
+      }
+    ],
+    "boardKey": "qq-60",
+    "category": "趋势",
+    "totalTracks": 100,
+    "periodLabel": "周四更新",
+    "scopeLabel": "QQ 音乐抖音热歌榜",
+    "scopeNote": "参考公开市场信息选取抖音热门歌曲，按这些歌曲在 QQ 音乐内的播放热度排名。"
+  }
+]

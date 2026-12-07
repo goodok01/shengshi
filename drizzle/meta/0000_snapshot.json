@@ -1,0 +1,177 @@
+{
+  "version": "6",
+  "dialect": "sqlite",
+  "id": "3c1284af-69fe-4d25-b579-312c495c330f",
+  "prevId": "00000000-0000-0000-0000-000000000000",
+  "tables": {
+    "chart_observation_artists": {
+      "name": "chart_observation_artists",
+      "columns": {
+        "artist_key": {
+          "name": "artist_key",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "board_key": {
+          "name": "board_key",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "period": {
+          "name": "period",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "chart_observation_artists_board": {
+          "name": "chart_observation_artists_board",
+          "columns": [
+            "board_key",
+            "period"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "chart_observation_artists_board_key_period_chart_observations_board_key_period_fk": {
+          "name": "chart_observation_artists_board_key_period_chart_observations_board_key_period_fk",
+          "tableFrom": "chart_observation_artists",
+          "tableTo": "chart_observations",
+          "columnsFrom": [
+            "board_key",
+            "period"
+          ],
+          "columnsTo": [
+            "board_key",
+            "period"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "chart_observation_artists_artist_key_board_key_period_pk": {
+          "columns": [
+            "artist_key",
+            "board_key",
+            "period"
+          ],
+          "name": "chart_observation_artists_artist_key_board_key_period_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {}
+    },
+    "chart_observations": {
+      "name": "chart_observations",
+      "columns": {
+        "board_key": {
+          "name": "board_key",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "period": {
+          "name": "period",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "source_id": {
+          "name": "source_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "title": {
+          "name": "title",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "source_url": {
+          "name": "source_url",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "source_date": {
+          "name": "source_date",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "fetched_at": {
+          "name": "fetched_at",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "growth_label": {
+          "name": "growth_label",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "positions_json": {
+          "name": "positions_json",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "chart_observations_period": {
+          "name": "chart_observations_period",
+          "columns": [
+            "period"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {
+        "chart_observations_board_key_period_pk": {
+          "columns": [
+            "board_key",
+            "period"
+          ],
+          "name": "chart_observations_board_key_period_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "chart_observations_positions_json_array": {
+          "name": "chart_observations_positions_json_array",
+          "value": "json_type(\"chart_observations\".\"positions_json\") = 'array'"
+        }
+      }
+    }
+  },
+  "views": {},
+  "enums": {},
+  "_meta": {
+    "schemas": {},
+    "tables": {},
+    "columns": {}
+  },
+  "internal": {
+    "indexes": {}
+  }
+}
